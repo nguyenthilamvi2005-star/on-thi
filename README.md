@@ -28,6 +28,9 @@ Khi `config.js` còn là `null`, web vẫn dùng được nhưng tiến độ ch
 ## Các tệp
 
 - `app.js`, `style.css`, `index.html`: giao diện
+- `tranh.js`: tranh hoa và biểu tượng
 - `lotrinh.js`: chia lịch theo môn, ngày thi, số giờ
 - `data/`, `img/`: nội dung ôn thi
 - `vendor/firebase.js`: thư viện Firebase đóng gói sẵn
+
+Khi sửa `app.js` hoặc `style.css`, tăng số `?v=` trong `index.html` để trình duyệt tải bản mới.
