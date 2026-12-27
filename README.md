@@ -4,7 +4,7 @@ Web tĩnh ôn thi 4 môn. Mỗi người tự lập lộ trình (môn, ngày thi
 
 ## 1. Bật web
 
-Trong kho GitHub: **Settings → Pages → Source: Deploy from a branch → `main`, `/ (root)` → Save**. Chờ vài phút, link có dạng `https://nguyenthilamvi2005-star.github.io/on-thi/`.
+Trong kho GitHub: **Settings → Pages → Source: Deploy from a branch → `gh-pages`, `/ (root)` → Save**. Web chạy từ nhánh `gh-pages`; mỗi lần sửa thì đẩy cả hai nhánh `main` và `gh-pages`. Chờ vài phút, link có dạng `https://nguyenthilamvi2005-star.github.io/on-thi/`.
 
 Kho phải ở chế độ Public nếu dùng GitHub miễn phí.
 
