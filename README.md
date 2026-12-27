@@ -1,1 +1,33 @@
-# on-thi
+# Ôn thi cuối kỳ
+
+Web tĩnh ôn thi 4 môn. Mỗi người tự lập lộ trình (môn, ngày thi, số giờ mỗi ngày) và lưu tiến độ riêng.
+
+## 1. Bật web
+
+Trong kho GitHub: **Settings → Pages → Source: Deploy from a branch → `main`, `/ (root)` → Save**. Chờ vài phút, link có dạng `https://nguyenthilamvi2005-star.github.io/on-thi/`.
+
+Kho phải ở chế độ Public nếu dùng GitHub miễn phí.
+
+## 2. Bật đăng nhập Google
+
+1. Vào https://console.firebase.google.com, tạo dự án mới (gói Spark miễn phí).
+2. **Authentication → Sign-in method → Google → Enable**.
+3. **Authentication → Settings → Authorized domains → Add domain**: thêm `nguyenthilamvi2005-star.github.io`.
+4. **Firestore Database → Create database**, chọn production mode. Mở tab **Rules**, dán toàn bộ nội dung `firestore.rules`, bấm **Publish**.
+5. **Project settings → Your apps → biểu tượng web `</>`**, đăng ký ứng dụng, chép đoạn `firebaseConfig`.
+6. Dán vào `config.js`, thay chữ `null`:
+
+```js
+window.FIREBASE_CONFIG = { apiKey: "...", authDomain: "...", projectId: "...", appId: "..." };
+```
+
+`firebaseConfig` không phải mật khẩu nên để công khai được. Quyền riêng tư do `firestore.rules` bảo vệ: mỗi người chỉ đọc và ghi được dữ liệu của mình.
+
+Khi `config.js` còn là `null`, web vẫn dùng được nhưng tiến độ chỉ lưu trên từng máy.
+
+## Các tệp
+
+- `app.js`, `style.css`, `index.html`: giao diện
+- `lotrinh.js`: chia lịch theo môn, ngày thi, số giờ
+- `data/`, `img/`: nội dung ôn thi
+- `vendor/firebase.js`: thư viện Firebase đóng gói sẵn

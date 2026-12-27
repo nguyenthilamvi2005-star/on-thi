@@ -1,0 +1,4249 @@
+{
+"clusters": [
+{
+"n": 1,
+"name": "Xã hội học là gì",
+"note": "",
+"qs": [
+{
+"n": 1,
+"t": "Xã hội học là gì? Trình bày đối tượng nghiên cứu của xã hội học?",
+"tag": "",
+"b": [
+{
+"k": "h",
+"h": "Khái niệm.",
+"s": 2
+},
+{
+"k": "li",
+"h": "Về thuật ngữ: <i>Sociology</i> ghép từ <i>Societas</i> (Latinh: xã hội) và <i>Logos</i> (Hy Lạp: học thuyết, nghiên cứu). Xã hội học là <b>học thuyết, khoa học nghiên cứu về xã hội</b>."
+},
+{
+"k": "li",
+"h": "Về lịch sử: Auguste Comte đặt tên và khai sinh môn học năm 1838–1839, muốn nghiên cứu xã hội bằng cả định tính lẫn định lượng như khoa học tự nhiên."
+},
+{
+"k": "li",
+"h": "Định nghĩa: xã hội học là khoa học thuộc các khoa học xã hội, nghiên cứu <b>các tương tác xã hội</b>; đi sâu một cách có hệ thống vào sự phát triển, cấu trúc, các mối tương quan xã hội và hành vi của con người trong các nhóm, tổ chức xã hội."
+},
+{
+"k": "h",
+"h": "Đối tượng nghiên cứu.",
+"s": 2
+},
+{
+"k": "li",
+"h": "Xã hội loài người là <b>khách thể</b> chung của nhiều khoa học. <b>Đối tượng</b> riêng của xã hội học là <b>các quan hệ xã hội (tương tác xã hội)</b>, biểu hiện qua hành vi xã hội giữa người với người, trong nhóm và hệ thống xã hội."
+},
+{
+"k": "li",
+"h": "Nói khái quát: đối tượng là <b>hành vi xã hội của con người</b> và <b>mối quan hệ, ảnh hưởng qua lại giữa một bên là con người (cá nhân, nhóm) và một bên là xã hội (hệ thống xã hội, cơ cấu xã hội)</b>."
+},
+{
+"k": "li",
+"h": "Các cặp vấn đề trung tâm: \"con người – xã hội\", \"hành động xã hội – cơ cấu xã hội\", \"vi mô – vĩ mô\"."
+},
+{
+"k": "li",
+"h": "Mục đích: phát hiện quy luật, tính quy luật chi phối các quan hệ đó."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Kinh tế học hỏi \"sinh viên đi làm thêm kiếm được bao nhiêu\"; xã hội học hỏi \"đi làm thêm làm thay đổi quan hệ bạn bè, gia đình và việc học thế nào\"."
+},
+{
+"k": "li",
+"h": "Cùng hiện tượng ly hôn: luật học quan tâm thủ tục, còn xã hội học quan tâm vì sao tỷ lệ ly hôn ở thành phố cao hơn nông thôn."
+},
+{
+"k": "li",
+"h": "Hiện tượng giới trẻ \"sống ảo\" trên mạng xã hội là đối tượng của xã hội học vì nó thể hiện tương tác giữa cá nhân và nhóm."
+},
+{
+"k": "g",
+"h": "Lý giải: Cô hay hỏi vặn \"phân biệt khách thể và đối tượng\". Khách thể là cái rộng, nhiều môn cùng nghiên cứu (xã hội). Đối tượng là góc nhìn riêng của một môn (quan hệ, tương tác giữa con người với xã hội). Nắm được cặp này là trả lời được."
+}
+],
+"hint": [
+"Khái niệm.…",
+"Về thuật ngữ",
+"Về lịch sử",
+"Định nghĩa",
+"Đối tượng nghiên cứu.…",
+"Xã hội loài người là khách thể chung của…",
+"Nói khái quát",
+"Các cặp vấn đề trung tâm",
+"Mục đích"
+]
+},
+{
+"n": 2,
+"t": "Nêu và phân tích mối quan hệ giữa xã hội học và các môn khoa học khác?",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Nguyên tắc chung:</b> các khoa học xã hội cùng nghiên cứu xã hội, độc lập tương đối nhưng liên hệ chặt chẽ."
+},
+{
+"k": "li",
+"h": "<b>Với triết học:</b> quan hệ giữa khoa học cụ thể và thế giới quan, phương pháp luận. Theo quan điểm mácxít, <b>chủ nghĩa duy vật lịch sử là cơ sở lý luận, phương pháp luận</b> của xã hội học mácxít. Triết học cho cái nhìn chung nhất; xã hội học kiểm chứng bằng dữ liệu thực tế."
+},
+{
+"k": "li",
+"h": "<b>Với tâm lý học:</b> tâm lý học nghiên cứu cá nhân, tâm lý bên trong; xã hội học nghiên cứu hành vi của cá nhân trong nhóm, trong xã hội. Giao thoa sinh ra <b>tâm lý học xã hội</b>."
+},
+{
+"k": "li",
+"h": "<b>Với sử học:</b> sử học mô tả sự kiện quá khứ; xã hội học dùng tư liệu lịch sử để tìm quy luật vận động xã hội."
+},
+{
+"k": "li",
+"h": "<b>Với kinh tế học:</b> kinh tế học nghiên cứu sản xuất, phân phối; xã hội học nghiên cứu khía cạnh xã hội của hoạt động kinh tế (xã hội học kinh tế, xã hội học lao động)."
+},
+{
+"k": "li",
+"h": "<b>Với nhân chủng học (nhân học):</b> nhân học nghiên cứu văn hóa các cộng đồng, nhất là xã hội truyền thống; xã hội học chủ yếu nghiên cứu xã hội hiện đại. Hai môn dùng chung nhiều phương pháp (quan sát tham dự)."
+},
+{
+"k": "li",
+"h": "<b>Với chính trị học:</b> chính trị học nghiên cứu quyền lực nhà nước; xã hội học nghiên cứu cơ sở xã hội của quyền lực, dư luận, hành vi bầu cử."
+},
+{
+"k": "li",
+"h": "<b>Kết luận của giáo trình:</b> trong quan hệ với các khoa học khác, xã hội học <b>\"nhận\" nhiều hơn \"cho\"</b>, liên tục tiếp thu thành tựu của các môn khác; nghiên cứu xã hội học đòi hỏi kiến thức rộng, liên ngành."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Với tâm lý học: tâm lý học hỏi vì sao một người hay lo âu; xã hội học hỏi vì sao áp lực thi cử khiến cả một thế hệ học sinh lo âu."
+},
+{
+"k": "li",
+"h": "Với kinh tế học: kinh tế học đo GDP tăng; xã hội học xem tăng trưởng đó làm khoảng cách giàu nghèo rộng ra hay hẹp lại."
+},
+{
+"k": "li",
+"h": "Với chính trị học: chính trị học nghiên cứu luật bầu cử; xã hội học nghiên cứu vì sao người trẻ ít đi bầu cử hơn người lớn tuổi."
+},
+{
+"k": "g",
+"h": "Lý giải: Mẹo trả lời là với mỗi môn nói một cặp \"môn kia nghiên cứu cái gì, xã hội học nghiên cứu cái gì của cùng chủ đề đó\". Không cần kể hết 6 môn, nói chắc 3–4 môn là đủ, nhưng phải có triết học vì giáo trình nhấn mạnh."
+}
+],
+"hint": [
+"Nguyên tắc chung",
+"Với triết học",
+"Với tâm lý học",
+"Với sử học",
+"Với kinh tế học",
+"Với nhân chủng học (nhân học)",
+"Với chính trị học",
+"Kết luận của giáo trình"
+]
+}
+]
+},
+{
+"n": 2,
+"name": "Sự ra đời của xã hội học",
+"note": "",
+"qs": [
+{
+"n": 3,
+"t": "Phân tích những điều kiện, tiền đề ra đời của xã hội học? Ý nghĩa sự ra đời của xã hội học?",
+"tag": "",
+"b": [
+{
+"k": "h",
+"h": "1. Điều kiện kinh tế – xã hội.",
+"s": 2
+},
+{
+"k": "li",
+"h": "Phương thức sản xuất tư bản chủ nghĩa và <b>cách mạng công nghiệp</b> ở châu Âu thế kỷ XVIII–XIX: lao động công nghiệp thay lao động thủ công, đô thị hóa, lối sống đô thị đẩy lùi lối sống nông thôn; khuôn mẫu xã hội truyền thống bị phá vỡ."
+},
+{
+"k": "li",
+"h": "Nảy sinh nhiều vấn đề xã hội mới: di dân, nghèo đói đô thị, tội phạm, quan hệ cá nhân – xã hội bức xúc."
+},
+{
+"k": "h",
+"h": "2. Điều kiện chính trị.",
+"s": 2
+},
+{
+"k": "li",
+"h": "Các cuộc <b>cách mạng tư sản</b> (nhất là Cách mạng Pháp 1789), thay đổi thể chế chính trị, mâu thuẫn và <b>đấu tranh giai cấp</b> giữa vô sản và tư sản."
+},
+{
+"k": "li",
+"h": "Xã hội mất ổn định → cần một khoa học giúp lập lại trật tự."
+},
+{
+"k": "h",
+"h": "3. Tiền đề tư tưởng, lý luận khoa học.",
+"s": 2
+},
+{
+"k": "li",
+"h": "Tư tưởng khoa học, văn hóa thời Phục Hưng và thời Khai sáng."
+},
+{
+"k": "li",
+"h": "Thành tựu khoa học tự nhiên thế kỷ XVII–XVIII làm thay đổi thế giới quan: thế giới được xem là thể thống nhất, có cấu trúc, có quy luật. Các nhà khoa học xã hội muốn dùng phương pháp tương tự để tìm quy luật xã hội."
+},
+{
+"k": "li",
+"h": "Sự phát triển của triết học, kinh tế chính trị, chủ nghĩa xã hội."
+},
+{
+"k": "h",
+"h": "Ý nghĩa.",
+"s": 2
+},
+{
+"k": "li",
+"h": "Xã hội học ra đời là <b>tất yếu khách quan</b>, đáp ứng hai nhu cầu: <b>nhu cầu thực tiễn</b> (lập lại trật tự, ổn định xã hội) và <b>nhu cầu nhận thức</b> (hiểu và giải quyết vấn đề xã hội mới)."
+},
+{
+"k": "li",
+"h": "Lần đầu tiên xã hội được nghiên cứu như một đối tượng khoa học bằng phương pháp thực nghiệm, khách quan, thay cho suy đoán triết học thuần túy."
+},
+{
+"k": "li",
+"h": "Cung cấp cơ sở khoa học cho quản lý xã hội, hoạch định chính sách."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Cách mạng công nghiệp ở Anh: hàng loạt nông dân lên thành phố làm công nhân, sống trong khu ổ chuột, sinh ra nghèo đói, tội phạm. Xã hội cần một môn khoa học để hiểu và giải quyết."
+},
+{
+"k": "li",
+"h": "Cách mạng Pháp 1789 lật đổ trật tự phong kiến, xã hội rối loạn kéo dài; Comte (người Pháp) muốn tìm \"khoa học về trật tự và tiến bộ\"."
+},
+{
+"k": "li",
+"h": "Liên hệ Việt Nam: sau Đổi mới 1986, di cư, đô thị hóa, phân hóa giàu nghèo xuất hiện mạnh, nên xã hội học ở Việt Nam phát triển nhanh từ thập niên 1990."
+},
+{
+"k": "g",
+"h": "Lý giải: Dễ nhớ theo công thức \"biến động lớn → vấn đề mới → cần môn khoa học mới\". Tất cả điều kiện đều dẫn về một ý: xã hội cũ tan rã, xã hội mới chưa ổn định, nên người ta cần hiểu xã hội để sắp xếp lại nó."
+}
+],
+"hint": [
+"1. Điều kiện kinh tế – xã hội.…",
+"Phương thức sản xuất tư bản chủ nghĩa và…",
+"Nảy sinh nhiều vấn đề xã hội mới",
+"2. Điều kiện chính trị.…",
+"Các cuộc cách mạng tư sản (nhất là Cách…",
+"Xã hội mất ổn định → cần một khoa…",
+"3. Tiền đề tư tưởng, lý luận khoa học.…",
+"Tư tưởng khoa học, văn hóa thời Phục Hưng…",
+"Thành tựu khoa học tự nhiên thế kỷ XVII–XVIII…",
+"Sự phát triển của triết học, kinh tế chính…",
+"Ý nghĩa.…",
+"Xã hội học ra đời là tất yếu khách…",
+"Lần đầu tiên xã hội được nghiên cứu như…",
+"Cung cấp cơ sở khoa học cho quản lý…"
+]
+}
+]
+},
+{
+"n": 3,
+"name": "Các nhà xã hội học kinh điển",
+"note": "",
+"qs": [
+{
+"n": 4,
+"t": "Đóng góp của Auguste Comte (1798–1857)",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "Nhà triết học thực chứng người Pháp; <b>người đặt ra thuật ngữ \"xã hội học\"</b> và được tôn vinh là <b>người khai sinh xã hội học</b>."
+},
+{
+"k": "li",
+"h": "Tác phẩm: <i>Giáo trình triết học thực chứng</i> (1830–1842), <i>Hệ thống chính trị học thực chứng</i> (1851–1854)."
+},
+{
+"k": "li",
+"h": "<b>Phương pháp luận thực chứng:</b> nghiên cứu xã hội bằng quan sát, thực nghiệm, so sánh, phương pháp lịch sử, như khoa học tự nhiên."
+},
+{
+"k": "li",
+"h": "<b>Cơ cấu xã hội học:</b> chia thành <b>tĩnh học xã hội</b> (nghiên cứu cơ cấu, trật tự, sự ổn định) và <b>động học xã hội</b> (nghiên cứu sự vận động, biến đổi, tiến bộ)."
+},
+{
+"k": "li",
+"h": "<b>Quy luật ba giai đoạn</b> phát triển của tư duy và xã hội: <b>thần học</b> (giải thích bằng thần linh) → <b>siêu hình</b> (giải thích bằng khái niệm trừu tượng) → <b>thực chứng</b> (giải thích bằng khoa học)."
+},
+{
+"k": "li",
+"h": "Tin rằng xã hội học sẽ giúp khắc phục khủng hoảng của văn minh phương Tây."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Quy luật ba giai đoạn: thời xưa giải thích mưa là do \"Thần Mưa\" (thần học); sau đó do \"tự nhiên muốn thế\" (siêu hình); nay giải thích bằng khí tượng học (thực chứng)."
+},
+{
+"k": "li",
+"h": "Tĩnh học xã hội giống nghiên cứu \"giải phẫu\" xã hội (gia đình, nhà nước); động học xã hội giống nghiên cứu \"sự lớn lên\" của xã hội."
+},
+{
+"k": "li",
+"h": "Tinh thần thực chứng ngày nay: muốn biết sinh viên nghĩ gì về học trực tuyến thì phải khảo sát, không đoán."
+},
+{
+"k": "g",
+"h": "Lý giải: Tĩnh học và động học xã hội của Comte chính là mầm mống của hai câu hỏi lớn sau này: \"trật tự xã hội\" (chương VII) và \"biến đổi xã hội\" (chương IX). Nói thêm ý này sẽ cho thấy bạn hiểu mạch môn học."
+}
+],
+"hint": [
+"Nhà triết học thực chứng người Pháp; người đặt…",
+"Tác phẩm",
+"Phương pháp luận thực chứng",
+"Cơ cấu xã hội học",
+"Quy luật ba giai đoạn phát triển của tư duy và xã hội",
+"Tin rằng xã hội học sẽ giúp khắc phục…"
+]
+},
+{
+"n": 5,
+"t": "Đóng góp của Các Mác (1818–1883)",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "Nhà kinh tế học, triết học người Đức; chưa bao giờ tự nhận là nhà xã hội học, nhưng được thừa nhận có <b>cống hiến to lớn</b>; là <b>người sáng lập xã hội học mácxít</b>."
+},
+{
+"k": "li",
+"h": "Tác phẩm: <i>Bản thảo kinh tế – triết học</i> (1844), <i>Hệ tư tưởng Đức</i> (1845), <i>Tuyên ngôn Đảng Cộng sản</i> (1848), <i>Ngày 18 tháng Sương mù của Louis Bonaparte</i> (1852), <i>Tư bản</i> (1867)."
+},
+{
+"k": "li",
+"h": "<b>Đối với xã hội học nói chung:</b>"
+},
+{
+"k": "li2",
+"h": "Phân tích cơ cấu xã hội dựa trên <b>cơ cấu kinh tế</b>: địa vị, giá trị, chuẩn mực, hành vi đều bị chi phối bởi quan hệ kinh tế."
+},
+{
+"k": "li2",
+"h": "Lý luận về <b>giai cấp, mâu thuẫn giai cấp, đấu tranh giai cấp</b>: nền móng của <b>thuyết xung đột</b>."
+},
+{
+"k": "li2",
+"h": "Khái niệm <b>tha hóa</b> của người lao động."
+},
+{
+"k": "li",
+"h": "<b>Đối với xã hội học mácxít nói riêng: chủ nghĩa duy vật lịch sử</b> và lý luận <b>hình thái kinh tế – xã hội</b> là cơ sở lý luận, phương pháp luận."
+},
+{
+"k": "li",
+"h": "Lênin kế thừa: nghiên cứu phải dựa trên <b>toàn bộ sự thật</b> liên quan, không trừ ngoại lệ (tinh thần thực nghiệm)."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Mác giải thích: người công nhân không sở hữu máy móc nên phải bán sức lao động, từ đó có quan hệ chủ – thợ và mâu thuẫn về tiền lương."
+},
+{
+"k": "li",
+"h": "Khái niệm tha hóa: công nhân dây chuyền lắp một con ốc cả ngày, không thấy sản phẩm cuối cùng, cảm thấy công việc xa lạ với mình."
+},
+{
+"k": "li",
+"h": "Ngày nay các cuộc đình công đòi tăng lương ở khu công nghiệp vẫn được phân tích bằng lý thuyết xung đột lợi ích của Mác."
+},
+{
+"k": "g",
+"h": "Lý giải: Phương Tây xếp Mác vào \"trường phái xung đột\". Khi bị hỏi Mác đóng góp gì cho xã hội học nói chung (không chỉ mácxít), câu trả lời an toàn là: ông chỉ ra kinh tế và xung đột lợi ích là động lực của biến đổi xã hội."
+}
+],
+"hint": [
+"Nhà kinh tế học, triết học người Đức; chưa…",
+"Tác phẩm",
+"Đối với xã hội học nói chung: Phân tích cơ cấu xã hội dựa trên cơ cấu kinh tế, Lý luận về giai cấp, mâu…, Khái niệm tha hóa của người…",
+"Đối với xã hội học mácxít nói riêng",
+"Lênin kế thừa"
+]
+},
+{
+"n": 6,
+"t": "Đóng góp của Herbert Spencer (1820–1903)",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "Nhà triết học, xã hội học người Anh."
+},
+{
+"k": "li",
+"h": "<b>Thuyết tiến hóa xã hội:</b> áp dụng thuyết tiến hóa (Darwin) vào xã hội. Xã hội tiến hóa từ <b>đơn giản, thuần nhất → đa dạng, phức hợp</b>; hội nhập thông qua phân hóa. Ông cũng thừa nhận có sự vận động ngược lại."
+},
+{
+"k": "li",
+"h": "<b>Quan niệm \"xã hội như một cơ thể sống\" (thuyết cơ thể):</b> mỗi bộ phận có chức năng riêng, phụ thuộc nhau. Đây là tiền đề cho <b>thuyết cấu trúc – chức năng</b>. [bổ sung ngoài giáo trình]"
+},
+{
+"k": "li",
+"h": "<b>Phân loại xã hội: xã hội quân sự</b> (tập trung, cưỡng bức, thời chiến) và <b>xã hội công nghiệp</b> (tự nguyện, hợp tác, thời bình)."
+},
+{
+"k": "li",
+"h": "Nhiều quan điểm bị phê phán (như \"thuyết Darwin xã hội\", cạnh tranh sinh tồn), nhưng ảnh hưởng của ông vẫn được ghi nhận."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Thuyết cơ thể: xã hội như cơ thể người, nhà trường giống \"bộ não\" truyền tri thức, kinh tế giống \"hệ tiêu hóa\" cung cấp nguồn sống."
+},
+{
+"k": "li",
+"h": "Tiến hóa từ đơn giản đến phức tạp: làng xã xưa ai cũng làm ruộng; xã hội hiện đại có hàng nghìn nghề chuyên môn khác nhau."
+},
+{
+"k": "li",
+"h": "Xã hội quân sự và công nghiệp: thời chiến mọi thứ tập trung, mệnh lệnh; thời bình chuyển sang hợp đồng, hợp tác tự nguyện."
+},
+{
+"k": "g",
+"h": "Lý giải: Spencer nối Comte với Durkheim: Comte nói \"xã hội có trật tự\", Spencer nói \"xã hội giống cơ thể, mỗi bộ phận có chức năng\", Durkheim và Parsons phát triển thành thuyết chức năng."
+}
+],
+"hint": [
+"Nhà triết học, xã hội học người Anh.…",
+"Thuyết tiến hóa xã hội",
+"Quan niệm \"xã hội như một cơ thể sống\" (thuyết cơ thể)",
+"Phân loại xã hội",
+"Nhiều quan điểm bị phê phán (như \"thuyết Darwin…"
+]
+},
+{
+"n": 7,
+"t": "Đóng góp của Émile Durkheim (1858–1917)",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "Nhà xã hội học Pháp, <b>\"cha đẻ của xã hội học Pháp\"</b>, người đưa xã hội học thành môn học chính thức ở đại học."
+},
+{
+"k": "li",
+"h": "<i>Phân công lao động xã hội</i> (1893): lý thuyết <b>đoàn kết cơ học và đoàn kết hữu cơ</b> (xem câu 33)."
+},
+{
+"k": "li",
+"h": "<i>Các quy tắc của phương pháp xã hội học</i> (1895): khái niệm <b>sự kiện xã hội</b>; nguyên tắc \"xem sự kiện xã hội như những sự vật\" (xem câu 32)."
+},
+{
+"k": "li",
+"h": "<i>Tự tử</i> (1897): chứng minh hiện tượng tưởng là cá nhân nhất cũng có nguyên nhân xã hội; mẫu mực về dùng thống kê trong xã hội học. [bổ sung ngoài giáo"
+},
+{
+"k": "g",
+"h": "trình]"
+},
+{
+"k": "li",
+"h": "<i>Những hình thức sơ đẳng của đời sống tôn giáo</i> (1912): tôn giáo có chức năng gắn kết cộng đồng."
+},
+{
+"k": "li",
+"h": "Ảnh hưởng rất sâu đến xã hội học phương Tây, là nền tảng của <b>thuyết cấu trúc – chức năng</b>."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Nghiên cứu \"Tự tử\": tỷ lệ tự tử ở người theo đạo Tin Lành cao hơn người theo Công giáo, vì mức độ gắn kết cộng đồng khác nhau."
+},
+{
+"k": "li",
+"h": "Sự kiện xã hội: pháp luật giao thông tồn tại trước khi ta sinh ra và buộc mọi người tuân theo."
+},
+{
+"k": "li",
+"h": "Đoàn kết hữu cơ: trong thành phố, ta không quen người nông dân trồng rau nhưng vẫn phụ thuộc vào họ để có bữa ăn."
+},
+{
+"k": "g",
+"h": "Lý giải: Nếu chỉ nhớ một ý về Durkheim, hãy nhớ: ông chứng minh xã hội có sức mạnh riêng, bên ngoài và áp đặt lên cá nhân. Ví dụ kinh điển là tỷ lệ tự tử khác nhau giữa các nhóm xã hội."
+}
+],
+"hint": [
+"Nhà xã hội học Pháp, \"cha đẻ của xã…",
+"Phân công lao động xã hội (1893)",
+"Các quy tắc của phương pháp xã hội học (1895)",
+"Tự tử (1897)",
+"Những hình thức sơ đẳng của đời sống tôn giáo (1912)",
+"Ảnh hưởng rất sâu đến xã hội học phương…"
+]
+},
+{
+"n": 8,
+"t": "Đóng góp của Max Weber (1864–1920)",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "Nhà xã hội học Đức, <b>\"cha đẻ của xã hội học lý giải (thông hiểu)\"</b>; nhà xã hội học lớn nhất đầu thế kỷ XX."
+},
+{
+"k": "li",
+"h": "Xã hội học là <b>khoa học về hành động xã hội</b>; nhiệm vụ là <b>thông hiểu ý nghĩa chủ quan</b> mà cá nhân gán cho hành động."
+},
+{
+"k": "li",
+"h": "<b>Bốn kiểu hành động xã hội:</b> duy lý – công cụ; duy lý – giá trị; truyền thống; cảm xúc (xem câu 14)."
+},
+{
+"k": "li",
+"h": "<b>Mô hình lý tưởng (ideal type):</b> công cụ để phân tích, so sánh hiện tượng xã hội."
+},
+{
+"k": "li",
+"h": "<i>Đạo đức Tin Lành và tinh thần chủ nghĩa tư bản</i>: hệ giá trị tôn giáo góp phần làm nảy sinh chủ nghĩa tư bản → ý thức, văn hóa cũng tác động ngược lại kinh tế."
+},
+{
+"k": "li",
+"h": "Lý thuyết về <b>quyền lực và ba loại uy quyền</b> (truyền thống, lôi cuốn, hợp pháp – hợp lý); <b>phân tầng đa chiều</b> (của cải, uy tín, quyền lực); <b>bộ máy quan liêu</b> và <b>quá trình hợp lý hóa</b> (xem câu 35)."
+},
+{
+"k": "li",
+"h": "Yêu cầu nhà nghiên cứu <b>khách quan, \"trung lập giá trị\"</b>."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Bốn kiểu hành động: chọn ngành vì lương cao (duy lý – công cụ); trả lại ví nhặt được (duy lý – giá trị); thắp hương ngày rằm (truyền thống); khóc khi nhận tin vui (cảm xúc)."
+},
+{
+"k": "li",
+"h": "Đạo đức Tin Lành: người Tin Lành coi làm giàu chăm chỉ, tiết kiệm là dấu hiệu được Chúa chọn, từ đó tích lũy vốn, thúc đẩy chủ nghĩa tư bản."
+},
+{
+"k": "li",
+"h": "Bộ máy quan liêu: làm căn cước công dân phải theo đúng quy trình, giấy tờ, ai cũng như ai, không phụ thuộc quen biết."
+},
+{
+"k": "g",
+"h": "Lý giải: Weber khác Durkheim ở điểm xuất phát. Durkheim đi từ xã hội xuống cá nhân (xã hội áp đặt), Weber đi từ cá nhân lên xã hội (phải hiểu động cơ của người hành động). So sánh này rất hay được hỏi."
+}
+],
+"hint": [
+"Nhà xã hội học Đức, \"cha đẻ của xã…",
+"Xã hội học là khoa học về hành động…",
+"Bốn kiểu hành động xã hội",
+"Mô hình lý tưởng (ideal type)",
+"Đạo đức Tin Lành và tinh thần chủ nghĩa tư bản",
+"Lý thuyết về quyền lực và ba loại uy…",
+"Yêu cầu nhà nghiên cứu khách quan, \"trung lập…"
+]
+},
+{
+"n": 32,
+"t": "Quan điểm của Durkheim về sự kiện xã hội. Đặc trưng của sự kiện xã hội",
+"tag": "bổ sung ngoài giáo trình",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> sự kiện xã hội là những <b>cách thức hành động, suy nghĩ, cảm nhận tồn tại bên ngoài cá nhân</b> và có <b>sức mạnh cưỡng chế</b> đối với cá nhân. Ví dụ: pháp luật, đạo đức, phong tục, ngôn ngữ, tôn giáo, tỷ lệ tự tử."
+},
+{
+"k": "li",
+"h": "<b>Nguyên tắc phương pháp:</b> \"phải xem xét sự kiện xã hội như những sự vật\", tức nghiên cứu khách quan từ bên ngoài, gạt bỏ định kiến; và giải thích một sự kiện xã hội bằng một sự kiện xã hội khác, không bằng tâm lý cá nhân."
+},
+{
+"k": "li",
+"h": "<b>Đặc trưng:</b>"
+},
+{
+"k": "li2",
+"h": "<b>Tính khách quan (ngoại tại):</b> tồn tại trước và bên ngoài mỗi cá nhân; cá nhân sinh ra đã gặp sẵn."
+},
+{
+"k": "li2",
+"h": "<b>Tính cưỡng chế:</b> áp đặt lên cá nhân; ai vi phạm sẽ bị phản ứng (chế tài pháp luật, dư luận)."
+},
+{
+"k": "li2",
+"h": "<b>Tính phổ biến (tập thể):</b> chung cho nhóm, cộng đồng, không phải của riêng ai."
+},
+{
+"k": "li",
+"h": "Durkheim phân biệt sự kiện xã hội <b>bình thường</b> và <b>bệnh lý</b>; ngay cả tội phạm ở mức nhất định cũng là \"bình thường\" vì xã hội nào cũng có."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Phong tục mừng tuổi ngày Tết: có sẵn khi ta sinh ra (ngoại tại), ai cũng làm (phổ biến), không làm bị coi là thiếu lễ (cưỡng chế)."
+},
+{
+"k": "li",
+"h": "Tiếng Việt: ta không tự chọn ngôn ngữ mẹ đẻ, và nếu nói sai ngữ pháp sẽ bị người khác sửa."
+},
+{
+"k": "li",
+"h": "Tỷ lệ tự tử, tỷ lệ ly hôn của một quốc gia: là con số của cả xã hội, không giải thích được bằng tâm lý của một cá nhân."
+},
+{
+"k": "g",
+"h": "Lý giải: Ba đặc trưng nhớ bằng 3 chữ \"ngoài – ép – chung\". Đây là cách Durkheim tách xã hội học khỏi tâm lý học: xã hội học nghiên cứu cái \"chung, bên ngoài\", không phải cái \"riêng, bên trong\"."
+}
+],
+"hint": [
+"Khái niệm",
+"Nguyên tắc phương pháp",
+"Đặc trưng: Tính khách quan (ngoại tại), Tính cưỡng chế, Tính phổ biến (tập thể)",
+"Durkheim phân biệt sự kiện xã hội bình thường…"
+]
+},
+{
+"n": 33,
+"t": "Quan điểm của Durkheim về đoàn kết xã hội. Phân biệt đoàn kết cơ học và đoàn kết hữu cơ",
+"tag": "bổ sung ngoài giáo trình",
+"b": [
+{
+"k": "li",
+"h": "<b>Đoàn kết xã hội</b> là mối liên kết giữa các cá nhân, nhóm dựa trên niềm tin, giá trị chung và sự phụ thuộc lẫn nhau; là nền tảng của trật tự xã hội. Trình bày trong <i>Phân công lao động xã hội</i> (1893)."
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Tiêu chí</b>",
+"<b>Đoàn kết cơ học</b>",
+"<b>Đoàn kết hữu cơ</b>"
+],
+[
+"Kiểu xã hội",
+"Truyền thống, tiền công nghiệp, quy mô nhỏ",
+"Hiện đại, công nghiệp, quy mô lớn"
+],
+[
+"Cơ sở gắn kết",
+"Sự <b>giống nhau</b>: cùng nghề, cùng niềm tin, lối sống",
+"Sự <b>khác nhau và phụ thuộc lẫn nhau</b> do phân công lao động"
+],
+[
+"Ý thức tập thể",
+"Mạnh, bao trùm cá nhân",
+"Yếu hơn, cá nhân được đề cao"
+],
+[
+"Pháp luật",
+"Luật <b>trấn áp</b> (trừng phạt)",
+"Luật <b>khôi phục</b> (bồi thường, dân sự)"
+],
+[
+"Ví dụ",
+"Làng quê Việt Nam xưa",
+"Thành phố hiện đại: bác sĩ cần nông dân, nông dân cần kỹ sư"
+]
+]
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Đoàn kết cơ học: làng quê xưa, mọi nhà cùng trồng lúa, cùng thờ thành hoàng, ai làm trái lệ làng bị phạt vạ."
+},
+{
+"k": "li",
+"h": "Đoàn kết hữu cơ: ở thành phố, bác sĩ cần người giao hàng, người giao hàng cần kỹ sư phần mềm làm ứng dụng; khác nhau nhưng phụ thuộc nhau."
+},
+{
+"k": "li",
+"h": "Pháp luật: xã hội cơ học dùng luật trấn áp (đánh đòn, đuổi khỏi làng); xã hội hữu cơ dùng luật dân sự (bồi thường hợp đồng)."
+},
+{
+"k": "g",
+"h": "Lý giải: Tên gọi lấy từ sinh học. \"Cơ học\" giống các phân tử giống nhau dính vào nhau; \"hữu cơ\" giống các cơ quan khác nhau trong cơ thể, mỗi cơ quan một việc nhưng không thể thiếu nhau. Phân công lao động càng sâu thì xã hội chuyển từ cơ học sang hữu cơ."
+}
+],
+"hint": [
+"Đoàn kết xã hội",
+"Bảng so sánh: Kiểu xã hội, Cơ sở gắn kết, Ý thức tập thể, Pháp luật, Ví dụ"
+]
+},
+{
+"n": 35,
+"t": "Quan điểm của Max Weber về quá trình hợp lý hóa và mô hình tổ chức quan liêu",
+"tag": "phần lớn bổ sung ngoài giáo trình",
+"b": [
+{
+"k": "h",
+"h": "Hợp lý hóa:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Là xu hướng chủ đạo của xã hội phương Tây hiện đại: hành động <b>duy lý – công cụ</b> (tính toán hiệu quả, mục tiêu – phương tiện) dần thay thế hành động theo truyền thống, cảm xúc, niềm tin tôn giáo."
+},
+{
+"k": "li",
+"h": "Biểu hiện: khoa học thay ma thuật (\"giải ảo thế giới\"), kinh tế tư bản dựa trên hạch toán, pháp luật thành văn, bộ máy hành chính quan liêu."
+},
+{
+"k": "li",
+"h": "Hệ quả hai mặt: tăng hiệu quả nhưng có nguy cơ biến con người thành bánh răng trong <b>\"chiếc lồng sắt\"</b>."
+},
+{
+"k": "h",
+"h": "Mô hình tổ chức quan liêu (bộ máy hành chính lý tưởng):",
+"s": 2
+},
+{
+"k": "li",
+"h": "Phân công lao động rõ ràng, chuyên môn hóa."
+},
+{
+"k": "li",
+"h": "Hệ thống thứ bậc quyền lực chặt chẽ (cấp dưới phục tùng cấp trên)."
+},
+{
+"k": "li",
+"h": "Hoạt động theo <b>quy tắc, văn bản thành văn</b>; mọi việc được lưu hồ sơ."
+},
+{
+"k": "li",
+"h": "<b>Phi cá nhân:</b> đối xử theo quy định, không theo tình cảm."
+},
+{
+"k": "li",
+"h": "Tuyển dụng, đề bạt dựa trên <b>năng lực chuyên môn</b>; làm việc như một nghề, có lương."
+},
+{
+"k": "li",
+"h": "Gắn với loại <b>uy quyền hợp pháp – hợp lý</b>."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Hợp lý hóa: đặt đồ ăn, gọi xe qua ứng dụng, mọi thứ được tính toán theo hiệu quả, thời gian."
+},
+{
+"k": "li",
+"h": "Bộ máy quan liêu hiệu quả: dịch vụ công trực tuyến, thủ tục một cửa có quy trình rõ ràng."
+},
+{
+"k": "li",
+"h": "\"Chiếc lồng sắt\": nhân viên văn phòng chỉ làm theo KPI và quy trình, cảm thấy mình như bánh răng trong cỗ máy."
+},
+{
+"k": "g",
+"h": "Lý giải: Ở Việt Nam chữ \"quan liêu\" mang nghĩa xấu, nhưng với Weber \"bureaucracy\" là mô hình trung tính, hiệu quả nhất cho tổ chức lớn. Nói được sự khác biệt này khi trả lời sẽ được đánh giá cao."
+}
+],
+"hint": [
+"Hợp lý hóa",
+"Là xu hướng chủ đạo của xã hội phương Tây hiện đại",
+"Biểu hiện",
+"Hệ quả hai mặt",
+"Mô hình tổ chức quan liêu (bộ máy hành chính lý tưởng)",
+"Phân công lao động rõ ràng, chuyên môn hóa.…",
+"Hệ thống thứ bậc quyền lực chặt chẽ (cấp…",
+"Hoạt động theo quy tắc, văn bản thành văn;…",
+"Phi cá nhân",
+"Tuyển dụng, đề bạt dựa trên năng lực chuyên…",
+"Gắn với loại uy quyền hợp pháp – hợp…"
+]
+}
+]
+},
+{
+"n": 4,
+"name": "Các lý thuyết xã hội học",
+"note": "Giáo trình chỉ nhắc rải rác các lý thuyết (tương tác biểu trưng ở chương IV, chức năng và xung đột khi bàn về phân tầng ở chương VI). Phần này chủ yếu bổ sung ngoài giáo trình theo kiến thức xã hội học phổ thông.",
+"qs": [
+{
+"n": 28,
+"t": "Thuyết cấu trúc – chức năng: luận điểm cơ bản, đóng góp và hạn chế",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Đại diện:</b> Comte, Spencer, Durkheim (nền móng); T. Parsons, R. K. Merton (hoàn thiện, thế kỷ XX)."
+},
+{
+"k": "li",
+"h": "<b>Luận điểm cơ bản:</b>"
+},
+{
+"k": "li2",
+"h": "Xã hội là một <b>hệ thống</b> gồm nhiều bộ phận (thiết chế: gia đình, giáo dục, kinh tế, chính trị, tôn giáo) liên hệ, phụ thuộc nhau."
+},
+{
+"k": "li2",
+"h": "Mỗi bộ phận có <b>chức năng</b> riêng, góp phần duy trì sự tồn tại của toàn hệ thống."
+},
+{
+"k": "li2",
+"h": "Xã hội có xu hướng <b>cân bằng, ổn định</b>; trật tự dựa trên <b>sự đồng thuận</b> về giá trị, chuẩn mực."
+},
+{
+"k": "li2",
+"h": "Biến đổi diễn ra <b>từ từ, tiệm tiến</b>; một bộ phận thay đổi thì các bộ phận khác điều chỉnh theo."
+},
+{
+"k": "li2",
+"h": "Parsons: mọi hệ thống phải thực hiện 4 chức năng <b>AGIL</b> (Thích nghi, Đạt mục tiêu, Liên kết, Duy trì khuôn mẫu)."
+},
+{
+"k": "li",
+"h": "<b>Đóng góp:</b> cho cái nhìn tổng thể, vĩ mô; giải thích được sự ổn định, gắn kết của xã hội; khái niệm chức năng hiển hiện/tiềm ẩn, phản chức năng rất hữu ích."
+},
+{
+"k": "li",
+"h": "<b>Hạn chế:</b> quá nhấn mạnh ổn định, đồng thuận nên <b>khó giải thích xung đột, biến đổi đột ngột, cách mạng</b>; có xu hướng <b>bảo thủ</b>, biện minh cho bất bình đẳng (\"cái gì tồn tại là có chức năng\"); xem nhẹ vai trò chủ động của cá nhân."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Gia đình có chức năng sinh sản, nuôi dạy con; nhà trường truyền tri thức; kinh tế cung cấp của cải; các bộ phận phụ thuộc nhau."
+},
+{
+"k": "li",
+"h": "Khi dịch COVID-19 làm trường đóng cửa, gia đình phải gánh thêm chức năng giáo dục, cho thấy các bộ phận điều chỉnh để giữ cân bằng."
+},
+{
+"k": "li",
+"h": "Hạn chế: thuyết này khó giải thích các cuộc cách mạng làm thay đổi toàn bộ xã hội trong thời gian ngắn."
+},
+{
+"k": "g",
+"h": "Lý giải: Hình ảnh dễ nhớ nhất: xã hội như cơ thể người, tim, phổi, gan mỗi bộ phận một việc, cùng giữ cơ thể sống. Hạn chế cũng từ hình ảnh này mà ra: cơ thể khỏe thì mọi bộ phận hòa hợp, nhưng xã hội thật thì có tranh chấp lợi ích."
+}
+],
+"hint": [
+"Đại diện",
+"Luận điểm cơ bản: Xã hội là một hệ thống…, Mỗi bộ phận có chức năng…, Xã hội có xu hướng cân…, Biến đổi diễn ra từ từ,…, Parsons",
+"Đóng góp",
+"Hạn chế"
+]
+},
+{
+"n": 29,
+"t": "Thuyết xung đột xã hội: luận điểm cơ bản, đóng góp và hạn chế",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Đại diện:</b> K. Marx (nền móng); M. Weber; R. Dahrendorf, L. Coser, C. W. Mills."
+},
+{
+"k": "li",
+"h": "<b>Luận điểm cơ bản:</b>"
+},
+{
+"k": "li2",
+"h": "Xã hội gồm các nhóm có <b>lợi ích khác nhau, đối lập nhau</b> do phân phối không đều các nguồn lực khan hiếm (của cải, quyền lực, uy tín)."
+},
+{
+"k": "li2",
+"h": "<b>Xung đột là tất yếu, phổ biến</b>; là <b>động lực của biến đổi xã hội</b>."
+},
+{
+"k": "li2",
+"h": "Trật tự xã hội không dựa trên đồng thuận mà do <b>nhóm thống trị áp đặt</b> bằng quyền lực, cưỡng chế, hệ tư tưởng."
+},
+{
+"k": "li2",
+"h": "Marx: xung đột căn bản là giữa giai cấp sở hữu và không sở hữu tư liệu sản xuất. Coser: xung đột còn có <b>chức năng tích cực</b> (tăng gắn kết nội bộ nhóm, thúc đẩy đổi mới)."
+},
+{
+"k": "li",
+"h": "<b>Đóng góp:</b> giải thích được bất bình đẳng, quyền lực, biến đổi và cách mạng xã hội; vạch ra mặt trái của xã hội mà thuyết chức năng bỏ qua."
+},
+{
+"k": "li",
+"h": "<b>Hạn chế:</b> quá nhấn mạnh xung đột, <b>xem nhẹ đồng thuận, hợp tác</b> và sự ổn định; thiên về vĩ mô, ít chú ý tương tác cá nhân hằng ngày."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Công nhân đình công đòi tăng lương, chủ doanh nghiệp muốn giảm chi phí: xung đột lợi ích."
+},
+{
+"k": "li",
+"h": "Phong trào đòi bình đẳng giới đã dẫn đến luật bình đẳng giới và nhiều chính sách mới: xung đột là động lực biến đổi."
+},
+{
+"k": "li",
+"h": "Coser: khi lớp bị thầy cô phạt chung, các thành viên lại đoàn kết với nhau hơn (xung đột có chức năng gắn kết)."
+},
+{
+"k": "g",
+"h": "Lý giải: Thuyết xung đột là \"mặt kia của đồng xu\" so với thuyết chức năng. Hỏi gì về thuyết này bạn cứ nghĩ: ai được lợi, ai bị thiệt, ai có quyền lực."
+}
+],
+"hint": [
+"Đại diện",
+"Luận điểm cơ bản: Xã hội gồm các nhóm có…, Xung đột là tất yếu, phổ biến, Trật tự xã hội không dựa…, Marx",
+"Đóng góp",
+"Hạn chế"
+]
+},
+{
+"n": 30,
+"t": "So sánh thuyết cấu trúc – chức năng và thuyết xung đột",
+"tag": "",
+"b": [
+{
+"k": "t",
+"r": [
+[
+"<b>Tiêu chí</b>",
+"<b>Cấu trúc – chức năng</b>",
+"<b>Xung đột</b>"
+],
+[
+"Hình ảnh xã hội",
+"Hệ thống thống nhất, như cơ thể",
+"Đấu trường giữa các nhóm lợi ích"
+],
+[
+"Trạng thái chủ đạo",
+"Ổn định, cân bằng",
+"Mâu thuẫn, biến đổi"
+],
+[
+"Cơ sở trật tự",
+"Đồng thuận giá trị",
+"Áp đặt, cưỡng chế của nhóm thống trị"
+],
+[
+"Biến đổi",
+"Từ từ, tiệm tiến; xung đột là \"bệnh lý\"",
+"Do xung đột, có thể đột biến; xung đột là động lực"
+],
+[
+"Bất bình đẳng",
+"Cần thiết, có chức năng",
+"Bất công, do bóc lột"
+],
+[
+"Câu hỏi chính",
+"Bộ phận này đóng góp gì cho xã hội?",
+"Ai được lợi từ tình trạng này?"
+]
+]
+},
+{
+"k": "li",
+"h": "<b>Giống nhau:</b> đều là lý thuyết <b>vĩ mô</b>, xem xã hội như một cơ cấu tổng thể; đều coi cơ cấu xã hội tác động mạnh tới cá nhân."
+},
+{
+"k": "li",
+"h": "<b>Kết luận:</b> hai lý thuyết <b>bổ sung cho nhau</b>; xã hội thực tế vừa có đồng thuận vừa có xung đột."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Học phí đại học tăng: thuyết chức năng nói học phí cao giúp nâng chất lượng đào tạo; thuyết xung đột nói nó loại sinh viên nghèo khỏi cơ hội học tập."
+},
+{
+"k": "li",
+"h": "Kỳ thi tuyển sinh: chức năng là chọn người giỏi; xung đột là học sinh có tiền học thêm luyện thi có lợi thế hơn."
+},
+{
+"k": "li",
+"h": "Thu nhập cao của bác sĩ: chức năng là thưởng cho người đào tạo lâu; xung đột là các nhóm nghề có quyền lực giữ lợi ích riêng."
+}
+],
+"hint": [
+"Bảng so sánh: Hình ảnh xã hội, Trạng thái chủ đạo, Cơ sở trật tự, Biến đổi, Bất bình đẳng, Câu hỏi chính",
+"Giống nhau",
+"Kết luận"
+]
+},
+{
+"n": 31,
+"t": "So sánh thuyết cấu trúc – chức năng, thuyết xung đột và thuyết tương tác biểu trưng",
+"tag": "",
+"b": [
+{
+"k": "t",
+"r": [
+[
+"<b>Tiêu chí</b>",
+"<b>Chức năng</b>",
+"<b>Xung đột</b>",
+"<b>Tương tác biểu trưng</b>"
+],
+[
+"Cấp độ",
+"Vĩ mô",
+"Vĩ mô",
+"<b>Vi mô</b>"
+],
+[
+"Xã hội là",
+"Hệ thống ổn định",
+"Các nhóm tranh giành lợi ích",
+"Sản phẩm của tương tác hằng ngày giữa cá nhân"
+],
+[
+"Trọng tâm",
+"Chức năng, ổn định",
+"Quyền lực, bất bình đẳng",
+"<b>Ý nghĩa, biểu tượng</b>, cách con người diễn giải"
+],
+[
+"Đại diện",
+"Durkheim, Parsons, Merton",
+"Marx, Dahrendorf, Coser",
+"G. H. Mead, H. Blumer, E. Goffman"
+],
+[
+"Ví dụ: hiện tượng ly hôn tăng",
+"Gia đình suy giảm chức năng, xã hội mất cân bằng",
+"Phụ nữ độc lập kinh tế hơn, không chấp nhận bất bình đẳng giới",
+"Ý nghĩa của \"hôn nhân\", \"ly hôn\" thay đổi trong cách nhìn của các cặp đôi"
+]
+]
+},
+{
+"k": "li",
+"h": "<b>Kết luận:</b> mỗi lý thuyết soi một góc; kết hợp cả ba mới hiểu đầy đủ một hiện tượng xã hội."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Hiện tượng ly hôn tăng: chức năng (gia đình suy giảm chức năng), xung đột (phụ nữ độc lập kinh tế, không chấp nhận bất bình đẳng), tương tác biểu trưng (ý nghĩa của \"hôn nhân\" thay đổi trong mắt các cặp đôi)."
+},
+{
+"k": "li",
+"h": "Hiện tượng nghiện mạng xã hội: chức năng (mạng xã hội giúp kết nối), xung đột (các công ty công nghệ thu lợi từ sự chú ý của người dùng), tương tác biểu trưng (\"like\" thành biểu tượng của sự công nhận)."
+},
+{
+"k": "li",
+"h": "Hiện tượng học thêm tràn lan: chức năng (bổ sung kiến thức), xung đột (bất bình đẳng giữa nhà giàu và nghèo), tương tác biểu trưng (\"đi học thêm\" thành dấu hiệu của học sinh chăm)."
+},
+{
+"k": "g",
+"h": "Lý giải: Câu so sánh nên luôn kèm một ví dụ cụ thể chạy qua cả ba thuyết như hàng cuối bảng. Đây là cách nhanh nhất cho thấy bạn hiểu thật, không học vẹt."
+}
+],
+"hint": [
+"Bảng so sánh: Cấp độ, Xã hội là, Trọng tâm, Đại diện, Ví dụ: hiện tượng ly hôn tăng",
+"Kết luận"
+]
+},
+{
+"n": 34,
+"t": "Quan điểm của Robert K. Merton về chức năng xã hội. Phân biệt chức năng hiển hiện và tiềm ẩn",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "Merton (1910–2003, Mỹ) phát triển thuyết chức năng, phê phán Parsons quá khái quát; đề xuất <b>\"lý thuyết tầm trung\"</b>."
+},
+{
+"k": "li",
+"h": "Ba ý quan trọng:"
+},
+{
+"k": "li2",
+"h": "Không phải mọi bộ phận đều có lợi cho hệ thống: có <b>chức năng</b> (góp phần duy trì) và <b>phản chức năng</b> (gây hại, làm suy yếu hệ thống)."
+},
+{
+"k": "li2",
+"h": "Một bộ phận có thể có chức năng với nhóm này nhưng phản chức năng với nhóm khác."
+},
+{
+"k": "li2",
+"h": "Phân biệt <b>chức năng hiển hiện</b> và <b>chức năng tiềm ẩn</b>."
+},
+{
+"k": "li",
+"h": "<b>Chức năng hiển hiện:</b> hệ quả <b>có chủ định, được dự kiến và được thừa nhận</b> rõ ràng."
+},
+{
+"k": "li",
+"h": "<b>Chức năng tiềm ẩn:</b> hệ quả <b>không chủ định, không được nhận ra</b> một cách hiển nhiên."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Trường đại học: hiển hiện là đào tạo, cấp bằng; tiềm ẩn là nơi kết bạn, xây mạng lưới quan hệ, tìm bạn đời."
+},
+{
+"k": "li",
+"h": "Lễ hội: hiển hiện là cầu mùa, vui chơi; tiềm ẩn là tăng gắn kết cộng đồng; phản chức năng là tắc đường, rác thải."
+},
+{
+"k": "li",
+"h": "Luật cấm cờ bạc (ví dụ của P. Berger): hiển hiện là hạn chế cờ bạc; phản chức năng tiềm ẩn là tạo ra đường dây cờ bạc ngầm."
+},
+{
+"k": "g",
+"h": "Lý giải: Giáo trình (chương V, chức năng của thiết chế) cũng nhắc chức năng \"công khai\" và \"tiềm ẩn (lặn)\". Đó chính là ý của Merton, chỉ khác tên gọi. Nếu cô hỏi, bạn có thể nói \"giáo trình gọi là chức năng công khai và chức năng lặn\"."
+}
+],
+"hint": [
+"Merton (1910–2003, Mỹ) phát triển thuyết chức năng, phê…",
+"Ba ý quan trọng: Không phải mọi bộ phận đều có lợi cho hệ thống, Một bộ phận có thể có…, Phân biệt chức năng hiển hiện…",
+"Chức năng hiển hiện",
+"Chức năng tiềm ẩn"
+]
+},
+{
+"n": 52,
+"t": "Cách tiếp cận của thuyết cấu trúc – chức năng và thuyết xung đột đối với phân tầng xã hội",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Thuyết chức năng (Davis &amp; Moore, Parsons):</b>"
+},
+{
+"k": "li2",
+"h": "Phân tầng là <b>tất yếu, phổ biến và có chức năng</b> tích cực."
+},
+{
+"k": "li2",
+"h": "Các vị trí trong xã hội có tầm quan trọng khác nhau; vị trí quan trọng, đòi hỏi tài năng, đào tạo lâu thì phải có <b>phần thưởng cao</b> (thu nhập, uy tín) để thu hút người giỏi nhất."
+},
+{
+"k": "li2",
+"h": "Như vậy phân tầng giúp xã hội vận hành hiệu quả; mỗi tầng lớp có chức năng riêng."
+},
+{
+"k": "li",
+"h": "<b>Thuyết xung đột (Marx, Weber, Tumin):</b>"
+},
+{
+"k": "li2",
+"h": "Phân tầng là kết quả của <b>sự chiếm hữu và tranh giành</b> nguồn lực khan hiếm; nhóm có quyền lực giữ đặc quyền và truyền lại cho con cháu."
+},
+{
+"k": "li2",
+"h": "Phân tầng <b>không công bằng</b>, gây xung đột; là cơ sở của bóc lột."
+},
+{
+"k": "li2",
+"h": "Marx: dựa trên quan hệ sở hữu tư liệu sản xuất. Weber: đa chiều, gồm của cải, uy tín, quyền lực."
+},
+{
+"k": "li2",
+"h": "Phê phán thuyết chức năng: nhiều người tài không có cơ hội vì xuất thân; nhiều nghề rất cần (công nhân vệ sinh) nhưng thu nhập thấp."
+},
+{
+"k": "li",
+"h": "<b>Kết luận:</b> thuyết chức năng giải thích được vì sao phân tầng tồn tại phổ biến; thuyết xung đột giải thích được mặt bất công và động lực biến đổi. Cần kết hợp cả hai."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Thuyết chức năng: phi công, bác sĩ phẫu thuật được trả lương cao vì công việc quan trọng và đào tạo lâu."
+},
+{
+"k": "li",
+"h": "Thuyết xung đột: công nhân vệ sinh môi trường rất cần cho xã hội nhưng thu nhập thấp; con nhà giàu kế thừa tài sản không cần năng lực."
+},
+{
+"k": "li",
+"h": "Thuyết xung đột: nhiều người tài ở vùng sâu vùng xa không có cơ hội học hành nên không phát huy được năng lực."
+},
+{
+"k": "g",
+"h": "Lý giải: Giáo trình (chương VI, mục phân tầng) có nhắc đúng hai hướng này: hướng mácxít nhấn mạnh xung đột, hướng các nhà xã hội học Mỹ (Moore, Parsons) nhấn mạnh chức năng. Đây là câu có trong giáo trình, nên trả lời chắc."
+}
+],
+"hint": [
+"Thuyết chức năng (Davis & Moore, Parsons): Phân tầng là tất yếu, phổ…, Các vị trí trong xã hội…, Như vậy phân tầng giúp xã…",
+"Thuyết xung đột (Marx, Weber, Tumin): Phân tầng là kết quả của…, Phân tầng không công bằng, gây…, Marx, Phê phán thuyết chức năng",
+"Kết luận"
+]
+}
+]
+},
+{
+"n": 5,
+"name": "Các phương pháp thu thập thông tin",
+"note": "",
+"qs": [
+{
+"n": 36,
+"t": "Phân biệt nghiên cứu định lượng và định tính. Ưu điểm và hạn chế",
+"tag": "phần lớn bổ sung ngoài giáo trình",
+"b": [
+{
+"k": "t",
+"r": [
+[
+"<b>Tiêu chí</b>",
+"<b>Định lượng</b>",
+"<b>Định tính</b>"
+],
+[
+"Mục đích",
+"Đo lường, thống kê, kiểm định giả thuyết; trả lời \"bao nhiêu, mức độ nào\"",
+"Tìm hiểu sâu ý nghĩa, động cơ, quá trình; trả lời \"vì sao, như thế nào\""
+],
+[
+"Dữ liệu",
+"Con số",
+"Lời nói, văn bản, hình ảnh, quan sát"
+],
+[
+"Mẫu",
+"Lớn, chọn ngẫu nhiên, đại diện",
+"Nhỏ, chọn có chủ đích"
+],
+[
+"Công cụ",
+"Bảng hỏi (ankét), thống kê",
+"Phỏng vấn sâu, thảo luận nhóm, quan sát tham dự"
+],
+[
+"Ưu điểm",
+"Khách quan, suy rộng ra tổng thể, so sánh được",
+"Hiểu sâu, linh hoạt, phát hiện vấn đề mới"
+],
+[
+"Hạn chế",
+"Hời hợt, khó hiểu động cơ sâu; phụ thuộc chất lượng bảng hỏi",
+"Khó suy rộng; phụ thuộc chủ quan người nghiên cứu; tốn thời gian"
+]
+]
+},
+{
+"k": "li",
+"h": "<b>Kết luận:</b> hai cách tiếp cận <b>bổ sung cho nhau</b>; nhiều nghiên cứu kết hợp cả hai."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Định lượng: khảo sát 500 sinh viên để biết bao nhiêu % đi làm thêm."
+},
+{
+"k": "li",
+"h": "Định tính: phỏng vấn sâu 15 sinh viên để hiểu vì sao các bạn vẫn đi làm thêm dù ảnh hưởng điểm số."
+},
+{
+"k": "li",
+"h": "Kết hợp: Tổng điều tra dân số (định lượng) cùng thảo luận nhóm với người di cư (định tính) để hiểu đời sống lao động di cư."
+}
+],
+"hint": [
+"Bảng so sánh: Mục đích, Dữ liệu, Mẫu, Công cụ, Ưu điểm, Hạn chế",
+"Kết luận"
+]
+},
+{
+"n": 37,
+"t": "Phương pháp điều tra bằng bảng hỏi (trưng cầu ý kiến, ankét): đặc điểm, ưu điểm, hạn chế",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Đặc điểm:</b> người được hỏi <b>tự đọc và tự ghi câu trả lời</b> vào bảng hỏi do điều tra viên phát. Nguồn thông tin là câu trả lời, phản ánh quan điểm, thái độ, ý thức của họ."
+},
+{
+"k": "li",
+"h": "<b>Bảng hỏi:</b> tập hợp câu hỏi sắp xếp theo nguyên tắc tâm lý, logic; gồm phần mở đầu (giới thiệu mục đích, hướng dẫn, cảm ơn), phần nội dung, phần kết thúc."
+},
+{
+"k": "li",
+"h": "<b>Các loại câu hỏi:</b> theo hình thức: <b>đóng, mở, kết hợp</b>; theo nội dung: <b>sự kiện, nội dung, chức năng</b> (câu hỏi lọc, tiếp xúc...)."
+},
+{
+"k": "li",
+"h": "<b>Hình thức:</b> phát tại nơi làm việc, qua bưu điện, trưng cầu nhóm, qua báo chí, mạng internet."
+},
+{
+"k": "li",
+"h": "<b>Ưu điểm:</b> thu thập được thông tin từ <b>số lượng lớn</b> người trong thời gian ngắn, chi phí thấp; người trả lời ẩn danh nên mạnh dạn hơn với câu hỏi nhạy cảm; dễ xử lý thống kê."
+},
+{
+"k": "li",
+"h": "<b>Hạn chế:</b> bảng hỏi có thể <b>bị thu chậm hoặc thất lạc</b>; người trả lời <b>bỏ sót câu</b>, hiểu sai câu hỏi mà không ai giải thích; không kiểm soát được ai thực sự trả lời; đòi hỏi rất cao về kỹ thuật lập bảng hỏi."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Phiếu lấy ý kiến người học về giảng viên cuối học kỳ."
+},
+{
+"k": "li",
+"h": "Khảo sát Google Form về thói quen dùng mạng xã hội của sinh viên."
+},
+{
+"k": "li",
+"h": "Hạn chế: phát 300 phiếu nhưng chỉ thu về 180 phiếu, nhiều phiếu bỏ trống câu hỏi về thu nhập."
+},
+{
+"k": "g",
+"h": "Lý giải: Yêu cầu khi đặt câu hỏi (giáo trình nêu 5 yêu cầu) có thể bị hỏi thêm: rõ ràng, một nghĩa; đo lường được; phù hợp đối tượng; tế nhị với câu nhạy cảm; đúng mục đích. Nhớ ý \"câu hỏi kép\" (hỏi hai ý một lúc) là lỗi kinh điển."
+}
+],
+"hint": [
+"Đặc điểm",
+"Bảng hỏi",
+"Các loại câu hỏi",
+"Hình thức",
+"Ưu điểm",
+"Hạn chế"
+]
+},
+{
+"n": 38,
+"t": "Phương pháp phỏng vấn: đặc điểm, ưu điểm, hạn chế",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Đặc điểm:</b> thu thập thông tin qua <b>hỏi – đáp trực tiếp</b> (mặt đối mặt hoặc qua điện thoại) giữa người phỏng vấn và người trả lời; có tác động tâm lý – xã hội trực tiếp."
+},
+{
+"k": "li",
+"h": "Nguồn thông tin gồm <b>câu trả lời</b> và cả <b>hành vi, thái độ</b> mà người phỏng vấn quan sát được trong lúc hỏi."
+},
+{
+"k": "li",
+"h": "<b>Hai loại chính: phỏng vấn theo bảng hỏi</b> (chuẩn hóa, câu hỏi cố định) và <b>phỏng vấn sâu</b> (tự do, chỉ có các chủ đề định hướng)."
+},
+{
+"k": "li",
+"h": "<b>Ưu điểm:</b> tỷ lệ trả lời cao; giải thích được câu hỏi khi người trả lời chưa hiểu; <b>hỏi sâu, hỏi thêm</b> được; quan sát được phản ứng; dùng được với người không biết chữ."
+},
+{
+"k": "li",
+"h": "<b>Hạn chế: tốn thời gian, kinh phí</b>, số người hỏi được ít; kết quả phụ thuộc <b>trình độ, kỹ năng và sự khách quan của người phỏng vấn</b>; người trả lời có thể ngại nói thật với câu hỏi nhạy cảm."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Phỏng vấn sâu: nói chuyện 1–2 tiếng với một công nhân nhập cư về cuộc sống ở khu trọ."
+},
+{
+"k": "li",
+"h": "Phỏng vấn theo bảng hỏi: điều tra viên Tổng cục Thống kê đến từng hộ hỏi theo phiếu có sẵn."
+},
+{
+"k": "li",
+"h": "Ưu điểm: hỏi được người cao tuổi không biết chữ; nhận ra người trả lời ngập ngừng khi bị hỏi về chuyện nhạy cảm."
+}
+],
+"hint": [
+"Đặc điểm",
+"Nguồn thông tin gồm câu trả lời và cả…",
+"Hai loại chính",
+"Ưu điểm",
+"Hạn chế"
+]
+},
+{
+"n": 39,
+"t": "Phương pháp quan sát. Phân biệt quan sát tham dự và không tham dự",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> thu thập thông tin qua <b>tri giác trực tiếp</b> (nghe, nhìn) về hiện tượng, quá trình xã hội, dựa trên đề tài và mục tiêu nghiên cứu."
+},
+{
+"k": "li",
+"h": "<b>Khác quan sát thông thường:</b> có mục tiêu xác định; theo phương thức nhất định; ghi chép theo cách thức nhất định; thông tin được kiểm tra độ ổn định."
+},
+{
+"k": "li",
+"h": "<b>Vai trò:</b> thường <b>bổ trợ</b> cho phương pháp khác; dùng khi không thể thu thông tin cách khác, hoặc để kiểm tra giả thuyết, kết quả."
+},
+{
+"k": "li",
+"h": "<b>Phân loại:</b> theo tính kế hoạch: <b>có cấu trúc</b> và <b>tự do</b>; theo vị trí người quan sát: <b>tham dự</b> và <b>không tham dự</b>; theo tính công khai: <b>công khai</b> và <b>bí mật</b>."
+},
+{
+"k": "li",
+"h": "<b>Ưu điểm:</b> thông tin trực tiếp, sinh động, khách quan về hành vi thực tế (cái người ta làm, không chỉ cái người ta nói)."
+},
+{
+"k": "li",
+"h": "<b>Hạn chế:</b> tính bao quát thấp; khó thấy liên hệ bên trong; phụ thuộc năng lực, quan điểm, tâm lý người quan sát."
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Quan sát tham dự</b>",
+"<b>Quan sát không tham dự</b>"
+],
+[
+"Người nghiên cứu <b>trở thành thành viên</b>, tham gia vào hoạt động của nhóm được quan sát",
+"Người nghiên cứu <b>đứng ngoài</b>, không tham gia hoạt động của nhóm"
+],
+[
+"Hiểu sâu, \"từ bên trong\"; thấy được ý nghĩa hành vi",
+"Khách quan hơn; ít ảnh hưởng đến đối tượng"
+],
+[
+"Dễ mất khách quan do cảm tình; có thể làm thay đổi hành vi nhóm; vấn đề đạo đức nếu quan sát bí mật",
+"Chỉ thấy bề ngoài, khó hiểu động cơ"
+],
+[
+"Ví dụ: làm công nhân 3 tháng trong nhà máy để nghiên cứu đời sống công nhân",
+"Ngồi ở góc ngã tư đếm số người vượt đèn đỏ"
+]
+]
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Quan sát tham dự: nhà nghiên cứu làm công nhân 3 tháng trong nhà máy để hiểu đời sống công nhân."
+},
+{
+"k": "li",
+"h": "Quan sát không tham dự: đứng ở ngã tư đếm số người vượt đèn đỏ trong giờ cao điểm."
+},
+{
+"k": "li",
+"h": "Quan sát có cấu trúc: dùng bảng ghi sẵn để đếm số lần sinh viên phát biểu trong giờ học."
+}
+],
+"hint": [
+"Khái niệm",
+"Khác quan sát thông thường",
+"Vai trò",
+"Phân loại",
+"Ưu điểm",
+"Hạn chế",
+"Bảng: Quan sát tham dự / Quan sát không tham dự"
+]
+}
+]
+},
+{
+"n": 6,
+"name": "Giả thuyết, biến số và các mối quan hệ",
+"note": "",
+"qs": [
+{
+"n": 40,
+"t": "Giả thuyết nghiên cứu là gì? Phân biệt biến độc lập và biến phụ thuộc",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Giả thuyết:</b> là <b>dự đoán khoa học</b> về kết quả nghiên cứu, về cơ cấu, bản chất, cơ chế của đối tượng; là câu trả lời giả định, sẽ được kiểm chứng. Giả thuyết cụ thể hóa mục tiêu nghiên cứu và là công cụ tổ chức quá trình nghiên cứu."
+},
+{
+"k": "li",
+"h": "<b>Yêu cầu:</b> dựa trên tri thức có sẵn; không trái với quy luật đã được chứng minh; <b>phải kiểm tra được</b> bằng thực nghiệm."
+},
+{
+"k": "li",
+"h": "<b>Ba loại:</b> giả thuyết <b>mô tả</b> (hiện trạng ra sao), <b>giải thích</b> (vì sao, nguyên nhân), <b>xu hướng</b> (sẽ biến đổi thế nào)."
+},
+{
+"k": "li",
+"h": "<b>Biến độc lập:</b> yếu tố <b>tác động, là nguyên nhân</b>, được người nghiên cứu xem xét như cái gây ảnh hưởng."
+},
+{
+"k": "li",
+"h": "<b>Biến phụ thuộc:</b> yếu tố <b>chịu tác động, là kết quả</b>, thay đổi theo biến độc lập."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Giả thuyết: \"Sinh viên làm thêm trên 20 giờ/tuần có điểm trung bình thấp hơn\". Biến độc lập: số giờ làm thêm; biến phụ thuộc: điểm trung bình."
+},
+{
+"k": "li",
+"h": "Giả thuyết: \"Người có học vấn cao hơn thì có thu nhập cao hơn\". Biến độc lập: học vấn; biến phụ thuộc: thu nhập."
+},
+{
+"k": "li",
+"h": "Ba loại giả thuyết: mô tả (\"đa số sinh viên dùng TikTok trên 2 giờ/ngày\"), giải thích (\"vì thiếu hoạt động ngoại khóa\"), xu hướng (\"thời gian dùng sẽ tăng\")."
+},
+{
+"k": "g",
+"h": "Lý giải: Mẹo nhận biến: đặt câu \"X ảnh hưởng đến Y\". X là biến độc lập, Y là biến phụ thuộc. Cùng một biến có thể là độc lập ở nghiên cứu này nhưng phụ thuộc ở nghiên cứu khác (ví dụ học vấn)."
+}
+],
+"hint": [
+"Giả thuyết",
+"Yêu cầu",
+"Ba loại",
+"Biến độc lập",
+"Biến phụ thuộc"
+]
+},
+{
+"n": 41,
+"t": "Phân biệt mối quan hệ tương quan và nhân quả",
+"tag": "bổ sung ngoài giáo trình",
+"b": [
+{
+"k": "li",
+"h": "<b>Tương quan:</b> hai biến <b>biến đổi cùng nhau</b> (cùng tăng, cùng giảm, hoặc ngược chiều) nhưng <b>chưa chắc cái này gây ra cái kia</b>."
+},
+{
+"k": "li",
+"h": "<b>Nhân quả:</b> sự thay đổi của biến này <b>trực tiếp gây ra</b> sự thay đổi của biến kia."
+},
+{
+"k": "li",
+"h": "<b>Ba điều kiện để kết luận nhân quả:</b>"
+},
+{
+"k": "li2",
+"h": "Có tương quan giữa hai biến."
+},
+{
+"k": "li2",
+"h": "<b>Trình tự thời gian:</b> nguyên nhân xảy ra trước kết quả."
+},
+{
+"k": "li2",
+"h": "<b>Loại trừ biến thứ ba</b> (không phải do một yếu tố khác cùng tác động lên cả hai, gọi là \"tương quan giả\")."
+},
+{
+"k": "li",
+"h": "<b>Nguyên tắc:</b> \"tương quan không đồng nghĩa với nhân quả\"."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Số chùa và số vụ trộm cùng tăng ở các tỉnh (tương quan) nhưng chùa không gây ra trộm; biến thứ ba là quy mô dân số."
+},
+{
+"k": "li",
+"h": "Mùa hè, doanh số kem và số vụ đuối nước cùng tăng; nguyên nhân chung là thời tiết nóng."
+},
+{
+"k": "li",
+"h": "Hút thuốc lá gây ung thư phổi: đã chứng minh được trình tự thời gian và loại trừ yếu tố khác, nên là quan hệ nhân quả."
+},
+{
+"k": "g",
+"h": "Lý giải: Weber cho rằng trong khoa học xã hội khó xác lập nhân quả chặt chẽ như khoa học tự nhiên (giáo trình có nhắc). Đây là ý có thể nói thêm để cho thấy bạn nối được với chương II."
+}
+],
+"hint": [
+"Tương quan",
+"Nhân quả",
+"Ba điều kiện để kết luận nhân quả: Có tương quan giữa hai biến.…, Trình tự thời gian, Loại trừ biến thứ ba",
+"Nguyên tắc"
+]
+}
+]
+},
+{
+"n": 7,
+"name": "Hành động xã hội và tương tác xã hội",
+"note": "",
+"qs": [
+{
+"n": 13,
+"t": "Khái niệm hành động xã hội. Phân biệt hành động xã hội và hành vi xã hội",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Định nghĩa của M. Weber</b> (được coi là hoàn chỉnh nhất): hành động xã hội là <b>hành vi mà chủ thể gắn cho nó một ý nghĩa chủ quan</b> nhất định và <b>hướng tới người khác</b>. Nhấn mạnh <b>động cơ bên trong</b> là nguyên nhân của hành động."
+},
+{
+"k": "li",
+"h": "<b>Đặc điểm:</b> có <b>ý thức, có mục đích</b>; mang <b>tính xã hội</b>; gắn với nhu cầu, lợi ích, định hướng giá trị; là cốt lõi của quan hệ con người – xã hội."
+},
+{
+"k": "li",
+"h": "<b>Cấu trúc:</b> nhu cầu → động cơ → mục đích; chủ thể; hoàn cảnh (môi trường) hành động; công cụ, phương tiện."
+},
+{
+"k": "li",
+"h": "<b>Ba dấu hiệu theo Parsons</b> (phân biệt với hành động bản năng): có <b>cơ chế biểu tượng</b> (ngôn ngữ, giá trị); có <b>tính chuẩn mực</b>; có <b>tính duy lý</b>."
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Hành vi (thuyết hành vi chính thống)</b>",
+"<b>Hành vi xã hội</b>",
+"<b>Hành động xã hội</b>"
+],
+[
+"Kích thích → phản ứng; máy móc, quan sát được",
+"Kích thích → <b>yếu tố trung gian</b> (suy nghĩ, cân nhắc) → phản ứng",
+"Có ý thức, có <b>ý nghĩa chủ quan</b>, có mục đích, hướng tới người khác"
+],
+[
+"Chỉ nghiên cứu phản ứng bên ngoài",
+"Đã chú ý tính xã hội nhưng vẫn từ góc độ phản ứng",
+"Nghiên cứu được cả <b>động cơ bên trong</b>"
+],
+[
+"Ví dụ: rụt tay khi chạm vật nóng",
+"Ví dụ: thấy đèn đỏ, cân nhắc rồi dừng xe",
+"Ví dụ: đi hiến máu vì muốn giúp người bệnh"
+]
+]
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Hắt hơi khi bị bụi là hành vi bản năng; giả vờ ho để nhắc bạn im lặng trong giờ học là hành động xã hội vì có ý nghĩa và hướng tới người khác."
+},
+{
+"k": "li",
+"h": "Rụt tay khi chạm nồi nóng là phản ứng; thấy đèn đỏ, nhìn quanh, cân nhắc rồi dừng xe là hành vi xã hội có yếu tố trung gian."
+},
+{
+"k": "li",
+"h": "Đi hiến máu vì muốn giúp người bệnh là hành động xã hội: có động cơ, mục đích, chủ thể và hoàn cảnh cụ thể."
+},
+{
+"k": "g",
+"h": "Lý giải: Giáo trình thừa nhận ranh giới giữa \"hành vi xã hội\" và \"hành động xã hội\" dễ lẫn. Cách nói gọn: hành vi nhấn mạnh phản ứng quan sát được; hành động nhấn mạnh ý nghĩa, động cơ, mục đích mà người làm gắn cho nó. Hắt hơi là hành vi; giả vờ ho để nhắc bạn im lặng là hành động xã hội."
+}
+],
+"hint": [
+"Định nghĩa của M. Weber (được coi là hoàn chỉnh nhất)",
+"Đặc điểm",
+"Cấu trúc",
+"Ba dấu hiệu theo Parsons (phân biệt với hành động bản năng)",
+"Bảng: Hành vi (thuyết hành vi chính thống) / Hành vi xã hội / Hành động xã hội"
+]
+},
+{
+"n": 14,
+"t": "Các cách phân loại hành động xã hội",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Theo mức độ ý thức (V. Pareto): hành động logic</b> (mục đích và phương tiện phù hợp, dựa trên lý trí) và <b>hành động phi logic</b> (do tình cảm, thói quen, niềm tin chi phối)."
+},
+{
+"k": "li",
+"h": "<b>Theo động cơ (M. Weber), 4 loại:</b>"
+},
+{
+"k": "li2",
+"h": "<b>Duy lý – công cụ:</b> tính toán mục đích và phương tiện hiệu quả nhất. <i>Ví dụ: chọn ngành học dựa trên mức lương sau tốt nghiệp.</i>"
+},
+{
+"k": "li2",
+"h": "<b>Duy lý – giá trị:</b> làm vì tin vào giá trị (đạo đức, tôn giáo), bất kể kết quả. <i>Ví dụ: trả lại ví nhặt được.</i>"
+},
+{
+"k": "li2",
+"h": "<b>Truyền thống:</b> làm theo thói quen, phong tục. <i>Ví dụ: thắp hương ngày rằm.</i>"
+},
+{
+"k": "li2",
+"h": "<b>Cảm xúc:</b> do cảm xúc nhất thời chi phối. <i>Ví dụ: tức giận đập bàn.</i>"
+},
+{
+"k": "li",
+"h": "<b>Theo định hướng giá trị (T. Parsons):</b> các cặp lựa chọn: toàn thể – bộ phận; thành tựu đạt được – phẩm chất có sẵn; cảm xúc – trung lập; đặc thù – phổ quát; định hướng cá nhân – định hướng tập thể."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Duy lý – công cụ: chọn mua laptop sau khi so sánh giá, cấu hình ở nhiều cửa hàng."
+},
+{
+"k": "li",
+"h": "Duy lý – giá trị: một người ăn chay vì niềm tin tôn giáo dù bạn bè mời tiệc."
+},
+{
+"k": "li",
+"h": "Truyền thống và cảm xúc: gói bánh chưng ngày Tết vì \"năm nào cũng thế\"; bóp còi inh ỏi vì bực tức khi tắc đường."
+},
+{
+"k": "g",
+"h": "Lý giải: Bốn kiểu của Weber là phần cô hay hỏi nhất. Chuẩn bị sẵn một ví dụ của chính bạn cho mỗi kiểu, sẽ dễ ghi điểm hơn ví dụ sách."
+}
+],
+"hint": [
+"Theo mức độ ý thức (V. Pareto)",
+"Theo động cơ (M. Weber), 4 loại: Duy lý – công cụ, Duy lý – giá trị, Truyền thống, Cảm xúc",
+"Theo định hướng giá trị (T. Parsons)"
+]
+},
+{
+"n": 15,
+"t": "Tương tác xã hội là gì? Quan hệ giữa tương tác xã hội với hành động xã hội và giao tiếp xã hội",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> tương tác xã hội là <b>quá trình hành động và hành động đáp lại</b> giữa ít nhất hai chủ thể; theo nghĩa rộng là hình thức <b>thông tin và giao tiếp</b> giữa các chủ thể, qua đó diễn ra tác động qua lại và thích ứng hành động của nhau."
+},
+{
+"k": "li",
+"h": "<b>Hai cấp độ: vi mô</b> (giữa cá nhân, nhóm nhỏ) và <b>vĩ mô</b> (giữa các cơ cấu, thiết chế như gia đình, nhà trường, tôn giáo)."
+},
+{
+"k": "li",
+"h": "<b>Với hành động xã hội:</b> hành động xã hội là <b>cơ sở, tiền đề</b> của tương tác; tương tác là chuỗi hành động xã hội có đáp lại lẫn nhau."
+},
+{
+"k": "li",
+"h": "<b>Với giao tiếp xã hội:</b> giao tiếp là <b>phương tiện, hình thức</b> (ngôn ngữ, cử chỉ) để tương tác diễn ra; tương tác là quá trình rộng hơn, bao gồm cả tác động và thích ứng. [ý này bổ sung]"
+},
+{
+"k": "li",
+"h": "<b>Với quan hệ xã hội:</b> tương tác lặp lại, ổn định sẽ hình thành <b>quan hệ xã hội</b>."
+},
+{
+"k": "li",
+"h": "Chuỗi: <b>hành động xã hội → tương tác xã hội → quan hệ xã hội</b>."
+},
+{
+"k": "li",
+"h": "<b>Các loại tương tác:</b> theo mức độ liên hệ (J. Szczepański: tiếp xúc không gian → tâm lý → xã hội → tương tác → quan hệ xã hội); theo dạng hoạt động chung; theo chủ thể; theo mục tiêu (<b>hợp tác</b> và <b>cạnh tranh</b>, thi đua là hình thức trung gian)."
+},
+{
+"k": "li",
+"h": "Mức độ khác biệt giữa hệ giá trị của các chủ thể quyết định mức độ thích ứng khi tương tác."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Bạn hỏi đường, người kia chỉ đường, bạn cảm ơn: một chuỗi tương tác xã hội."
+},
+{
+"k": "li",
+"h": "Hai bạn ngồi cạnh nhau hằng ngày, nói chuyện, cùng làm bài tập, dần thành bạn thân: tương tác lặp lại hình thành quan hệ xã hội."
+},
+{
+"k": "li",
+"h": "Tương tác vĩ mô: nhà trường phối hợp với gia đình qua họp phụ huynh, nhóm Zalo lớp."
+}
+],
+"hint": [
+"Khái niệm",
+"Hai cấp độ",
+"Với hành động xã hội",
+"Với giao tiếp xã hội",
+"Với quan hệ xã hội",
+"Chuỗi",
+"Các loại tương tác",
+"Mức độ khác biệt giữa hệ giá trị của…"
+]
+},
+{
+"n": 16,
+"t": "Thuyết tương tác biểu trưng và thuyết trao đổi xã hội về tương tác xã hội",
+"tag": "",
+"b": [
+{
+"k": "h",
+"h": "Thuyết tương tác biểu trưng (G. H. Mead):",
+"s": 2
+},
+{
+"k": "li",
+"h": "Cá nhân không phản ứng trực tiếp với hành động của người khác mà <b>\"đọc\" và lý giải ý nghĩa</b> các hành động, cử chỉ, lời nói (các <b>biểu tượng</b>)."
+},
+{
+"k": "li",
+"h": "Để hiểu người khác phải <b>\"nhập vai\"</b>, đặt mình vào vị trí người đó."
+},
+{
+"k": "li",
+"h": "Đây cũng là quá trình hình thành <b>nhân cách, cái tôi</b> của cá nhân."
+},
+{
+"k": "li",
+"h": "<b>Hạn chế:</b> quy tương tác xã hội về tương tác cá nhân, <b>coi nhẹ cấp vĩ mô</b>; chưa phân tích khó khăn khi tương tác giữa hai nền văn hóa khác nhau."
+},
+{
+"k": "h",
+"h": "Thuyết trao đổi xã hội (G. Homans):",
+"s": 2
+},
+{
+"k": "li",
+"h": "Tương tác là quá trình <b>trao đổi \"phần thưởng\" và \"chi phí\"</b> (vật chất và tinh thần); cá nhân tính toán lợi – hại."
+},
+{
+"k": "li",
+"h": "<b>Bốn nguyên tắc:</b>"
+},
+{
+"k": "li2",
+"h": "Hành vi được thưởng, có lợi thì có xu hướng <b>lặp lại</b>."
+},
+{
+"k": "li2",
+"h": "Hành vi được thưởng trong hoàn cảnh nào thì có xu hướng lặp lại trong <b>hoàn cảnh tương tự</b>."
+},
+{
+"k": "li2",
+"h": "Phần thưởng càng lớn thì cá nhân càng sẵn sàng bỏ ra <b>nhiều chi phí</b>."
+},
+{
+"k": "li2",
+"h": "Nhu cầu đã gần được thỏa mãn thì cá nhân <b>ít cố gắng</b> hơn."
+},
+{
+"k": "li",
+"h": "<b>Hạn chế:</b> quá đề cao tính toán duy lý, coi nhẹ tình cảm, giá trị, chuẩn mực. [ý"
+},
+{
+"k": "g",
+"h": "hạn chế bổ sung]"
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Tương tác biểu trưng: giơ ngón tay cái ở Việt Nam là khen, ở vài nước Trung Đông lại là xúc phạm; ý nghĩa do xã hội quy ước."
+},
+{
+"k": "li",
+"h": "Tương tác biểu trưng: \"thả tim\" hay \"seen không rep\" trên Messenger được người trẻ diễn giải thành thái độ của nhau."
+},
+{
+"k": "li",
+"h": "Trao đổi xã hội: bạn hay giúp một bạn làm bài vì lần nào cũng được cảm ơn, được giúp lại; nếu chỉ cho mà không nhận, quan hệ dễ nhạt dần."
+},
+{
+"k": "g",
+"h": "Lý giải: Hai thuyết nhìn tương tác từ hai góc khác nhau. Tương tác biểu trưng hỏi \"người ta hiểu nhau qua ký hiệu như thế nào\"; trao đổi xã hội hỏi \"người ta được gì, mất gì khi tương tác\"."
+}
+],
+"hint": [
+"Thuyết tương tác biểu trưng (G. H. Mead)",
+"Cá nhân không phản ứng trực tiếp với hành…",
+"Để hiểu người khác phải \"nhập vai\", đặt mình…",
+"Đây cũng là quá trình hình thành nhân cách,…",
+"Hạn chế",
+"Thuyết trao đổi xã hội (G. Homans)",
+"Tương tác là quá trình trao đổi \"phần thưởng\"…",
+"Bốn nguyên tắc: Hành vi được thưởng, có lợi…, Hành vi được thưởng trong hoàn…, Phần thưởng càng lớn thì cá…, Nhu cầu đã gần được thỏa…",
+"Hạn chế"
+]
+}
+]
+},
+{
+"n": 8,
+"name": "Tổ chức xã hội và thiết chế xã hội",
+"note": "",
+"qs": [
+{
+"n": 19,
+"t": "Khái niệm tổ chức xã hội. Các đặc trưng của tổ chức xã hội",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> tổ chức xã hội là <b>hệ thống các quan hệ</b>, tập hợp liên kết các cá nhân nhằm đạt một <b>mục đích nhất định</b>. Nhấn mạnh hệ thống quan hệ chứ không chỉ là tập hợp người. Dấu hiệu quyết định là <b>mục tiêu</b>; dấu hiệu phát sinh là <b>thứ bậc</b> và <b>quản lý</b>."
+},
+{
+"k": "li",
+"h": "<b>Năm đặc trưng (dấu hiệu cơ bản):</b>"
+},
+{
+"k": "li2",
+"h": "Là tập hợp <b>được lập ra có chủ định</b>; thành viên ý thức tổ chức tồn tại vì mục đích nhất định."
+},
+{
+"k": "li2",
+"h": "Có <b>quan hệ quyền lực</b>: lãnh đạo – phục tùng."
+},
+{
+"k": "li2",
+"h": "Mỗi thành viên có <b>vị thế, vai trò</b> xác định; tổ chức quy định hành vi được phép và không được phép."
+},
+{
+"k": "li2",
+"h": "Vai trò được thực hiện theo <b>mong đợi</b> của tổ chức; có <b>quy tắc</b> điều chỉnh quan hệ giữa các vai trò để tổ chức hoạt động nhịp nhàng."
+},
+{
+"k": "li2",
+"h": "Mục đích và quan hệ phần lớn được <b>chính thức hóa, công khai hóa</b>."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Đoàn Thanh niên trường: có mục tiêu, có Ban chấp hành (quyền lực), có điều lệ, mỗi đoàn viên có vai trò."
+},
+{
+"k": "li",
+"h": "Một công ty: giám đốc, trưởng phòng, nhân viên (thứ bậc), nội quy công khai, nhân viên làm sai bị kỷ luật."
+},
+{
+"k": "li",
+"h": "Bệnh viện: bác sĩ, điều dưỡng, hộ lý, mỗi người một vị trí và nhiệm vụ rõ ràng theo quy định."
+},
+{
+"k": "g",
+"h": "Lý giải: Giáo trình cũng nói khái niệm \"tổ chức\" dùng theo 3 nghĩa: một thực thể (công ty, cơ quan); một hoạt động (tổ chức sự kiện, gần nghĩa quản lý); một thuộc tính (mức độ có trật tự). Câu 19 và 20 dùng nghĩa thứ nhất."
+}
+],
+"hint": [
+"Khái niệm",
+"Năm đặc trưng (dấu hiệu cơ bản): Là tập hợp được lập ra…, Có quan hệ quyền lực, Mỗi thành viên có vị thế,…, Vai trò được thực hiện theo…, Mục đích và quan hệ phần…"
+]
+},
+{
+"n": 20,
+"t": "Khái niệm tổ chức xã hội. Các cách phân loại tổ chức xã hội",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> như câu 19."
+},
+{
+"k": "li",
+"h": "<b>Theo M. Weber:</b> nhóm quyền uy; hiệp hội tự nguyện; tổ chức khu biệt (biệt lập); tổ chức quan liêu."
+},
+{
+"k": "li",
+"h": "<b>Theo tiêu chí mục tiêu, hai loại lớn:</b>"
+},
+{
+"k": "li2",
+"h": "<b>Tổ chức \"có tổ chức\"</b>: gồm <b>tổ chức quản lý</b> (xí nghiệp, cơ quan; mục tiêu áp đặt cho thành viên) và <b>tổ chức liên kết</b> (hội quần chúng; mục tiêu chung trùng mục tiêu cá nhân, điều tiết theo điều lệ do thành viên lập)."
+},
+{
+"k": "li2",
+"h": "<b>Tổ chức tự phát</b>: gồm <b>tổ chức liên hợp</b> (gia đình, trường phái khoa học, nhóm không chính thức) và <b>tổ chức cư trú</b> (xóm, khu dân cư)."
+},
+{
+"k": "li",
+"h": "<b>Chính thức và không chính thức:</b>"
+},
+{
+"k": "li2",
+"h": "<b>Chính thức:</b> quy tắc chặt chẽ, được pháp luật thừa nhận, có thể có tư cách pháp nhân. Ví dụ: trường đại học, công ty."
+},
+{
+"k": "li2",
+"h": "<b>Không chính thức:</b> không có quy tắc chặt chẽ, không được thừa nhận về pháp lý, hình thành tự phát, bên trong hoặc bên ngoài tổ chức chính thức. Ví dụ: nhóm bạn thân trong lớp, câu lạc bộ đá bóng tự lập."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Tổ chức chính thức: trường đại học, ủy ban nhân dân phường, ngân hàng (có tư cách pháp nhân)."
+},
+{
+"k": "li",
+"h": "Tổ chức không chính thức trong tổ chức chính thức: nhóm đồng nghiệp hay rủ nhau ăn trưa, giúp nhau xử lý việc nhanh hơn quy trình."
+},
+{
+"k": "li",
+"h": "Tổ chức liên kết và tổ chức cư trú: Hội Chữ thập đỏ (thành viên tự nguyện, có điều lệ); tổ dân phố (người sống chung một khu)."
+}
+],
+"hint": [
+"Khái niệm",
+"Theo M. Weber",
+"Theo tiêu chí mục tiêu, hai loại lớn: Tổ chức \"có tổ chức\", Tổ chức tự phát",
+"Chính thức và không chính thức: Chính thức, Không chính thức"
+]
+},
+{
+"n": 11,
+"t": "Thiết chế xã hội: khái niệm, đặc trưng, chức năng, một số loại cơ bản",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> thiết chế là <b>một tổ chức nhất định của hoạt động và quan hệ xã hội</b>, được thực hiện bằng cách điều chỉnh hành vi con người nhờ <b>hệ thống chuẩn mực, giá trị được thể chế hóa</b> bằng luật lệ, quy phạm. Thiết chế vận động xung quanh <b>một nhu cầu cơ bản</b> của xã hội."
+},
+{
+"k": "li",
+"h": "<b>Đặc trưng:</b>"
+},
+{
+"k": "li2",
+"h": "Do điều kiện khách quan quy định, thống nhất với cơ sở kinh tế – xã hội nhưng có <b>tính độc lập tương đối</b> và tác động trở lại."
+},
+{
+"k": "li2",
+"h": "Trong xã hội có giai cấp, thiết chế mang <b>tính giai cấp</b>."
+},
+{
+"k": "li2",
+"h": "Có <b>tính ổn định, bền vững</b>; khuôn mẫu hành vi trở thành một phần truyền thống văn hóa. Thiết chế không ổn định là dấu hiệu khủng hoảng xã hội."
+},
+{
+"k": "li2",
+"h": "Các thiết chế <b>liên kết, phụ thuộc nhau</b>: một thiết chế thay đổi kéo theo thay đổi ở lĩnh vực khác."
+},
+{
+"k": "li2",
+"h": "Có xu hướng <b>duy trì ổn định</b>, liên kết vì mục tiêu chung, trở thành tiêu điểm của các vấn đề xã hội chủ yếu."
+},
+{
+"k": "li",
+"h": "<b>Chức năng:</b>"
+},
+{
+"k": "li2",
+"h": "Hai chức năng cơ bản: <b>điều tiết xã hội</b> và <b>kiểm soát xã hội</b> (kiểm soát chính thức và phi chính thức)."
+},
+{
+"k": "li2",
+"h": "Phân biệt <b>chức năng công khai</b> (nhận biết rõ ràng) và <b>chức năng tiềm ẩn</b> (không bộc lộ hiển nhiên)."
+},
+{
+"k": "li2",
+"h": "Có thể xảy ra <b>di chuyển chức năng</b> giữa các thiết chế khi một thiết chế không đáp ứng được nhu cầu."
+},
+{
+"k": "li",
+"h": "<b>Các thiết chế cơ bản: gia đình</b> (tái sản xuất con người, nuôi dạy con), <b>giáo dục</b> (truyền thụ tri thức), <b>kinh tế</b> (sản xuất, phân phối), <b>chính trị</b> (quyền lực, quản lý), <b>tôn giáo</b> (đời sống tâm linh); ngoài ra: pháp luật, văn hóa, y tế, thể thao."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Thiết chế gia đình: luật Hôn nhân và gia đình, phong tục cưới hỏi, quy định một vợ một chồng."
+},
+{
+"k": "li",
+"h": "Thiết chế giáo dục: chức năng công khai là dạy kiến thức; chức năng tiềm ẩn là \"trông giữ\" trẻ cho bố mẹ đi làm, nơi kết bạn."
+},
+{
+"k": "li",
+"h": "Di chuyển chức năng: chăm sóc người già trước đây do gia đình đảm nhận, nay một phần chuyển sang viện dưỡng lão; dạy kỹ năng sống chuyển từ gia đình sang trung tâm."
+},
+{
+"k": "g",
+"h": "Lý giải: Phân biệt thiết chế với tổ chức: thiết chế là \"bộ luật chơi\" (chuẩn mực, giá trị quanh một nhu cầu), tổ chức là \"đội chơi\" cụ thể. Thiết chế giáo dục là toàn bộ quy tắc về việc dạy học; Trường Đại học X là một tổ chức."
+}
+],
+"hint": [
+"Khái niệm",
+"Đặc trưng: Do điều kiện khách quan quy…, Trong xã hội có giai cấp,…, Có tính ổn định, bền vững;…, Các thiết chế liên kết, phụ thuộc nhau, Có xu hướng duy trì ổn…",
+"Chức năng: Hai chức năng cơ bản, Phân biệt chức năng công khai…, Có thể xảy ra di chuyển…",
+"Các thiết chế cơ bản"
+]
+}
+]
+},
+{
+"n": 9,
+"name": "Nhóm xã hội, mạng lưới và vốn xã hội",
+"note": "",
+"qs": [
+{
+"n": 46,
+"t": "Nhóm xã hội là gì? Đặc trưng và các cách phân loại nhóm xã hội",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> nhóm xã hội là tập hợp <b>từ hai người trở lên</b>, có liên hệ với nhau theo một kiểu nhất định; có quan hệ về <b>vị thế, vai trò, nhu cầu lợi ích và định hướng giá trị</b>. Nhóm khác <b>đám đông</b> (tụ tập ngẫu nhiên, không có quan hệ bền vững)."
+},
+{
+"k": "li",
+"h": "<b>Đặc trưng:</b>"
+},
+{
+"k": "li2",
+"h": "Có <b>tương tác</b> thường xuyên giữa các thành viên."
+},
+{
+"k": "li2",
+"h": "Có <b>mục tiêu, lợi ích chung</b>."
+},
+{
+"k": "li2",
+"h": "Có <b>chuẩn mực, giá trị nhóm</b> điều chỉnh hành vi."
+},
+{
+"k": "li2",
+"h": "Có <b>ý thức thuộc về nhóm</b> (\"chúng ta\")."
+},
+{
+"k": "li2",
+"h": "Có <b>cơ cấu</b>: vị thế, vai trò, <b>thủ lĩnh</b> (người có uy tín, ảnh hưởng)."
+},
+{
+"k": "li",
+"h": "<b>Các thông số của nhóm:</b> thành phần, cấu trúc, quá trình hình thành, chuẩn mực và giá trị nhóm."
+},
+{
+"k": "li",
+"h": "<b>Các cách phân loại:</b>"
+},
+{
+"k": "li2",
+"h": "Theo tính chất quan hệ: <b>sơ cấp – thứ cấp</b> (câu 47)."
+},
+{
+"k": "li2",
+"h": "Theo tính chính thức: <b>chính thức – không chính thức</b>."
+},
+{
+"k": "li2",
+"h": "Theo ý thức thuộc về: <b>nhóm trong – nhóm ngoài</b>. [bổ sung]"
+},
+{
+"k": "li2",
+"h": "Theo sự gắn bó: <b>nhóm thành viên – nhóm tham chiếu</b> (câu 48)."
+},
+{
+"k": "li2",
+"h": "Theo quy mô: <b>nhóm nhỏ – nhóm lớn</b>."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Nhóm: một lớp học, một đội bóng, một gia đình (có tương tác, mục tiêu, chuẩn mực)."
+},
+{
+"k": "li",
+"h": "Không phải nhóm: đám đông xem pháo hoa, hành khách trên cùng chuyến xe buýt (tụ tập ngẫu nhiên)."
+},
+{
+"k": "li",
+"h": "Nhóm trong – nhóm ngoài: cổ động viên đội nhà xem đội khác là \"họ\"; sinh viên trường mình và trường bạn."
+}
+],
+"hint": [
+"Khái niệm",
+"Đặc trưng: Có tương tác thường xuyên giữa…, Có mục tiêu, lợi ích chung.…, Có chuẩn mực, giá trị nhóm…, Có ý thức thuộc về nhóm…, Có cơ cấu",
+"Các thông số của nhóm",
+"Các cách phân loại: Theo tính chất quan hệ, Theo tính chính thức, Theo ý thức thuộc về, Theo sự gắn bó, Theo quy mô"
+]
+},
+{
+"n": 47,
+"t": "Phân biệt nhóm sơ cấp và nhóm thứ cấp. Vai trò đối với cá nhân",
+"tag": "",
+"b": [
+{
+"k": "t",
+"r": [
+[
+"<b>Tiêu chí</b>",
+"<b>Nhóm sơ cấp</b>",
+"<b>Nhóm thứ cấp</b>"
+],
+[
+"Quy mô",
+"Nhỏ",
+"Rộng, đông hơn"
+],
+[
+"Quan hệ",
+"<b>Trực tiếp, mặt đối mặt, thân mật, tình cảm</b>",
+"Có thể <b>gián tiếp</b>, ít tình cảm, theo công việc"
+],
+[
+"Điều chỉnh bằng",
+"Tình cảm, phong tục, dư luận",
+"<b>Quy chế, điều lệ</b> (quan hệ được thể chế hóa)"
+],
+[
+"Thời gian",
+"Lâu dài, bền chặt",
+"Có thể tạm thời, theo nhiệm vụ"
+],
+[
+"Ví dụ",
+"Gia đình, nhóm bạn thân",
+"Công đoàn, Hội Phụ nữ, công ty, lớp học phần"
+]
+]
+},
+{
+"k": "li",
+"h": "<b>Vai trò nhóm sơ cấp:</b> là môi trường <b>xã hội hóa đầu tiên</b>, hình thành nhân cách, giá trị cơ bản; nâng đỡ tình cảm, tâm lý; tạo cảm giác an toàn."
+},
+{
+"k": "li",
+"h": "<b>Vai trò nhóm thứ cấp:</b> giúp cá nhân <b>đạt mục tiêu</b> công việc, nghề nghiệp; học các vai trò xã hội chính thức; mở rộng quan hệ, cơ hội thăng tiến."
+},
+{
+"k": "li",
+"h": "Hai loại nhóm có thể chuyển hóa: đồng nghiệp (thứ cấp) trở thành bạn thân (sơ cấp)."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Nhóm sơ cấp: gia đình, nhóm bạn thân từ cấp ba."
+},
+{
+"k": "li",
+"h": "Nhóm thứ cấp: Hội Sinh viên, công đoàn công ty, lớp học phần 100 người."
+},
+{
+"k": "li",
+"h": "Chuyển hóa: đồng nghiệp làm chung dự án (thứ cấp) trở thành bạn thân (sơ cấp)."
+},
+{
+"k": "g",
+"h": "Lý giải: Khái niệm \"nhóm sơ cấp\" do C. H. Cooley đưa ra. Cách nhớ: sơ cấp là \"nhóm vì chính các thành viên\", thứ cấp là \"nhóm vì một mục tiêu bên ngoài\"."
+}
+],
+"hint": [
+"Bảng so sánh: Quy mô, Quan hệ, Điều chỉnh bằng, Thời gian, Ví dụ",
+"Vai trò nhóm sơ cấp",
+"Vai trò nhóm thứ cấp",
+"Hai loại nhóm có thể chuyển hóa"
+]
+},
+{
+"n": 48,
+"t": "Phân biệt nhóm thành viên và nhóm tham chiếu. Ảnh hưởng của nhóm tham chiếu",
+"tag": "bổ sung ngoài giáo trình",
+"b": [
+{
+"k": "li",
+"h": "<b>Nhóm thành viên:</b> nhóm mà cá nhân <b>thực sự là thành viên</b>, đang tham gia (lớp học, gia đình, nơi làm việc)."
+},
+{
+"k": "li",
+"h": "<b>Nhóm tham chiếu (quy chiếu):</b> nhóm mà cá nhân <b>lấy làm chuẩn để so sánh, đánh giá và định hướng hành vi</b> của mình; cá nhân có thể là thành viên hoặc <b>không phải thành viên</b> nhưng mong muốn thuộc về."
+},
+{
+"k": "li",
+"h": "<b>Ảnh hưởng của nhóm tham chiếu:</b>"
+},
+{
+"k": "li2",
+"h": "<b>Chức năng chuẩn mực:</b> cá nhân bắt chước chuẩn mực, giá trị, lối sống của nhóm (cách ăn mặc, tiêu dùng, lời nói)."
+},
+{
+"k": "li2",
+"h": "<b>Chức năng so sánh:</b> cá nhân dùng nhóm để tự đánh giá thành công hay thất bại; có thể sinh ra <b>cảm giác thiệt thòi tương đối</b>."
+},
+{
+"k": "li2",
+"h": "<b>Xã hội hóa đón trước:</b> học trước các chuẩn mực của nhóm mình muốn gia nhập (sinh viên năm cuối tập tác phong công sở)."
+},
+{
+"k": "li2",
+"h": "Có thể <b>tích cực</b> (động lực phấn đấu) hoặc <b>tiêu cực</b> (chạy theo, đua đòi, áp lực)."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Sinh viên lấy các KOL, người nổi tiếng trên mạng làm chuẩn về thời trang, lối sống dù không quen họ."
+},
+{
+"k": "li",
+"h": "Sinh viên năm cuối bắt đầu ăn mặc, nói năng như dân văn phòng (xã hội hóa đón trước)."
+},
+{
+"k": "li",
+"h": "So sánh tiêu cực: thấy bạn bè đăng ảnh du lịch, mua đồ hiệu nên cảm thấy mình kém cỏi, đua đòi."
+}
+],
+"hint": [
+"Nhóm thành viên",
+"Nhóm tham chiếu (quy chiếu)",
+"Ảnh hưởng của nhóm tham chiếu: Chức năng chuẩn mực, Chức năng so sánh, Xã hội hóa đón trước, Có thể tích cực (động lực…"
+]
+},
+{
+"n": 49,
+"t": "Mạng lưới xã hội là gì? Vai trò đối với cá nhân và cộng đồng",
+"tag": "bổ sung ngoài giáo trình",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> mạng lưới xã hội là <b>tập hợp các mối quan hệ, liên hệ xã hội</b> (các \"nút\" là cá nhân, nhóm, tổ chức; các \"đường nối\" là quan hệ) gắn kết các chủ thể với nhau. Không chỉ là mạng xã hội trên internet."
+},
+{
+"k": "li",
+"h": "Phân biệt <b>liên hệ mạnh</b> (gia đình, bạn thân: tin cậy, hỗ trợ tình cảm) và <b>liên hệ yếu</b> (người quen: mang thông tin mới, cơ hội việc làm). M. Granovetter chỉ ra \"sức mạnh của liên hệ yếu\"."
+},
+{
+"k": "li",
+"h": "<b>Vai trò với cá nhân:</b> cung cấp <b>thông tin, cơ hội</b> (việc làm, học bổng); <b>hỗ trợ</b> vật chất, tinh thần khi khó khăn; giúp hòa nhập, xã hội hóa; tăng khả năng di động xã hội."
+},
+{
+"k": "li",
+"h": "<b>Vai trò với cộng đồng:</b> tăng <b>gắn kết, đoàn kết</b>; tạo niềm tin, hợp tác, tự quản; lan truyền chuẩn mực; huy động nguồn lực khi có thiên tai, dịch bệnh."
+},
+{
+"k": "li",
+"h": "<b>Mặt trái:</b> có thể tạo \"quan hệ thân quen\", chạy chọt, loại trừ người ngoài mạng lưới."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Người lao động từ quê lên thành phố thường tìm việc, tìm nhà trọ nhờ đồng hương."
+},
+{
+"k": "li",
+"h": "Liên hệ yếu: tìm được việc thực tập nhờ một người quen của bạn cùng lớp, không phải nhờ bạn thân."
+},
+{
+"k": "li",
+"h": "Vai trò với cộng đồng: mùa lũ miền Trung, các nhóm thiện nguyện kết nối qua mạng xã hội để quyên góp, cứu trợ."
+}
+],
+"hint": [
+"Khái niệm",
+"Phân biệt liên hệ mạnh (gia đình, bạn thân",
+"Vai trò với cá nhân",
+"Vai trò với cộng đồng",
+"Mặt trái"
+]
+},
+{
+"n": 50,
+"t": "Vốn xã hội là gì? Quan hệ giữa vốn xã hội, mạng lưới xã hội và cơ hội phát triển của cá nhân",
+"tag": "bổ sung ngoài giáo trình",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> vốn xã hội là <b>các nguồn lực có được nhờ các mối quan hệ xã hội</b>, dựa trên <b>niềm tin, chuẩn mực có đi có lại và mạng lưới</b>. (P. Bourdieu, J. Coleman, R. Putnam.)"
+},
+{
+"k": "li",
+"h": "Bourdieu phân biệt ba loại vốn: <b>kinh tế</b> (tiền bạc), <b>văn hóa</b> (học vấn, bằng cấp), <b>xã hội</b> (quan hệ); có thể chuyển hóa cho nhau."
+},
+{
+"k": "li",
+"h": "<b>Mối quan hệ:</b>"
+},
+{
+"k": "li2",
+"h": "<b>Mạng lưới xã hội là \"nền móng\"</b>, là cấu trúc chứa đựng vốn xã hội. Không có mạng lưới thì không có vốn xã hội."
+},
+{
+"k": "li2",
+"h": "<b>Vốn xã hội là \"giá trị\"</b> mà mạng lưới mang lại khi có niềm tin và sự có đi có lại. Mạng lưới rộng nhưng thiếu tin cậy thì vốn xã hội thấp."
+},
+{
+"k": "li2",
+"h": "Vốn xã hội tạo <b>cơ hội phát triển</b>: tiếp cận thông tin, việc làm, vốn vay, giới thiệu, bảo lãnh; từ đó thúc đẩy <b>di động xã hội đi lên</b>."
+},
+{
+"k": "li2",
+"h": "Ngược lại, người ít vốn xã hội (người nghèo, người di cư mới) bị hạn chế cơ hội → góp phần duy trì <b>bất bình đẳng</b>."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Sinh viên tham gia câu lạc bộ, quen anh chị khóa trên, được giới thiệu việc làm sau khi tốt nghiệp."
+},
+{
+"k": "li",
+"h": "Hội đồng hương, họ hàng góp vốn giúp một người mở cửa hàng (dựa trên niềm tin và có đi có lại)."
+},
+{
+"k": "li",
+"h": "Người di cư mới lên thành phố ít quen biết, khó tìm việc tốt dù có năng lực (thiếu vốn xã hội làm hạn chế cơ hội)."
+},
+{
+"k": "g",
+"h": "Lý giải: Công thức nhớ: mạng lưới (có ai) + niềm tin (họ có giúp mình không) = vốn xã hội (mình huy động được gì) → cơ hội (mình đi được tới đâu)."
+}
+],
+"hint": [
+"Khái niệm",
+"Bourdieu phân biệt ba loại vốn",
+"Mối quan hệ: Mạng lưới xã hội là \"nền móng\", Vốn xã hội là \"giá trị\", Vốn xã hội tạo cơ hội phát triển, Ngược lại, người ít vốn xã…"
+]
+}
+]
+},
+{
+"n": 10,
+"name": "Cơ cấu xã hội, vị thế và vai trò",
+"note": "",
+"qs": [
+{
+"n": 9,
+"t": "Khái niệm cơ cấu xã hội và các phân hệ cơ cấu xã hội cơ bản",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> cơ cấu xã hội là <b>mô hình của các mối liên hệ giữa các thành phần cơ bản</b> trong một hệ thống xã hội; là sự sắp xếp, tổ chức xã hội. Hai định nghĩa trong giáo trình:"
+},
+{
+"k": "li2",
+"h": "Là <b>mối liên hệ vững chắc</b> giữa các thành tố trong hệ thống xã hội, mà các <b>cộng đồng xã hội</b> (dân tộc, giai cấp, nghề nghiệp) là thành tố cơ bản."
+},
+{
+"k": "li2",
+"h": "Là mô hình liên hệ giữa các thành phần cơ bản: <b>vị thế, vai trò, nhóm, cộng đồng, thiết chế</b>."
+},
+{
+"k": "li",
+"h": "Cơ cấu xã hội nhấn mạnh khía cạnh <b>\"tĩnh\"</b> (xã hội được sắp xếp thế nào); <b>quan hệ xã hội là hình thức vận động</b> của cơ cấu xã hội."
+},
+{
+"k": "li",
+"h": "<b>Các thành tố:</b> vị thế, vai trò, nhóm xã hội, cộng đồng xã hội, thiết chế xã hội."
+},
+{
+"k": "li",
+"h": "<b>Các phân hệ cơ bản:</b>"
+},
+{
+"k": "li2",
+"h": "<b>Dân số:</b> sinh, tử, mật độ, di cư; ba kiểu tái sản xuất dân cư (cổ đại, truyền thống, hiện đại)."
+},
+{
+"k": "li2",
+"h": "<b>Lứa tuổi:</b> xem ở trạng thái tĩnh, động, và trong mối liên hệ kinh tế – xã hội."
+},
+{
+"k": "li2",
+"h": "<b>Lãnh thổ:</b> theo vùng, miền, nông thôn – thành thị. Việt Nam có các vùng: trung du và miền núi Bắc Bộ, đồng bằng sông Hồng, Bắc Trung Bộ và duyên hải miền Trung, Tây Nguyên, Đông Nam Bộ, đồng bằng sông Cửu Long."
+},
+{
+"k": "li2",
+"h": "<b>Học vấn – nghề nghiệp:</b> phản ánh trình độ lực lượng sản xuất, phân công lao động."
+},
+{
+"k": "li2",
+"h": "<b>Giai cấp:</b> là <b>phân hệ hạt nhân</b>, gắn với phương thức sản xuất, quan hệ lợi ích giữa các giai cấp, tầng lớp."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Cơ cấu dân số – lứa tuổi: Việt Nam đang trong thời kỳ \"dân số vàng\" nhưng già hóa nhanh, đặt ra vấn đề lương hưu, chăm sóc người cao tuổi."
+},
+{
+"k": "li",
+"h": "Cơ cấu lãnh thổ: thu nhập bình quân ở Đông Nam Bộ cao hơn nhiều so với miền núi phía Bắc."
+},
+{
+"k": "li",
+"h": "Cơ cấu học vấn – nghề nghiệp: tỷ lệ lao động có bằng cấp, chứng chỉ ở Việt Nam còn thấp, khoảng 1/4 lực lượng lao động."
+},
+{
+"k": "g",
+"h": "Lý giải: Phân hệ cơ cấu giai cấp được giáo trình gọi là \"hạt nhân\" vì theo quan điểm mácxít, quan hệ kinh tế quyết định các quan hệ khác. Nhớ nhấn ý này khi trả lời."
+}
+],
+"hint": [
+"Khái niệm: Là mối liên hệ vững chắc…, Là mô hình liên hệ giữa các thành phần cơ bản",
+"Cơ cấu xã hội nhấn mạnh khía cạnh \"tĩnh\"…",
+"Các thành tố",
+"Các phân hệ cơ bản: Dân số, Lứa tuổi, Lãnh thổ, Học vấn – nghề nghiệp, Giai cấp"
+]
+},
+{
+"n": 42,
+"t": "Vị thế xã hội là gì? Phân biệt vị thế được gán cho và vị thế đạt được",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> vị thế (địa vị) xã hội là <b>vị trí của cá nhân</b> trong cơ cấu, tổ chức xã hội; xác định <b>chỗ đứng</b> của cá nhân và quan hệ của họ với người khác."
+},
+{
+"k": "li",
+"h": "Mỗi người có <b>nhiều vị thế</b> (là con, sinh viên, lớp trưởng, nhân viên bán thời gian...); thường hòa hợp nhưng đôi khi mâu thuẫn. Có thể có một <b>vị thế chủ chốt</b> quyết định cách người khác nhìn nhận mình."
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Vị thế được gán cho (tự nhiên)</b>",
+"<b>Vị thế đạt được (xã hội)</b>"
+],
+[
+"Gắn với đặc điểm <b>cá nhân không kiểm soát được</b>, có sẵn từ khi sinh ra hoặc tự nhiên mà có",
+"Có được nhờ <b>nỗ lực, phấn đấu, lựa chọn</b> của cá nhân"
+],
+[
+"Ví dụ: giới tính, tuổi tác, dân tộc, con của ai",
+"Ví dụ: bác sĩ, thạc sĩ, giám đốc, nhà vô địch"
+],
+[
+"Chiếm ưu thế trong xã hội truyền thống, phân tầng đóng",
+"Chiếm ưu thế trong xã hội hiện đại, phân tầng mở"
+]
+]
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Vị thế gán cho: giới tính, tuổi, dân tộc, là con trưởng trong gia đình."
+},
+{
+"k": "li",
+"h": "Vị thế đạt được: thủ khoa đầu vào, bác sĩ, giám đốc, vận động viên đạt huy chương vàng SEA Games."
+},
+{
+"k": "li",
+"h": "Vị thế gán cho ảnh hưởng vị thế đạt được: con nhà khá giả có điều kiện học tiếng Anh từ nhỏ nên dễ đạt học bổng du học hơn."
+},
+{
+"k": "g",
+"h": "Lý giải: Giáo trình gọi là \"vị thế tự nhiên\" và \"vị thế xã hội\"; đề thi gọi là \"gán cho\" và \"đạt được\". Hai cặp tên này là một. Lưu ý: vị thế gán cho vẫn ảnh hưởng tới vị thế đạt được (con nhà khá giả dễ học cao hơn), đây là cầu nối sang câu bất bình đẳng cơ hội."
+}
+],
+"hint": [
+"Khái niệm",
+"Mỗi người có nhiều vị thế (là con, sinh…",
+"Bảng: Vị thế được gán cho (tự nhiên) / Vị thế đạt được (xã hội)"
+]
+},
+{
+"n": 10,
+"t": "Vai trò xã hội là gì? Mối quan hệ giữa vị thế và vai trò xã hội",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> vai trò là <b>tập hợp các mong đợi, quyền và nghĩa vụ</b> gắn với một vị thế nhất định; là những <b>hành vi được trông đợi</b> ở người giữ vị thế đó. Thuật ngữ bắt nguồn từ sân khấu (vai diễn)."
+},
+{
+"k": "li",
+"h": "Phân biệt <b>vai trò được kỳ vọng</b> (xã hội mong đợi) và <b>thực hiện vai trò</b> (hành vi thực tế); giữa hai cái luôn có khoảng cách."
+},
+{
+"k": "li",
+"h": "<b>Quan hệ vị thế – vai trò:</b>"
+},
+{
+"k": "li2",
+"h": "Vị thế là <b>\"chỗ đứng\"</b> (tĩnh), vai trò là <b>\"cách hành động\"</b> từ chỗ đứng đó (động). Vai trò là <b>động lực đưa vị thế vào cuộc sống</b>."
+},
+{
+"k": "li2",
+"h": "<b>Vị thế quy định vai trò:</b> có vị thế nào thì có vai trò tương ứng."
+},
+{
+"k": "li2",
+"h": "<b>Một vị thế có thể có nhiều vai trò</b> (tập hợp vai trò). Ví dụ vị thế sinh viên gắn với vai trò người học, đoàn viên, người ở trọ."
+},
+{
+"k": "li2",
+"h": "<b>Thực hiện tốt vai trò</b> giúp củng cố, nâng cao vị thế; thực hiện kém có thể làm mất vị thế."
+},
+{
+"k": "li2",
+"h": "Vai trò mang tính <b>\"cho – nhận\"</b>: quyền của người này là nghĩa vụ của người kia (quyền của sinh viên là nghĩa vụ của giảng viên và ngược lại)."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Vị thế \"giảng viên\" có vai trò giảng bài, chấm bài công bằng; sinh viên có quyền được dạy đầy đủ, đó cũng là nghĩa vụ của giảng viên."
+},
+{
+"k": "li",
+"h": "Vị thế \"bác sĩ\": xã hội kỳ vọng tận tâm, giữ bí mật bệnh nhân; bác sĩ làm tốt thì được kính trọng (vị thế nâng cao), làm sai có thể bị tước giấy phép."
+},
+{
+"k": "li",
+"h": "Một người con trai trưởng trong gia đình truyền thống: vai trò lo hương khói, chăm sóc cha mẹ già."
+},
+{
+"k": "g",
+"h": "Lý giải: Hình ảnh sân khấu giúp nhớ: vị thế là \"tên nhân vật\" trong kịch bản, vai trò là \"lời thoại và hành động\" kịch bản yêu cầu nhân vật đó làm. Diễn viên diễn hay hay dở là \"thực hiện vai trò\"."
+}
+],
+"hint": [
+"Khái niệm",
+"Phân biệt vai trò được kỳ vọng (xã hội…",
+"Quan hệ vị thế – vai trò: Vị thế là \"chỗ đứng\" (tĩnh),…, Vị thế quy định vai trò, Một vị thế có thể có nhiều vai trò, Thực hiện tốt vai trò, Vai trò mang tính \"cho – nhận\""
+]
+},
+{
+"n": 43,
+"t": "Xung đột vai trò và căng thẳng vai trò. Phân biệt hai hiện tượng",
+"tag": "bổ sung ngoài giáo trình",
+"b": [
+{
+"k": "t",
+"r": [
+[
+"<b>Tiêu chí</b>",
+"<b>Xung đột vai trò</b>",
+"<b>Căng thẳng vai trò</b>"
+],
+[
+"Nguồn gốc",
+"Mâu thuẫn giữa các vai trò thuộc <b>các vị thế khác nhau</b> của cùng một người",
+"Mâu thuẫn giữa các đòi hỏi <b>trong cùng một vị thế</b> (một vai trò hoặc tập vai trò của cùng một vị thế)"
+],
+[
+"Ví dụ",
+"Một người vừa là sinh viên (cần ôn thi) vừa là nhân viên làm thêm (bị gọi đi ca đúng tối trước ngày thi)",
+"Lớp trưởng vừa phải giữ quan hệ thân thiện với các bạn vừa phải báo cáo các bạn vắng học với thầy cô"
+],
+[
+"Cách giải quyết",
+"Xếp thứ tự ưu tiên các vai trò; tách biệt thời gian, không gian; từ bỏ một vị thế",
+"Điều chỉnh kỳ vọng; thương lượng; dựa vào quy định chung để giảm áp lực cá nhân"
+]
+]
+},
+{
+"k": "li",
+"h": "<b>Giống nhau:</b> đều là khó khăn trong việc thực hiện vai trò, gây áp lực tâm lý, có thể dẫn tới thực hiện vai trò kém hoặc sai lệch."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Xung đột vai trò: một bạn vừa là sinh viên (mai thi) vừa là nhân viên làm thêm (bị gọi đi ca tối nay)."
+},
+{
+"k": "li",
+"h": "Xung đột vai trò: một mẹ đơn thân vừa phải tăng ca vừa phải đón con lúc 5 giờ chiều."
+},
+{
+"k": "li",
+"h": "Căng thẳng vai trò: lớp trưởng vừa muốn thân thiện với các bạn vừa phải báo cáo bạn vắng học; giảng viên vừa phải thân thiện vừa phải chấm điểm nghiêm."
+},
+{
+"k": "g",
+"h": "Lý giải: Mẹo phân biệt: đếm số vị thế. Hai vị thế đụng nhau là xung đột; một vị thế mà bị \"kéo hai đầu\" là căng thẳng."
+}
+],
+"hint": [
+"Bảng so sánh: Nguồn gốc, Ví dụ, Cách giải quyết",
+"Giống nhau"
+]
+},
+{
+"n": 21,
+"t": "Quan hệ xã hội là gì? Đặc trưng và các loại quan hệ xã hội",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> quan hệ xã hội là <b>những liên hệ bền vững, ổn định</b> giữa các chủ thể hành động, hình thành từ <b>các tương tác xã hội lặp lại, ổn định, có tính chuẩn mực</b>."
+},
+{
+"k": "li",
+"h": "<b>Đặc trưng:</b>"
+},
+{
+"k": "li2",
+"h": "Hình thành từ <b>tương tác</b> có mục đích, kế hoạch, lặp lại; tạo thành <b>mô hình tương tác</b>."
+},
+{
+"k": "li2",
+"h": "Có tính <b>ổn định, bền vững</b>, thực hiện gần như tự động, như thói quen."
+},
+{
+"k": "li2",
+"h": "Chịu sự chi phối của <b>giá trị, chuẩn mực xã hội</b>; mức độ chi phối quyết định \"tính xã hội\" nhiều hay ít."
+},
+{
+"k": "li2",
+"h": "Có <b>chủ thể</b> ở hai cấp độ: vĩ mô (nhóm, giai cấp, toàn xã hội; quan hệ giữa các lĩnh vực kinh tế, chính trị, văn hóa, trong đó <b>quan hệ sản xuất</b> giữ vai trò đặc biệt) và vi mô (giữa các cá nhân)."
+},
+{
+"k": "li2",
+"h": "Không tách rời hành động xã hội và tương tác xã hội."
+},
+{
+"k": "li",
+"h": "<b>Các loại:</b>"
+},
+{
+"k": "li2",
+"h": "<b>Quan hệ \"tình cảm\" thuần túy (sơ cấp)</b>: trong gia đình, họ hàng; dựa trên đặc điểm có sẵn (huyết thống, giới tính, sở thích); ít tính xã hội. Đối lập với <b>quan hệ xã hội (thứ cấp)</b>: dựa trên đặc điểm xã hội đạt được (nghề nghiệp, học vấn, địa vị). Hai loại có thể chuyển hóa."
+},
+{
+"k": "li2",
+"h": "Theo <b>chủ thể</b>: cá nhân – cá nhân, cá nhân – nhóm, nhóm – nhóm."
+},
+{
+"k": "li2",
+"h": "Theo <b>lĩnh vực</b>: quan hệ kinh tế, chính trị, văn hóa, pháp luật..."
+},
+{
+"k": "li2",
+"h": "Theo <b>vị thế, quyền lực</b>: quan hệ ngang (bình đẳng) và quan hệ dọc (lãnh đạo – phục tùng)."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Quan hệ tình cảm thuần túy: mẹ – con, anh – em ruột."
+},
+{
+"k": "li",
+"h": "Quan hệ xã hội (thứ cấp): sếp – nhân viên, giảng viên – sinh viên, người bán – người mua."
+},
+{
+"k": "li",
+"h": "Chuyển hóa: hai đồng nghiệp (quan hệ công việc) trở thành vợ chồng (quan hệ tình cảm)."
+}
+],
+"hint": [
+"Khái niệm",
+"Đặc trưng: Hình thành từ tương tác có…, Có tính ổn định, bền vững,…, Chịu sự chi phối của giá…, Có chủ thể ở hai cấp độ, Không tách rời hành động xã…",
+"Các loại: Quan hệ \"tình cảm\" thuần túy (sơ cấp), Theo chủ thể, Theo lĩnh vực, Theo vị thế, quyền lực"
+]
+}
+]
+},
+{
+"n": 11,
+"name": "Bất bình đẳng, phân tầng và quyền lực",
+"note": "",
+"qs": [
+{
+"n": 17,
+"t": "Bất bình đẳng xã hội là gì? Các loại bất bình đẳng",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> bất bình đẳng xã hội là <b>sự không ngang bằng về cơ hội hoặc lợi ích</b> đối với những cá nhân khác nhau trong một nhóm hoặc giữa các nhóm trong xã hội. Bất bình đẳng không ngẫu nhiên; xã hội có bất bình đẳng khi một số nhóm <b>kiểm soát và khai thác</b> nhóm khác."
+},
+{
+"k": "li",
+"h": "Các nhà xã hội học cho rằng <b>văn hóa và cơ cấu xã hội</b> (chứ không chủ yếu là khác biệt bẩm sinh) là nguồn gốc chính của bất bình đẳng."
+},
+{
+"k": "li",
+"h": "<b>Ba nguyên nhân (cơ sở) cơ bản: cơ hội sống</b> (kinh tế), <b>địa vị xã hội</b>, <b>ảnh hưởng chính trị</b>."
+},
+{
+"k": "li",
+"h": "<b>Các loại bất bình đẳng:</b>"
+},
+{
+"k": "li2",
+"h": "Theo lĩnh vực: <b>kinh tế</b> (thu nhập, tài sản), <b>chính trị</b> (quyền lực), <b>văn hóa – xã hội</b> (học vấn, uy tín, y tế)."
+},
+{
+"k": "li2",
+"h": "Theo đặc điểm nhóm: bất bình đẳng <b>giai cấp</b>, <b>giới</b>, <b>chủng tộc – dân tộc</b>, <b>tôn giáo</b>, <b>vùng lãnh thổ</b> (nông thôn – thành thị), <b>tuổi tác</b>."
+},
+{
+"k": "li2",
+"h": "Theo bản chất: bất bình đẳng <b>về cơ hội</b> và <b>về kết quả</b> (câu 56)."
+},
+{
+"k": "li",
+"h": "<b>Hai quan điểm kinh điển:</b> Marx: gốc rễ ở <b>quan hệ kinh tế</b>, quan hệ giai cấp là chìa khóa. Weber: phân tích từ <b>quyền lực</b> và con đường đạt quyền lực, địa vị."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Bất bình đẳng kinh tế: thu nhập nhóm 20% giàu nhất ở Việt Nam cao gấp khoảng 7–8 lần nhóm 20% nghèo nhất."
+},
+{
+"k": "li",
+"h": "Bất bình đẳng giới: phụ nữ làm cùng công việc nhưng ít được đề bạt lên vị trí lãnh đạo, gánh phần lớn việc nhà."
+},
+{
+"k": "li",
+"h": "Bất bình đẳng vùng miền: trẻ em vùng cao phải đi bộ hàng chục cây số đến trường, trong khi trẻ thành phố có điều kiện học thêm."
+}
+],
+"hint": [
+"Khái niệm",
+"Các nhà xã hội học cho rằng văn hóa…",
+"Ba nguyên nhân (cơ sở) cơ bản",
+"Các loại bất bình đẳng: Theo lĩnh vực, Theo đặc điểm nhóm, Theo bản chất",
+"Hai quan điểm kinh điển"
+]
+},
+{
+"n": 18,
+"t": "Khái niệm phân tầng xã hội. Nguồn gốc của phân tầng xã hội",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> phân tầng xã hội là <b>sự bất bình đẳng mang tính cơ cấu</b> giữa các tầng lớp người khác nhau về <b>địa vị</b> trong bậc thang xã hội và về <b>khả năng thăng tiến</b>. Thuật ngữ mượn từ địa chất học (các tầng đất đá)."
+},
+{
+"k": "li",
+"h": "Người trong cùng một tầng cơ bản <b>giống nhau</b> về địa vị, vai trò, uy tín, cơ may thăng tiến."
+},
+{
+"k": "li",
+"h": "Giáo trình lưu ý: thuật ngữ này nhấn mạnh mặt \"tĩnh\", trong khi thực tế các tầng lớp <b>luôn chuyển hóa</b> lẫn nhau."
+},
+{
+"k": "li",
+"h": "<b>Nguồn gốc:</b>"
+},
+{
+"k": "li2",
+"h": "Phân tầng <b>bắt đầu từ bất bình đẳng</b>, nhưng chỉ xuất hiện khi bất bình đẳng trở nên <b>có tính cơ cấu</b>: bất bình đẳng cả về <b>tài sản, địa vị, uy tín</b> trở thành <b>phổ biến và ổn định</b>."
+},
+{
+"k": "li2",
+"h": "<b>Quan điểm mácxít:</b> nguồn gốc là <b>chế độ tư hữu</b> về tư liệu sản xuất và phân công lao động xã hội, dẫn tới phân chia giai cấp."
+},
+{
+"k": "li2",
+"h": "<b>Quan điểm Weber:</b> ba nguồn: <b>của cải</b> (kinh tế), <b>uy tín</b> (địa vị xã hội), <b>quyền lực</b> (chính trị)."
+},
+{
+"k": "li2",
+"h": "<b>Quan điểm chức năng:</b> do nhu cầu của xã hội phải phân bổ người có năng lực vào các vị trí quan trọng."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Xã hội phong kiến Việt Nam: \"sĩ – nông – công – thương\", người làm quan có địa vị cao nhất."
+},
+{
+"k": "li",
+"h": "Xã hội hiện nay: có thể chia thành nhóm thu nhập cao, trung lưu, thu nhập thấp với lối sống, cơ hội khác nhau."
+},
+{
+"k": "li",
+"h": "Phân tầng được truyền lại: con nhà khá giả học trường quốc tế, du học, dễ giữ vị trí cao giống cha mẹ."
+},
+{
+"k": "g",
+"h": "Lý giải: Phân biệt hai khái niệm hay bị hỏi chung: bất bình đẳng là \"sự chênh lệch\" (có thể lẻ tẻ); phân tầng là khi sự chênh lệch đó đã \"đóng khuôn\" thành các tầng lớp ổn định, được truyền lại."
+}
+],
+"hint": [
+"Khái niệm",
+"Người trong cùng một tầng cơ bản giống nhau…",
+"Giáo trình lưu ý",
+"Nguồn gốc: Phân tầng bắt đầu từ bất…, Quan điểm mácxít, Quan điểm Weber, Quan điểm chức năng"
+]
+},
+{
+"n": 51,
+"t": "Các hình thức phân tầng cơ bản. Phân biệt phân tầng đóng và phân tầng mở",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Các hình thức phân tầng trong lịch sử</b> [phần lớn bổ sung]:"
+},
+{
+"k": "li2",
+"h": "<b>Chế độ nô lệ:</b> một nhóm người sở hữu người khác."
+},
+{
+"k": "li2",
+"h": "<b>Đẳng cấp:</b> địa vị do <b>sinh ra</b> quyết định, gần như không thay đổi được (ví dụ chế độ đẳng cấp ở Ấn Độ cổ)."
+},
+{
+"k": "li2",
+"h": "<b>Đẳng cấp phong kiến (thứ dân – quý tộc):</b> phân chia theo dòng dõi, đất đai, có quy định pháp lý."
+},
+{
+"k": "li2",
+"h": "<b>Giai cấp:</b> chủ yếu dựa trên <b>kinh tế</b>, ranh giới linh hoạt hơn, có thể di động (xã hội hiện đại)."
+},
+{
+"k": "li",
+"h": "<b>Ba chiều phân tầng theo Weber:</b> kinh tế (của cải), địa vị (uy tín), chính trị (quyền lực)."
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Tiêu chí</b>",
+"<b>Phân tầng đóng (đẳng cấp)</b>",
+"<b>Phân tầng mở (giai cấp)</b>"
+],
+[
+"Ranh giới giữa các tầng",
+"<b>Nghiêm ngặt, chặt chẽ</b>",
+"<b>Không quá nghiêm ngặt</b>"
+],
+[
+"Cơ sở địa vị",
+"Chủ yếu là <b>vị thế gán cho</b> (xuất thân)",
+"Chủ yếu là <b>vị thế đạt được</b> (năng lực, nỗ lực)"
+],
+[
+"Di động xã hội",
+"Gần như <b>không thể</b>",
+"<b>Có thể</b> di chuyển giữa các tầng, dù vẫn gặp trở ngại"
+],
+[
+"Ví dụ",
+"Chế độ đẳng cấp Ấn Độ; xã hội phong kiến",
+"Xã hội công nghiệp hiện đại"
+]
+]
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Phân tầng đóng: chế độ đẳng cấp ở Ấn Độ cổ, người sinh ra ở đẳng cấp thấp gần như không thể thay đổi."
+},
+{
+"k": "li",
+"h": "Phân tầng đóng ở Việt Nam xưa: con nhà \"xướng ca\" từng không được đi thi làm quan."
+},
+{
+"k": "li",
+"h": "Phân tầng mở: con nông dân đỗ đại học, trở thành kỹ sư, doanh nhân."
+},
+{
+"k": "g",
+"h": "Lý giải: Giáo trình nhấn mạnh ý: ngay cả phân tầng mở thì di chuyển cũng gặp nhiều trở ngại, vì phân tầng là bất bình đẳng mang tính cơ cấu. Nên nói ý này để thể hiện cái nhìn biện chứng."
+}
+],
+"hint": [
+"Các hình thức phân tầng trong lịch sử [phần lớn bổ sung]: Chế độ nô lệ, Đẳng cấp, Đẳng cấp phong kiến (thứ dân – quý tộc), Giai cấp",
+"Ba chiều phân tầng theo Weber",
+"Bảng so sánh: Ranh giới giữa các tầng, Cơ sở địa vị, Di động xã hội, Ví dụ"
+]
+},
+{
+"n": 55,
+"t": "Mối quan hệ giữa bất bình đẳng, phân tầng và di động xã hội",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Bất bình đẳng là cơ sở, tiền đề:</b> khi bất bình đẳng về tài sản, địa vị, uy tín trở nên phổ biến, ổn định, có tính cơ cấu thì sinh ra <b>phân tầng</b>."
+},
+{
+"k": "li",
+"h": "<b>Phân tầng là \"khung\" của bất bình đẳng:</b> sắp xếp con người thành các tầng bậc trên dưới; xác định chỗ đứng và cơ hội của mỗi người."
+},
+{
+"k": "li",
+"h": "<b>Di động xã hội là sự vận động trong khung đó:</b> sự chuyển dịch của cá nhân, nhóm giữa các tầng."
+},
+{
+"k": "li",
+"h": "<b>Tác động qua lại:</b>"
+},
+{
+"k": "li2",
+"h": "Bất bình đẳng về cơ hội (học vấn, quan hệ) <b>cản trở di động</b>, làm phân tầng trở nên \"đóng\"."
+},
+{
+"k": "li2",
+"h": "Kiểu phân tầng quyết định <b>mức độ di động</b>: phân tầng mở → di động nhiều; phân tầng đóng → di động ít."
+},
+{
+"k": "li2",
+"h": "Di động xã hội lớn có thể <b>làm thay đổi cơ cấu phân tầng</b> và giảm bớt bất bình đẳng; di động thấp thì bất bình đẳng được tái sản xuất qua các thế hệ."
+},
+{
+"k": "li2",
+"h": "Xu hướng chung của cá nhân là duy trì hoặc vươn lên tầng cao hơn; đấu tranh vì bình đẳng là động lực của tiến bộ lịch sử."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Học sinh nghèo không có tiền học thêm (bất bình đẳng cơ hội) → khó đỗ trường tốt → khó di động đi lên → phân tầng bị duy trì."
+},
+{
+"k": "li",
+"h": "Chính sách cử tuyển, học bổng cho học sinh dân tộc thiểu số giúp tăng di động, làm phân tầng mở hơn."
+},
+{
+"k": "li",
+"h": "Hình ảnh tòa nhà: bất bình đẳng là có người ở tầng cao, tầng thấp; phân tầng là cấu trúc các tầng; di động là cầu thang, thang máy."
+},
+{
+"k": "g",
+"h": "Lý giải: Có thể ví như một tòa nhà: bất bình đẳng là việc có người ở tầng cao, có người ở tầng thấp; phân tầng là cấu trúc các tầng của tòa nhà; di động là cầu thang, thang máy. Thang máy càng nhiều và mở cho mọi người thì xã hội càng mở."
+}
+],
+"hint": [
+"Bất bình đẳng là cơ sở, tiền đề",
+"Phân tầng là \"khung\" của bất bình đẳng",
+"Di động xã hội là sự vận động trong khung đó",
+"Tác động qua lại: Bất bình đẳng về cơ hội…, Kiểu phân tầng quyết định mức độ di động, Di động xã hội lớn có…, Xu hướng chung của cá nhân…"
+]
+},
+{
+"n": 56,
+"t": "Bất bình đẳng về cơ hội và về kết quả. Mối quan hệ",
+"tag": "bổ sung ngoài giáo trình",
+"b": [
+{
+"k": "li",
+"h": "<b>Bất bình đẳng về cơ hội:</b> các cá nhân <b>không có điều kiện xuất phát ngang nhau</b> để tiếp cận nguồn lực, như giáo dục, y tế, việc làm, do xuất thân, giới tính, vùng miền, dân tộc. Ví dụ: trẻ em vùng cao thiếu trường lớp, không được học thêm như trẻ thành phố."
+},
+{
+"k": "li",
+"h": "<b>Bất bình đẳng về kết quả:</b> sự chênh lệch về <b>thành quả cuối cùng</b>: thu nhập, tài sản, địa vị, sức khỏe. Ví dụ: chênh lệch thu nhập giữa các nhóm dân cư."
+},
+{
+"k": "li",
+"h": "<b>Mối quan hệ:</b>"
+},
+{
+"k": "li2",
+"h": "Bất bình đẳng cơ hội <b>dẫn tới</b> bất bình đẳng kết quả."
+},
+{
+"k": "li2",
+"h": "Bất bình đẳng kết quả của thế hệ cha mẹ lại <b>tạo ra</b> bất bình đẳng cơ hội cho thế hệ con cái → vòng lặp <b>tái sản xuất bất bình đẳng</b>."
+},
+{
+"k": "li2",
+"h": "Bất bình đẳng kết quả <b>không hoàn toàn xấu</b> nếu xuất phát từ khác biệt năng lực, nỗ lực trong điều kiện cơ hội công bằng; bất bình đẳng cơ hội thì <b>luôn là bất công</b>."
+},
+{
+"k": "li2",
+"h": "Vì vậy chính sách xã hội thường ưu tiên <b>bình đẳng cơ hội</b> (giáo dục phổ cập, bảo hiểm y tế), kết hợp điều tiết kết quả (thuế thu nhập, an sinh)."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Bất bình đẳng cơ hội: trẻ em vùng cao thiếu trường lớp, không được học tiếng Anh như trẻ thành phố."
+},
+{
+"k": "li",
+"h": "Bất bình đẳng kết quả: chênh lệch thu nhập giữa người lao động phổ thông và chuyên gia công nghệ."
+},
+{
+"k": "li",
+"h": "Vòng lặp: bố mẹ thu nhập thấp (kết quả) → con khó học tốt (cơ hội) → con lại thu nhập thấp."
+}
+],
+"hint": [
+"Bất bình đẳng về cơ hội",
+"Bất bình đẳng về kết quả",
+"Mối quan hệ: Bất bình đẳng cơ hội dẫn…, Bất bình đẳng kết quả của…, Bất bình đẳng kết quả không…, Vì vậy chính sách xã hội…"
+]
+},
+{
+"n": 22,
+"t": "Quyền lực xã hội là gì? Nguồn gốc của quyền lực xã hội",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> quyền lực là một dạng <b>quan hệ xã hội theo chiều dọc</b>, biểu hiện ở <b>khả năng</b> một cá nhân hoặc nhóm <b>điều khiển hành vi, thái độ, quan điểm</b> của cá nhân, nhóm khác."
+},
+{
+"k": "li",
+"h": "<b>Weber:</b> quyền lực là khả năng của một người trong quan hệ xã hội <b>thực hiện ý chí của mình bất chấp sự chống đối</b>."
+},
+{
+"k": "li",
+"h": "<b>Parsons:</b> quyền lực là khả năng của xã hội <b>huy động nguồn lực</b> để đạt mục đích; năng lực ra quyết định mà mọi người phải tuân theo."
+},
+{
+"k": "li",
+"h": "Thực chất: tham gia quan hệ quyền lực vừa <b>giới hạn</b> vừa <b>mở rộng</b> tự do của các bên; chủ thể quyền lực \"được\" nhiều hơn \"mất\", nên quyền lực trở thành một <b>giá trị xã hội</b> được ham muốn."
+},
+{
+"k": "li",
+"h": "<b>Nguồn gốc:</b>"
+},
+{
+"k": "li2",
+"h": "<b>Quan điểm mácxít: chế độ tư hữu về tư liệu sản xuất</b>; người nắm tư liệu sản xuất có quyền điều chỉnh hành vi và cơ hội của người không có."
+},
+{
+"k": "li2",
+"h": "<b>Weber, ba loại uy quyền (quyền lực hợp pháp):</b>"
+},
+{
+"k": "p",
+"h": "▪ <b>Truyền thống:</b> dựa vào tập quán, dòng dõi (vua, già làng, trưởng họ). ▪ <b>Lôi cuốn (sức hút cá nhân):</b> dựa vào phẩm chất phi thường của người"
+},
+{
+"k": "p",
+"h": "lãnh đạo."
+},
+{
+"k": "p",
+"h": "▪ <b>Hợp pháp – hợp lý:</b> dựa vào luật lệ, quy định (bộ máy nhà nước hiện"
+},
+{
+"k": "p",
+"h": "đại)."
+},
+{
+"k": "li2",
+"h": "Ngoài ra quyền lực có thể đến từ <b>cưỡng bức</b> (vũ lực), <b>của cải</b>, <b>tri thức, chuyên môn</b>, <b>vị trí trong tổ chức</b>."
+},
+{
+"k": "li",
+"h": "<b>Các loại quyền lực:</b> tuyệt đối – giới hạn; quân chủ, thiểu số, dân chủ (trực tiếp, gián tiếp)."
+},
+{
+"k": "li",
+"h": "<b>Khái niệm liên quan: uy tín</b> (vinh dự gán cho địa vị, được người khác thừa nhận) và <b>đặc quyền</b> (cơ hội, phần thưởng gắn với địa vị đặc biệt)."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Uy quyền truyền thống: già làng ở Tây Nguyên được dân làng nghe theo vì phong tục."
+},
+{
+"k": "li",
+"h": "Uy quyền lôi cuốn: một người có sức hút lớn như Mahatma Gandhi khiến hàng triệu người đi theo."
+},
+{
+"k": "li",
+"h": "Uy quyền hợp pháp – hợp lý: chủ tịch UBND xã ra quyết định vì được bầu và theo luật; cảnh sát giao thông được quyền xử phạt theo quy định."
+},
+{
+"k": "g",
+"h": "Lý giải: Phân biệt quyền lực và uy tín: cả hai đều là khả năng ảnh hưởng người khác, nhưng quyền lực có thể áp đặt dù người khác không đồng ý, còn uy tín chỉ có khi người khác thừa nhận."
+}
+],
+"hint": [
+"Khái niệm",
+"Weber",
+"Parsons",
+"Thực chất",
+"Nguồn gốc: Quan điểm mácxít, Weber, ba loại uy quyền (quyền lực hợp pháp), Ngoài ra quyền lực có thể…",
+"Các loại quyền lực",
+"Khái niệm liên quan"
+]
+}
+]
+},
+{
+"n": 12,
+"name": "Trật tự xã hội, kiểm soát và sai lệch",
+"note": "",
+"qs": [
+{
+"n": 23,
+"t": "Trật tự xã hội là gì? Những điều kiện cơ bản để duy trì trật tự xã hội",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> trật tự xã hội biểu hiện <b>tính có tổ chức</b> của đời sống xã hội, <b>tính kỷ cương</b> của hành động xã hội, <b>tính ngăn nắp</b> của hệ thống xã hội; chỉ sự hoạt động <b>ổn định, hài hòa</b> của các thành phần trong cơ cấu xã hội."
+},
+{
+"k": "li",
+"h": "Là điều kiện để các thành viên và cộng đồng cùng tồn tại, phát triển; là sản phẩm của chế độ xã hội nhất định."
+},
+{
+"k": "li",
+"h": "<b>Bốn điều kiện cơ bản:</b>"
+},
+{
+"k": "li2",
+"h": "Đảm bảo <b>quyền lực thực sự của các thiết chế xã hội</b> (nhất là nhà nước), vì thiết chế có chức năng điều tiết và kiểm soát."
+},
+{
+"k": "li2",
+"h": "<b>Tính xác định</b> của vị thế, vai trò, quyền lực của cá nhân và nhóm."
+},
+{
+"k": "li2",
+"h": "Hệ thống chuẩn mực, giá trị <b>hợp lý, nhất quán, đồng bộ</b>."
+},
+{
+"k": "li2",
+"h": "Mâu thuẫn, xung đột xã hội được <b>giới hạn</b> trong khuôn khổ chuẩn mực."
+},
+{
+"k": "li",
+"h": "<b>Lưu ý biện chứng:</b> duy trì trật tự khi nó còn tiến bộ; khi trật tự trở nên lạc hậu thì việc thay đổi là tất yếu."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Giao thông: có luật rõ ràng, cảnh sát xử phạt, người dân biết dừng đèn đỏ, nên đường phố có trật tự."
+},
+{
+"k": "li",
+"h": "Lớp học: nội quy, lớp trưởng, giảng viên điều hành, mọi người biết vai trò của mình nên giờ học diễn ra suôn sẻ."
+},
+{
+"k": "li",
+"h": "Khi mâu thuẫn vượt khỏi giới hạn (như bạo loạn), trật tự bị phá vỡ; ngược lại tranh luận trong khuôn khổ luật thì trật tự vẫn giữ được."
+}
+],
+"hint": [
+"Khái niệm",
+"Là điều kiện để các thành viên và cộng…",
+"Bốn điều kiện cơ bản: Đảm bảo quyền lực thực sự…, Tính xác định, Hệ thống chuẩn mực, giá trị…, Mâu thuẫn, xung đột xã hội…",
+"Lưu ý biện chứng"
+]
+},
+{
+"n": 24,
+"t": "Kiểm soát xã hội là gì? Các loại kiểm soát xã hội",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> kiểm soát xã hội là <b>cơ chế điều chỉnh</b> trong hệ thống xã hội, điều tiết hành vi con người theo <b>hệ thống chuẩn mực</b>; là sự bố trí các chuẩn mực, giá trị cùng <b>chế tài</b> để buộc thực hiện. Mục đích: đưa hành vi vào khuôn mẫu, ngăn chặn sai lệch, duy trì ổn định."
+},
+{
+"k": "li",
+"h": "Gắn chặt với xã hội hóa, trật tự xã hội và sai lệch xã hội."
+},
+{
+"k": "li",
+"h": "<b>Các loại:</b>"
+},
+{
+"k": "li2",
+"h": "Theo biện pháp: <b>cưỡng bức</b> (bắt buộc, trừng phạt) và <b>tự nguyện</b> (thuyết phục, giáo dục)."
+},
+{
+"k": "li2",
+"h": "Theo hệ thống chuẩn mực: <b>chính thức</b> (pháp luật, nội quy; do cơ quan có thẩm quyền) và <b>không chính thức</b> (phong tục, đạo đức, dư luận)."
+},
+{
+"k": "li2",
+"h": "Theo kế hoạch: <b>có hoạch định</b> và <b>không hoạch định</b>."
+},
+{
+"k": "li2",
+"h": "Theo công cụ: kiểm soát bằng <b>thiết chế xã hội</b> và bằng <b>dư luận xã hội</b>."
+},
+{
+"k": "li",
+"h": "<b>Tự kiểm soát và tự kiềm chế:</b> cá nhân đã được xã hội hóa có khả năng tự nhận ra và sửa sai lệch của mình. Kết hợp kiểm soát và tự kiểm soát dẫn tới <b>kiềm chế</b>; nhưng kiềm chế quá mức có thể <b>cản trở sáng tạo, đổi mới</b>."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Chính thức, cưỡng bức: vượt đèn đỏ bị phạt tiền, tước bằng lái."
+},
+{
+"k": "li",
+"h": "Không chính thức, dư luận: xả rác nơi công cộng bị người xung quanh nhìn, chê trách; bị \"bóc phốt\" trên mạng."
+},
+{
+"k": "li",
+"h": "Tự kiểm soát: không ai nhìn thấy nhưng sinh viên vẫn không quay cóp vì tự thấy xấu hổ."
+}
+],
+"hint": [
+"Khái niệm",
+"Gắn chặt với xã hội hóa, trật tự xã…",
+"Các loại: Theo biện pháp, Theo hệ thống chuẩn mực, Theo kế hoạch, Theo công cụ",
+"Tự kiểm soát và tự kiềm chế"
+]
+},
+{
+"n": 26,
+"t": "Thích nghi (thích ứng) và hợp tác (hiệp tác) xã hội. Vai trò đối với trật tự xã hội",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Thích ứng:</b> là sự thay đổi <b>tâm lý, ứng xử, hành động</b> của cá nhân, nhóm khi gia nhập <b>hoàn cảnh, môi trường mới</b>; thường gắn với thay đổi vị thế, vai trò. Mức độ thích ứng phụ thuộc vào mức độ khác biệt của hoàn cảnh mới. Không chỉ người mới thích ứng mà người cũ đôi khi cũng phải điều chỉnh theo."
+},
+{
+"k": "li",
+"h": "<b>Hiệp tác:</b> là sự <b>phối hợp</b> giữa các cá nhân trong cộng đồng để thực hiện <b>mục đích chung</b>. Nguồn gốc sâu xa là <b>lợi ích kinh tế</b>; cốt lõi là <b>phân công lao động</b>; điều kiện là sự <b>nhất trí về lợi ích</b>."
+},
+{
+"k": "li",
+"h": "<b>Vai trò với trật tự xã hội:</b>"
+},
+{
+"k": "li2",
+"h": "Cả hai phản ánh <b>sự liên kết giữa cá nhân và xã hội</b>, là <b>cơ sở duy trì trật tự</b>."
+},
+{
+"k": "li2",
+"h": "Thích ứng <b>đảm bảo ổn định trong di động xã hội</b>: người mới hòa nhập được thì hệ thống không bị xáo trộn."
+},
+{
+"k": "li2",
+"h": "Hiệp tác thể hiện <b>sự đoàn kết</b>; là cơ sở hình thành nhóm, thiết chế, hệ thống xã hội; trình độ hiệp tác phản ánh <b>tiến bộ xã hội</b>."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Thích ứng: tân sinh viên từ quê lên thành phố tập đi xe buýt, tự nấu ăn, làm quen cách học đại học."
+},
+{
+"k": "li",
+"h": "Thích ứng hai chiều: khi có trưởng phòng mới, cả phòng cũng thay đổi cách làm việc cho phù hợp."
+},
+{
+"k": "li",
+"h": "Hiệp tác: cả lớp phân công làm bài tập nhóm; người dân cả nước góp sức chống dịch COVID-19."
+}
+],
+"hint": [
+"Thích ứng",
+"Hiệp tác",
+"Vai trò với trật tự xã hội: Cả hai phản ánh sự liên…, Thích ứng đảm bảo ổn định trong di động xã hội, Hiệp tác thể hiện sự đoàn…"
+]
+},
+{
+"n": 57,
+"t": "Sai lệch xã hội là gì? Đặc trưng của sai lệch xã hội",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> sai lệch xã hội (lệch chuẩn) là các dạng <b>vi phạm hệ thống giá trị, chuẩn mực xã hội</b>; sự sai khác trong ứng xử, hành động so với chuẩn mực đã được xác định."
+},
+{
+"k": "li",
+"h": "<b>Đặc trưng:</b>"
+},
+{
+"k": "li2",
+"h": "<b>Tính tương đối:</b> chỉ xác định được khi <b>đối chiếu với chuẩn mực cụ thể, trong điều kiện cụ thể</b>; cùng một hành vi, ở nơi này là sai lệch, nơi khác thì không, thời này sai lệch, thời khác thì bình thường."
+},
+{
+"k": "li2",
+"h": "<b>Do xã hội xác định:</b> sai lệch được nhóm, cộng đồng xác định (\"dán nhãn\"); chỉ hành vi đi chệch khỏi những gì cộng đồng chờ đợi mới bị coi là sai lệch."
+},
+{
+"k": "li2",
+"h": "<b>Tính hai mặt: sai lệch tiêu cực</b> (gây hại, có thể thành tội phạm) và <b>sai lệch tích cực</b> (đổi mới, sáng tạo, chống chuẩn mực lỗi thời)."
+},
+{
+"k": "li2",
+"h": "<b>Tính phổ biến:</b> xã hội nào cũng có sai lệch; hành vi cá nhân không thể đồng nhất tuyệt đối với khuôn mẫu."
+},
+{
+"k": "li2",
+"h": "Có nhiều <b>mức độ</b>, từ vi phạm phong tục nhỏ đến <b>tội phạm</b> (sai lệch tới mức đối lập với chuẩn mực pháp luật)."
+},
+{
+"k": "li",
+"h": "<b>Nguyên nhân:</b> chuẩn mực không đồng bộ, không hợp lý, hiệu lực thấp; xã hội mất ổn định, quản lý yếu kém, vị thế – vai trò không rõ; nguyên nhân chủ quan (thể chất, tâm lý, trí tuệ, năng lực)."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Sai lệch tiêu cực: gian lận thi cử, nghiện game, nghiện ma túy."
+},
+{
+"k": "li",
+"h": "Sai lệch tích cực: những người đi đầu \"khoán hộ\" trong nông nghiệp trước Đổi mới, lúc đó bị coi là sai, sau trở thành chính sách (Khoán 10, năm 1988)."
+},
+{
+"k": "li",
+"h": "Tính tương đối: xăm hình trước đây bị coi là \"dân anh chị\", nay nhiều bạn trẻ coi là bình thường."
+},
+{
+"k": "g",
+"h": "Lý giải: Ví dụ khoán hộ (Vĩnh Phúc, thập niên 1960 và Khoán 10 năm 1988) là ví dụ \"đắt giá\" ở Việt Nam cho sai lệch tích cực. Dùng ví dụ này sẽ ghi điểm cao."
+}
+],
+"hint": [
+"Khái niệm",
+"Đặc trưng: Tính tương đối, Do xã hội xác định, Tính hai mặt, Tính phổ biến, Có nhiều mức độ, từ vi…",
+"Nguyên nhân"
+]
+}
+]
+},
+{
+"n": 13,
+"name": "Xã hội hóa và quan hệ cá nhân – xã hội",
+"note": "Phần xã hội hóa (chương VIII giáo trình) không đọc được từ bản trên Drive. Nội dung cụm này soạn theo các nguồn tham khảo [3], [4], [5] ở cuối tài liệu; nên đối chiếu với giáo trình bản in hoặc vở ghi.",
+"qs": [
+{
+"n": 12,
+"t": "Xã hội hóa là gì? Các yếu tố ảnh hưởng đến quá trình xã hội hóa",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> xã hội hóa là <b>quá trình cá nhân học hỏi, tiếp nhận</b> các giá trị, chuẩn mực, khuôn mẫu hành vi, kỹ năng của xã hội để trở thành <b>thành viên của xã hội</b>; đồng thời cá nhân cũng <b>tác động ngược trở lại</b>, góp phần tái tạo, thay đổi xã hội."
+},
+{
+"k": "li",
+"h": "<b>Đặc điểm:</b> diễn ra <b>suốt đời</b>; có hai chiều (xã hội tác động cá nhân và cá nhân chủ động tiếp nhận, chọn lọc); nhờ xã hội hóa mà <b>nhân cách</b> được hình thành và văn hóa được truyền qua các thế hệ."
+},
+{
+"k": "li",
+"h": "<b>Các yếu tố ảnh hưởng:</b>"
+},
+{
+"k": "li2",
+"h": "<b>Yếu tố sinh học, di truyền:</b> tiền đề tự nhiên (thể chất, khả năng trí tuệ)."
+},
+{
+"k": "li2",
+"h": "<b>Môi trường tự nhiên</b> và điều kiện sống."
+},
+{
+"k": "li2",
+"h": "<b>Môi trường xã hội, văn hóa:</b> giá trị, chuẩn mực, phong tục của cộng đồng."
+},
+{
+"k": "li2",
+"h": "<b>Các tác nhân xã hội hóa: gia đình, nhà trường, nhóm bạn bè, truyền thông đại chúng, tôn giáo, nơi làm việc</b> (xem câu 45)."
+},
+{
+"k": "li2",
+"h": "<b>Tính tích cực của bản thân cá nhân:</b> nhu cầu, ý chí, năng lực tự học."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Em bé học nói tiếng Việt và cách chào \"ạ\" với người lớn từ bố mẹ, ông bà."
+},
+{
+"k": "li",
+"h": "Tân sinh viên học cách tự học, tự lập kế hoạch, cách gửi email cho thầy cô."
+},
+{
+"k": "li",
+"h": "Các trường hợp \"trẻ sói\" (trẻ bị bỏ rơi, lớn lên cùng động vật) không biết nói, đi bằng bốn chân, cho thấy không có xã hội hóa thì không thành con người xã hội."
+},
+{
+"k": "g",
+"h": "Lý giải: Câu nói hay để mở đầu: \"con người sinh ra là một thực thể sinh học, trở thành con người xã hội nhờ xã hội hóa\". Ý \"hai chiều\" rất quan trọng: cá nhân không phải tờ giấy trắng thụ động."
+}
+],
+"hint": [
+"Khái niệm",
+"Đặc điểm",
+"Các yếu tố ảnh hưởng: Yếu tố sinh học, di truyền, Môi trường tự nhiên, Môi trường xã hội, văn hóa, Các tác nhân xã hội hóa, Tính tích cực của bản thân cá nhân"
+]
+},
+{
+"n": 44,
+"t": "Các loại hình xã hội hóa. Phân biệt xã hội hóa sơ cấp và thứ cấp",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Các loại hình xã hội hóa:</b>"
+},
+{
+"k": "li2",
+"h": "Theo giai đoạn: <b>sơ cấp</b> (thời thơ ấu) và <b>thứ cấp</b> (từ khi đi học, trưởng thành)."
+},
+{
+"k": "li2",
+"h": "<b>Xã hội hóa đón trước (dự trù):</b> học trước chuẩn mực của vai trò sẽ đảm nhận (sinh viên sư phạm đi thực tập)."
+},
+{
+"k": "li2",
+"h": "<b>Tái xã hội hóa:</b> từ bỏ khuôn mẫu cũ, học khuôn mẫu mới khi môi trường thay đổi căn bản (tân binh nhập ngũ, người mãn hạn tù tái hòa nhập, người di cư ra nước ngoài)."
+},
+{
+"k": "li2",
+"h": "Theo cách thức: <b>có chủ định</b> (giáo dục) và <b>tự phát</b> (bắt chước, tiếp xúc hằng ngày)."
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Tiêu chí</b>",
+"<b>Xã hội hóa sơ cấp</b>",
+"<b>Xã hội hóa thứ cấp</b>"
+],
+[
+"Thời gian",
+"Thời thơ ấu, những năm đầu đời",
+"Từ tuổi đi học và suốt cuộc đời còn lại"
+],
+[
+"Tác nhân chính",
+"<b>Gia đình</b>, người chăm sóc trực tiếp",
+"Nhà trường, bạn bè, nơi làm việc, truyền thông, tổ chức"
+],
+[
+"Nội dung",
+"Ngôn ngữ, kỹ năng sống cơ bản, giá trị nền tảng, nhận thức về bản thân",
+"Kiến thức chuyên môn, vai trò nghề nghiệp, chuẩn mực của các nhóm, tổ chức cụ thể"
+],
+[
+"Đặc điểm",
+"Đậm tình cảm; tiếp nhận gần như vô điều kiện; ảnh hưởng sâu, bền",
+"Chính thức hơn, ít tình cảm; cá nhân chủ động, chọn lọc hơn"
+],
+[
+"Ví dụ",
+"Bố mẹ dạy con chào hỏi người lớn",
+"Nhân viên mới học văn hóa công ty"
+]
+]
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Xã hội hóa sơ cấp: bố mẹ dạy con chào hỏi, ăn bằng đũa, nói \"cảm ơn\"."
+},
+{
+"k": "li",
+"h": "Xã hội hóa thứ cấp: nhân viên mới học văn hóa công ty, cách mặc đồng phục, cách báo cáo sếp."
+},
+{
+"k": "li",
+"h": "Tái xã hội hóa: tân binh nhập ngũ bỏ thói quen dậy muộn để theo kỷ luật quân đội; người mãn hạn tù học lại cách sống hòa nhập."
+}
+],
+"hint": [
+"Các loại hình xã hội hóa: Theo giai đoạn, Xã hội hóa đón trước (dự trù), Tái xã hội hóa, Theo cách thức",
+"Bảng so sánh: Thời gian, Tác nhân chính, Nội dung, Đặc điểm, Ví dụ"
+]
+},
+{
+"n": 45,
+"t": "Vai trò của gia đình, nhà trường, nhóm bạn bè và truyền thông đại chúng đối với xã hội hóa",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Gia đình:</b>"
+},
+{
+"k": "li2",
+"h": "Môi trường xã hội hóa <b>đầu tiên và quan trọng nhất</b>."
+},
+{
+"k": "li2",
+"h": "Dạy ngôn ngữ, kỹ năng cơ bản, giá trị đạo đức, nếp sống; hình thành nhân cách nền tảng."
+},
+{
+"k": "li2",
+"h": "Quyết định <b>vị thế gán cho</b> ban đầu (tầng lớp, dân tộc, tôn giáo) và ảnh hưởng cơ hội học tập."
+},
+{
+"k": "li2",
+"h": "Thông qua tình cảm, gương mẫu của cha mẹ; ảnh hưởng sâu, bền suốt đời."
+},
+{
+"k": "li",
+"h": "<b>Nhà trường:</b>"
+},
+{
+"k": "li2",
+"h": "Tác nhân <b>chính thức, có hệ thống, có chủ định</b>."
+},
+{
+"k": "li2",
+"h": "Truyền tri thức khoa học, kỹ năng nghề nghiệp; dạy kỷ luật, tuân thủ quy tắc, đánh giá theo thành tích."
+},
+{
+"k": "li2",
+"h": "Là nơi trẻ lần đầu tiếp xúc với <b>quy tắc phi cá nhân</b> và người lạ có quyền lực (thầy cô); chuẩn bị cho vai trò công dân."
+},
+{
+"k": "li2",
+"h": "Có \"chương trình ngầm\": học cách xếp hàng, đúng giờ, làm việc nhóm."
+},
+{
+"k": "li",
+"h": "<b>Nhóm bạn bè (đồng trang lứa):</b>"
+},
+{
+"k": "li2",
+"h": "Quan hệ <b>bình đẳng</b>, tự nguyện; quan trọng nhất ở <b>tuổi vị thành niên</b>."
+},
+{
+"k": "li2",
+"h": "Giúp học cách hợp tác, cạnh tranh, giải quyết mâu thuẫn; hình thành bản sắc riêng tách khỏi gia đình."
+},
+{
+"k": "li2",
+"h": "Có thể <b>tích cực</b> (cùng học tập) hoặc <b>tiêu cực</b> (áp lực đồng trang lứa dẫn tới hút thuốc, bỏ học)."
+},
+{
+"k": "li",
+"h": "<b>Truyền thông đại chúng:</b>"
+},
+{
+"k": "li2",
+"h": "Báo chí, truyền hình, internet, <b>mạng xã hội</b>; phạm vi ảnh hưởng ngày càng lớn."
+},
+{
+"k": "li2",
+"h": "Cung cấp thông tin, hình mẫu, giá trị, lối sống; định hướng dư luận."
+},
+{
+"k": "li2",
+"h": "Mặt trái: thông tin sai lệch, nội dung bạo lực, lối sống ảo, nghiện mạng xã hội; tiếp nhận <b>một chiều</b>, khó kiểm soát."
+},
+{
+"k": "li",
+"h": "<b>Kết luận:</b> các tác nhân <b>bổ sung và đôi khi mâu thuẫn</b> nhau (cha mẹ dạy một đằng, bạn bè và mạng xã hội cổ vũ một nẻo); cần sự phối hợp giữa <b>gia đình – nhà trường – xã hội</b>."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Gia đình: trẻ thấy bố mẹ hay đọc sách thì dễ có thói quen đọc sách."
+},
+{
+"k": "li",
+"h": "Nhà trường và bạn bè: \"chương trình ngầm\" dạy xếp hàng, đúng giờ; nhóm bạn có thể rủ nhau học nhóm, cũng có thể rủ hút thuốc lá điện tử."
+},
+{
+"k": "li",
+"h": "Truyền thông: trào lưu trên TikTok khiến cả triệu bạn trẻ bắt chước cách ăn mặc, nói năng chỉ trong vài tuần."
+},
+{
+"k": "g",
+"h": "Lý giải: Liên hệ thời sự để ghi điểm: hiện tượng trẻ em xem điện thoại từ rất sớm khiến truyền thông, mạng xã hội chen vào cả giai đoạn xã hội hóa sơ cấp vốn do gia đình đảm nhận."
+}
+],
+"hint": [
+"Gia đình: Môi trường xã hội hóa đầu…, Dạy ngôn ngữ, kỹ năng cơ…, Quyết định vị thế gán cho…, Thông qua tình cảm, gương mẫu…",
+"Nhà trường: Tác nhân chính thức, có hệ…, Truyền tri thức khoa học, kỹ…, Là nơi trẻ lần đầu tiếp…, Có \"chương trình ngầm\"",
+"Nhóm bạn bè (đồng trang lứa): Quan hệ bình đẳng, tự nguyện;…, Giúp học cách hợp tác, cạnh…, Có thể tích cực (cùng học…",
+"Truyền thông đại chúng: Báo chí, truyền hình, internet, mạng…, Cung cấp thông tin, hình mẫu,…, Mặt trái",
+"Kết luận"
+]
+},
+{
+"n": 27,
+"t": "Mối quan hệ giữa cá nhân và xã hội theo tiếp cận xã hội học",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Xã hội tác động, định hình cá nhân:</b>"
+},
+{
+"k": "li2",
+"h": "Cá nhân sinh ra trong một xã hội có sẵn văn hóa, chuẩn mực, thiết chế (Durkheim: sự kiện xã hội có tính ngoại tại và cưỡng chế)."
+},
+{
+"k": "li2",
+"h": "Qua <b>xã hội hóa</b>, cá nhân tiếp nhận giá trị, chuẩn mực và trở thành con người xã hội."
+},
+{
+"k": "li2",
+"h": "Xã hội trao cho cá nhân <b>vị thế, vai trò</b>, đặt ra kỳ vọng và <b>kiểm soát</b> hành vi qua chế tài."
+},
+{
+"k": "li2",
+"h": "Cơ cấu xã hội (giai cấp, phân tầng) quy định <b>cơ hội sống</b> của cá nhân."
+},
+{
+"k": "li",
+"h": "<b>Cá nhân tác động, tạo dựng xã hội:</b>"
+},
+{
+"k": "li2",
+"h": "Xã hội là tổng hòa các <b>hành động xã hội, tương tác, quan hệ</b> của cá nhân (Weber, tương tác biểu trưng)."
+},
+{
+"k": "li2",
+"h": "Cá nhân <b>chủ động chọn lọc</b>, diễn giải chuẩn mực chứ không thụ động."
+},
+{
+"k": "li2",
+"h": "Cá nhân có thể <b>thay đổi xã hội</b>: sáng tạo, đổi mới, sai lệch tích cực, phong trào xã hội."
+},
+{
+"k": "li",
+"h": "<b>Kết luận:</b> quan hệ <b>biện chứng, hai chiều</b>: không có cá nhân thì không có xã hội, không có xã hội thì cá nhân không thành con người. Đây là cặp vấn đề trung tâm \"con người – xã hội\", \"hành động – cơ cấu\" của xã hội học (đối tượng nghiên cứu, câu 1)."
+},
+{
+"k": "li",
+"h": "<b>Mác:</b> \"bản chất con người là tổng hòa các quan hệ xã hội\"."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Xã hội tác động cá nhân: lớn lên ở Việt Nam, ta quen dùng đũa, xưng hô theo thứ bậc tuổi tác."
+},
+{
+"k": "li",
+"h": "Cá nhân tác động xã hội: một nhóm sinh viên lập dự án \"đổi rác lấy cây\" làm thay đổi thói quen của cả khu dân cư."
+},
+{
+"k": "li",
+"h": "Mác: \"bản chất con người là tổng hòa các quan hệ xã hội\"; một người làm con, làm sinh viên, làm bạn chính là các quan hệ tạo nên họ."
+}
+],
+"hint": [
+"Xã hội tác động, định hình cá nhân: Cá nhân sinh ra trong một…, Qua xã hội hóa, cá nhân…, Xã hội trao cho cá nhân…, Cơ cấu xã hội (giai cấp,…",
+"Cá nhân tác động, tạo dựng xã hội: Xã hội là tổng hòa các…, Cá nhân chủ động chọn lọc,…, Cá nhân có thể thay đổi xã hội",
+"Kết luận",
+"Mác"
+]
+}
+]
+},
+{
+"n": 14,
+"name": "Di động xã hội",
+"note": "Chương IX giáo trình không đọc được từ bản trên Drive. Nội dung cụm 14 và 15 soạn theo các nguồn tham khảo [2], [6], [7] ở cuối tài liệu.",
+"qs": [
+{
+"n": 53,
+"t": "Di động xã hội là gì? Các hình thức di động xã hội cơ bản",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> di động xã hội là <b>sự chuyển dịch của cá nhân hoặc nhóm từ một vị thế xã hội này sang một vị thế xã hội khác</b> trong hệ thống phân tầng (P. Sorokin)."
+},
+{
+"k": "li",
+"h": "<b>Các hình thức:</b>"
+},
+{
+"k": "li2",
+"h": "<b>Di động dọc:</b> thay đổi lên hoặc xuống trên thang bậc xã hội."
+},
+{
+"k": "p",
+"h": "▪ <b>Đi lên:</b> nông dân → kỹ sư; nhân viên → trưởng phòng."
+},
+{
+"k": "p",
+"h": "▪ <b>Đi xuống:</b> doanh nhân phá sản; mất việc."
+},
+{
+"k": "li2",
+"h": "<b>Di động ngang:</b> chuyển sang vị thế khác nhưng <b>cùng tầng</b> (giáo viên trường A chuyển sang trường B; đổi nghề có thu nhập, uy tín tương đương)."
+},
+{
+"k": "li2",
+"h": "<b>Di động trong thế hệ (nội thế hệ):</b> thay đổi vị thế <b>trong cuộc đời một người</b>."
+},
+{
+"k": "li2",
+"h": "<b>Di động giữa các thế hệ (liên thế hệ):</b> so sánh vị thế của <b>con cái với cha mẹ</b> (cha là nông dân, con là bác sĩ)."
+},
+{
+"k": "li2",
+"h": "<b>Di động cá nhân</b> và <b>di động cơ cấu (tập thể)</b>: di động cơ cấu do thay đổi của cả hệ thống (công nghiệp hóa làm cả triệu nông dân thành công nhân)."
+},
+{
+"k": "li2",
+"h": "<b>Di động địa lý (di cư):</b> chuyển nơi cư trú, thường đi kèm thay đổi vị thế."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Di động dọc đi lên: bố mẹ là nông dân, con thành bác sĩ (giữa các thế hệ)."
+},
+{
+"k": "li",
+"h": "Di động ngang: giáo viên chuyển từ trường này sang trường khác cùng cấp."
+},
+{
+"k": "li",
+"h": "Di động cơ cấu: công nghiệp hóa khiến hàng triệu nông dân trở thành công nhân khu công nghiệp."
+},
+{
+"k": "g",
+"h": "Lý giải: Liên hệ Việt Nam: từ Đổi mới đến nay, hàng triệu người di cư từ nông thôn ra thành phố và khu công nghiệp. Đây vừa là di động địa lý, vừa là di động cơ cấu và thường là di động ngang hoặc đi lên."
+}
+],
+"hint": [
+"Khái niệm",
+"Các hình thức: Di động dọc, Di động ngang, Di động trong thế hệ (nội thế hệ), Di động giữa các thế hệ (liên thế hệ), Di động cá nhân và di động cơ cấu (tập thể), Di động địa lý (di cư)"
+]
+},
+{
+"n": 54,
+"t": "Các yếu tố thúc đẩy và cản trở di động xã hội của cá nhân",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Yếu tố thúc đẩy:</b>"
+},
+{
+"k": "li2",
+"h": "<b>Học vấn, trình độ chuyên môn:</b> \"kênh\" di động quan trọng nhất trong xã hội hiện đại."
+},
+{
+"k": "li2",
+"h": "<b>Năng lực, nỗ lực, ý chí</b> cá nhân."
+},
+{
+"k": "li2",
+"h": "<b>Vốn xã hội, mạng lưới quan hệ</b>."
+},
+{
+"k": "li2",
+"h": "<b>Hệ thống phân tầng mở</b>, chính sách công bằng, cạnh tranh minh bạch (thi tuyển công chức)."
+},
+{
+"k": "li2",
+"h": "<b>Biến đổi cơ cấu kinh tế</b>: công nghiệp hóa, đô thị hóa tạo nhiều vị trí mới."
+},
+{
+"k": "li2",
+"h": "Các kênh khác: hôn nhân, quân đội, kinh doanh, tôn giáo, chính trị."
+},
+{
+"k": "li",
+"h": "<b>Yếu tố cản trở:</b>"
+},
+{
+"k": "li2",
+"h": "<b>Xuất thân gia đình</b> nghèo, thiếu vốn kinh tế, văn hóa, xã hội."
+},
+{
+"k": "li2",
+"h": "<b>Định kiến, phân biệt đối xử</b> về giới, dân tộc, tôn giáo, vùng miền, khuyết tật."
+},
+{
+"k": "li2",
+"h": "<b>Phân tầng đóng</b>, đặc quyền, \"con ông cháu cha\", tham nhũng trong tuyển dụng."
+},
+{
+"k": "li2",
+"h": "Hạn chế về <b>điều kiện địa lý</b>, hạ tầng (vùng sâu, vùng xa)."
+},
+{
+"k": "li2",
+"h": "Kinh tế suy thoái, thất nghiệp; chính sách thiếu hỗ trợ."
+},
+{
+"k": "li2",
+"h": "Yếu tố cá nhân: sức khỏe, năng lực hạn chế, thiếu động lực."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Thúc đẩy: học sinh nghèo đạt học bổng, đỗ đại học, có việc làm tốt."
+},
+{
+"k": "li",
+"h": "Cản trở: định kiến \"con gái không cần học cao\" ở một số vùng; phụ nữ khó được đề bạt lên lãnh đạo."
+},
+{
+"k": "li",
+"h": "Cản trở: tuyển dụng theo kiểu \"con ông cháu cha\"; vùng sâu vùng xa thiếu trường lớp, internet."
+}
+],
+"hint": [
+"Yếu tố thúc đẩy: Học vấn, trình độ chuyên môn, Năng lực, nỗ lực, ý chí, Vốn xã hội, mạng lưới quan hệ, Hệ thống phân tầng mở, Biến đổi cơ cấu kinh tế, Các kênh khác",
+"Yếu tố cản trở: Xuất thân gia đình, Định kiến, phân biệt đối xử, Phân tầng đóng, Hạn chế về điều kiện địa…, Kinh tế suy thoái, thất nghiệp;…, Yếu tố cá nhân"
+]
+}
+]
+},
+{
+"n": 15,
+"name": "Biến đổi xã hội",
+"note": "",
+"qs": [
+{
+"n": 25,
+"t": "Biến đổi xã hội là gì? Vì sao biến đổi xã hội tạo điều kiện đưa trật tự xã hội lên tầm cao mới?",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> biến đổi xã hội là <b>sự thay đổi</b> của cơ cấu, chức năng, thiết chế, giá trị, chuẩn mực, khuôn mẫu hành vi của một xã hội <b>qua thời gian</b>. Biến đổi là thuộc tính <b>phổ biến, tất yếu</b>; có thể từ từ (tiến hóa) hoặc đột biến (cách mạng); có thể tiến bộ hoặc thoái bộ."
+},
+{
+"k": "li",
+"h": "Phân biệt <b>biến đổi</b> (mọi thay đổi) với <b>phát triển</b> (biến đổi theo hướng tiến bộ)."
+},
+{
+"k": "li",
+"h": "<b>Vì sao biến đổi đưa trật tự lên tầm cao mới:</b>"
+},
+{
+"k": "li2",
+"h": "Trật tự xã hội <b>không vĩnh viễn</b>: khi chuẩn mực, thiết chế cũ trở nên <b>lạc hậu</b>, không đáp ứng nhu cầu mới thì sinh ra mâu thuẫn, sai lệch, mất ổn định."
+},
+{
+"k": "li2",
+"h": "Biến đổi xã hội <b>phá bỏ các yếu tố lỗi thời</b> và hình thành <b>chuẩn mực, thiết chế mới phù hợp hơn</b> với trình độ phát triển."
+},
+{
+"k": "li2",
+"h": "Sau giai đoạn xáo trộn, xã hội thiết lập <b>trật tự mới ổn định hơn, hiệu quả hơn, tiến bộ hơn</b> → trật tự ở \"tầm cao mới\"."
+},
+{
+"k": "li2",
+"h": "Giáo trình (chương VII): cần duy trì trật tự khi còn tiến bộ và tiến hành <b>cải cách, cách mạng</b> khi trật tự đã lỗi thời. Trật tự và biến đổi đều cần thiết cho tồn tại và phát triển."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Đổi mới 1986: bỏ cơ chế bao cấp đã lỗi thời, xây dựng kinh tế thị trường, sau đó xã hội ổn định ở mức phát triển cao hơn."
+},
+{
+"k": "li",
+"h": "Thay giấy tờ bằng dịch vụ công trực tuyến: ban đầu lúng túng, sau đó trật tự hành chính mới nhanh, minh bạch hơn."
+},
+{
+"k": "li",
+"h": "Luật cấm hút thuốc nơi công cộng: lúc đầu nhiều người phản đối, nay thành thói quen văn minh mới."
+},
+{
+"k": "g",
+"h": "Lý giải: Đây là câu \"vì sao\" nên cô muốn nghe lập luận, không chỉ định nghĩa. Mạch lập luận: trật tự cũ lỗi thời → mâu thuẫn → biến đổi → trật tự mới tốt hơn. Ví dụ Đổi mới là bằng chứng mạnh nhất."
+}
+],
+"hint": [
+"Khái niệm",
+"Phân biệt biến đổi (mọi thay đổi) với phát…",
+"Vì sao biến đổi đưa trật tự lên tầm cao mới: Trật tự xã hội không vĩnh viễn, Biến đổi xã hội phá bỏ…, Sau giai đoạn xáo trộn, xã…, Giáo trình (chương VII)"
+]
+},
+{
+"n": 58,
+"t": "Các yếu tố tác động đến biến đổi xã hội. Hệ quả tích cực và tiêu cực",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Các yếu tố tác động:</b>"
+},
+{
+"k": "li2",
+"h": "<b>Môi trường tự nhiên:</b> khí hậu, thiên tai, tài nguyên, biến đổi khí hậu."
+},
+{
+"k": "li2",
+"h": "<b>Dân số:</b> quy mô, cơ cấu tuổi, di cư (già hóa dân số làm thay đổi gia đình, lao động)."
+},
+{
+"k": "li2",
+"h": "<b>Kinh tế, khoa học – công nghệ:</b> yếu tố mạnh nhất trong xã hội hiện đại (internet, AI, cách mạng công nghiệp 4.0)."
+},
+{
+"k": "li2",
+"h": "<b>Văn hóa, tư tưởng, giá trị:</b> phát minh, khuếch tán văn hóa, tiếp biến văn hóa (Weber: đạo Tin Lành và chủ nghĩa tư bản)."
+},
+{
+"k": "li2",
+"h": "<b>Chính trị, thể chế, chính sách:</b> cải cách, Đổi mới, luật pháp."
+},
+{
+"k": "li2",
+"h": "<b>Xung đột xã hội:</b> mâu thuẫn giai cấp, phong trào xã hội, cách mạng (Marx)."
+},
+{
+"k": "li2",
+"h": "<b>Toàn cầu hóa, hội nhập quốc tế</b>."
+},
+{
+"k": "li",
+"h": "<b>Hệ quả tích cực:</b> tăng trưởng kinh tế, nâng cao đời sống; mở rộng cơ hội, tăng di động xã hội; dân chủ hóa, giải phóng cá nhân; tiến bộ khoa học, y tế, giáo dục."
+},
+{
+"k": "li",
+"h": "<b>Hệ quả tiêu cực: phân hóa giàu nghèo</b>, bất bình đẳng; khủng hoảng giá trị, mai một văn hóa truyền thống; gia đình lỏng lẻo, ly hôn tăng; <b>sai lệch xã hội</b>, tội phạm, tệ nạn; ô nhiễm môi trường; tình trạng <b>\"phi chuẩn mực\" (anomie)</b> khi chuẩn mực cũ mất mà chuẩn mực mới chưa hình thành (Durkheim)."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "Khoa học – công nghệ: điện thoại thông minh và mạng xã hội thay đổi cách người ta kết bạn, làm việc, mua sắm."
+},
+{
+"k": "li",
+"h": "Dân số và môi trường: già hóa dân số làm tăng nhu cầu chăm sóc người cao tuổi; biến đổi khí hậu khiến người dân đồng bằng sông Cửu Long di cư."
+},
+{
+"k": "li",
+"h": "Hệ quả hai mặt của đô thị hóa: thu nhập tăng, hạ tầng tốt hơn, nhưng ùn tắc, ô nhiễm, người già nông thôn neo đơn."
+}
+],
+"hint": [
+"Các yếu tố tác động: Môi trường tự nhiên, Dân số, Kinh tế, khoa học – công nghệ, Văn hóa, tư tưởng, giá trị, Chính trị, thể chế, chính sách, Xung đột xã hội, Toàn cầu hóa, hội nhập quốc tế",
+"Hệ quả tích cực",
+"Hệ quả tiêu cực"
+]
+},
+{
+"n": 59,
+"t": "Mối quan hệ giữa ổn định xã hội, trật tự xã hội và biến đổi xã hội",
+"tag": "",
+"b": [
+{
+"k": "li",
+"h": "<b>Ổn định xã hội:</b> trạng thái các bộ phận của hệ thống vận hành <b>cân bằng, không xáo trộn lớn</b>."
+},
+{
+"k": "li",
+"h": "<b>Trật tự xã hội:</b> tính có tổ chức, kỷ cương, ngăn nắp của đời sống xã hội (câu 23). Trật tự là <b>điều kiện và biểu hiện</b> của ổn định."
+},
+{
+"k": "li",
+"h": "<b>Biến đổi xã hội:</b> sự thay đổi cơ cấu, thiết chế, giá trị theo thời gian."
+},
+{
+"k": "li",
+"h": "<b>Mối quan hệ biện chứng:</b>"
+},
+{
+"k": "li2",
+"h": "<b>Ổn định, trật tự là tiền đề cho biến đổi tích cực:</b> có ổn định mới phát triển kinh tế, cải cách có kế hoạch được."
+},
+{
+"k": "li2",
+"h": "<b>Biến đổi là tất yếu</b>: ổn định chỉ là <b>tương đối</b>, trong ổn định luôn có biến đổi nhỏ tích lũy."
+},
+{
+"k": "li2",
+"h": "<b>Biến đổi có thể phá vỡ trật tự cũ</b> tạm thời (xáo trộn, sai lệch), nhưng nhằm xác lập <b>trật tự mới ở trình độ cao hơn</b> (câu 25)."
+},
+{
+"k": "li2",
+"h": "Trật tự mới lại tạo ra giai đoạn ổn định mới → chu kỳ <b>ổn định → biến đổi → ổn định mới</b> là con đường phát triển của xã hội."
+},
+{
+"k": "li2",
+"h": "Nếu chỉ chú trọng ổn định thì xã hội trì trệ; nếu biến đổi quá nhanh, mất kiểm soát thì hỗn loạn. Cần <b>kết hợp hài hòa \"ổn định để phát triển\"</b>."
+},
+{
+"k": "li",
+"h": "<b>Gắn với lý thuyết:</b> Comte (tĩnh học – động học xã hội); thuyết chức năng nhấn mạnh ổn định, thuyết xung đột nhấn mạnh biến đổi."
+},
+{
+"k": "h",
+"h": "Ví dụ dễ nhớ:",
+"s": 2
+},
+{
+"k": "li",
+"h": "\"Giữ vững ổn định chính trị – xã hội để phát triển\": ổn định là tiền đề để thu hút đầu tư, cải cách kinh tế."
+},
+{
+"k": "li",
+"h": "Chuyển đổi số: giai đoạn đầu lúng túng (xáo trộn), sau đó hình thành nếp làm việc mới ổn định ở trình độ cao hơn."
+},
+{
+"k": "li",
+"h": "Nếu biến đổi quá nhanh, mất kiểm soát (khủng hoảng kinh tế, bạo loạn) thì trật tự sụp đổ; nếu chỉ giữ ổn định mà không đổi mới thì xã hội trì trệ (thời bao cấp)."
+},
+{
+"k": "g",
+"h": "Lý giải: Câu 59 là câu \"tổng hợp\", gom ý của câu 23, 25, 58 và các lý thuyết. Nếu bốc được câu này, hãy kết bằng ý Comte ở chương II để cho thấy bạn hiểu mạch cả môn học."
+}
+],
+"hint": [
+"Ổn định xã hội",
+"Trật tự xã hội",
+"Biến đổi xã hội",
+"Mối quan hệ biện chứng: Ổn định, trật tự là tiền đề cho biến đổi tích cực, Biến đổi là tất yếu, Biến đổi có thể phá vỡ trật tự cũ, Trật tự mới lại tạo ra…, Nếu chỉ chú trọng ổn định…",
+"Gắn với lý thuyết"
+]
+}
+]
+}
+]
+}

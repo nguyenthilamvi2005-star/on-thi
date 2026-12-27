@@ -1,0 +1,1380 @@
+{
+"qs": [
+{
+"n": 1,
+"t": "Phân tích cấu trúc, phân loại và vai trò của neuron. Giải thích cơ chế dẫn truyền xung thần kinh trên sợi thần kinh và qua synapse.",
+"an": "<i>Đề có hai vế, ba động từ: </i><b>phân tích</b><i> (cấu trúc, phân loại, vai trò) và </i><b>giải thích</b><i> (trên sợi, qua synapse). Bài cần đủ 5 phần tương ứng.</i>",
+"key": "\"Ba phần – hai cách chia – ba vai trò – bốn pha – năm bước\"",
+"ol": [
+{
+"k": "li",
+"h": "<b>Ba phần:</b> thân, sợi nhánh, sợi trục (gò, myelin, eo Ranvier, cúc tận cùng) + tế bào đệm."
+},
+{
+"k": "li",
+"h": "<b>Hai cách chia:</b> theo cấu trúc (đa cực, lưỡng cực, lưỡng cực giả, đơn cực) và theo chức năng (cảm giác, vận động, trung gian)."
+},
+{
+"k": "li",
+"h": "<b>Ba vai trò:</b> tiếp nhận, xử lý và tích hợp, truyền đi và lưu giữ (tính dẻo)."
+},
+{
+"k": "li",
+"h": "<b>Bốn pha trên sợi:</b> nghỉ −70 mV → khử cực (ngưỡng −55, Na⁺ vào, +30) → lan truyền → tái phân cực (K⁺ ra), trơ. So sánh có và không myelin."
+},
+{
+"k": "li",
+"h": "<b>Năm bước qua synapse:</b> Ca²⁺ vào → giải phóng → gắn thụ thể → điện thế kích thích hoặc ức chế → loại bỏ. Điện – hóa – điện. Synapse điện. Tính dẻo LTP."
+}
+],
+"b": [
+{
+"k": "p",
+"h": "<b>Mở bài.</b> Neuron (tế bào thần kinh) là đơn vị cấu tạo và đơn vị chức năng cơ bản của hệ thần kinh. Não người có khoảng 86 tỷ neuron (con số bổ sung ngoài sách), liên kết với nhau qua hàng nghìn tỷ synapse. Mọi hoạt động tâm lý, từ cảm giác, vận động đến tư duy và cảm xúc, đều dựa trên việc neuron tiếp nhận, xử lý và truyền thông tin dưới dạng xung thần kinh. Bài viết phân tích cấu trúc, phân loại, vai trò của neuron, sau đó giải thích cơ chế dẫn truyền xung trên sợi thần kinh và qua synapse."
+},
+{
+"k": "p",
+"h": "<b>I. Phân tích cấu trúc của neuron.</b> Mỗi neuron gồm ba phần, mỗi phần có cấu trúc phù hợp với chức năng:"
+},
+{
+"k": "li",
+"h": "<i>Thân tế bào (soma):</i> chứa nhân và các bào quan (ty thể, lưới nội chất, bộ máy Golgi), là nơi tổng hợp protein và chất dẫn truyền, đồng thời tích hợp các tín hiệu nhận được."
+},
+{
+"k": "li",
+"h": "<i>Sợi nhánh (dendrite):</i> ngắn, phân nhánh nhiều như rễ cây, có các gai nhánh mang thụ thể, làm tăng diện tích tiếp nhận tín hiệu từ hàng nghìn neuron khác và dẫn tín hiệu về thân."
+},
+{
+"k": "li",
+"h": "<i>Sợi trục (axon):</i> thường chỉ có một, có thể dài tới hơn một mét, dẫn xung đi khỏi thân. Xung được khởi phát tại <i>gò sợi trục</i>. Nhiều sợi trục được bọc <i>bao myelin</i> (do tế bào ít nhánh ở trung ương, tế bào Schwann ở ngoại biên tạo ra), ngắt quãng bởi các <i>eo Ranvier</i>. Tận cùng sợi trục phân nhánh thành các <i>cúc tận cùng</i> chứa túi chất dẫn truyền."
+},
+{
+"k": "p",
+"h": "Bên cạnh neuron là <i>tế bào thần kinh đệm</i> (glia), không truyền xung nhưng nâng đỡ, nuôi dưỡng, tạo myelin, duy trì hàng rào máu não (tế bào hình sao), bảo vệ miễn dịch (vi bào đệm), điều chỉnh synapse và cân bằng ion. Rối loạn tế bào đệm liên quan đến Alzheimer, Parkinson, đa xơ cứng."
+},
+{
+"k": "img",
+"src": "img/cs-5-0.png",
+"w": 256,
+"hh": 148
+},
+{
+"k": "cap",
+"h": "Hình 1. Cấu tạo neuron (Hình 2.1 trong giáo trình)"
+},
+{
+"k": "p",
+"h": "<b>II. Phân loại neuron.</b> <i>Theo cấu trúc</i> (số cực đi ra từ thân): neuron đa cực có một sợi trục và nhiều sợi nhánh, phổ biến nhất, là thành phần chính của thần kinh trung ương và neuron vận động; neuron lưỡng cực có một sợi trục và một sợi nhánh, gặp ở võng mạc, biểu mô khứu giác, tai trong; neuron lưỡng cực giả (giả đơn cực) có một nhánh chia đôi, gặp ở hạch rễ lưng, dẫn cảm giác từ ngoại biên về tủy sống; neuron đơn cực chủ yếu gặp ở động vật không xương sống. <i>Theo chức năng:</i> neuron cảm giác (hướng tâm) dẫn thông tin từ thụ quan về trung ương; neuron vận động (li tâm) dẫn lệnh từ trung ương đến cơ, tuyến; neuron trung gian (liên hợp) nằm trong trung ương, nối neuron cảm giác với neuron vận động, chiếm đa số và là cơ sở của xử lý phức tạp."
+},
+{
+"k": "p",
+"h": "<b>III. Vai trò của neuron.</b> (1) <i>Tiếp nhận</i> kích thích từ môi trường và từ các neuron khác. (2) <i>Xử lý và tích hợp:</i> một neuron cộng hàng nghìn tín hiệu kích thích và ức chế để quyết định có phát xung hay không, nhờ đó não chọn lọc và ra quyết định. (3) <i>Dẫn truyền</i> xung đi xa, nhanh và chính xác, đảm bảo liên lạc giữa các phần của cơ thể. (4) <i>Lưu giữ thông tin</i> nhờ tính dẻo của synapse, là nền tảng của học tập và trí nhớ. Nhờ các vai trò đó, neuron điều khiển và phối hợp mọi hoạt động sinh lý và tâm lý."
+},
+{
+"k": "h",
+"h": "IV. Cơ chế dẫn truyền xung trên sợi thần kinh.",
+"s": 2
+},
+{
+"k": "n",
+"h": "1. <i>Điện thế nghỉ (phân cực):</i> khi không bị kích thích, mặt trong màng tích điện âm so với mặt ngoài, khoảng −70 mV. Na⁺ tập trung nhiều ở ngoài, K⁺ ở trong; trạng thái này được duy trì nhờ bơm Na⁺–K⁺ (đẩy 3 Na⁺ ra, đưa 2 K⁺ vào) và tính thấm chọn lọc của màng."
+},
+{
+"k": "n",
+"h": "2. <i>Khử cực:</i> khi kích thích làm điện thế đạt ngưỡng khoảng −55 mV, kênh Na⁺ phụ thuộc điện thế mở, Na⁺ tràn vào làm mặt trong tích điện dương, khoảng +30 mV. Đây là điện thế hoạt động, tuân theo quy luật \"tất cả hoặc không\": dưới ngưỡng thì không phát, đạt ngưỡng thì phát với biên độ tối đa."
+},
+{
+"k": "n",
+"h": "3. <i>Lan truyền:</i> vùng vừa khử cực tạo dòng điện cục bộ làm đoạn màng kế tiếp đạt ngưỡng, cứ thế sóng khử cực chạy dọc sợi trục. Đây là sự thay đổi điện tích qua màng lan dần, không phải dòng điện chạy trong dây."
+},
+{
+"k": "n",
+"h": "4. <i>Tái phân cực:</i> kênh Na⁺ đóng, kênh K⁺ mở, K⁺ đi ra làm màng trở lại âm; bơm Na⁺–K⁺ khôi phục nồng độ ion. Đoạn màng vừa hoạt động có giai đoạn trơ nên xung chỉ lan theo một chiều."
+},
+{
+"k": "img",
+"src": "img/cs-6-1.png",
+"w": 256,
+"hh": 132
+},
+{
+"k": "cap",
+"h": "Hình 2. Các pha của điện thế hoạt động"
+},
+{
+"k": "p",
+"h": "<i>So sánh hai loại sợi:</i> trên sợi không có myelin, xung lan liên tục qua từng điểm của màng, tốc độ chậm (khoảng 0,5–2 m/s), tỉ lệ thuận với đường kính sợi, dùng cho tín hiệu đau, nhiệt, tự chủ. Trên sợi có myelin, myelin cách điện nên xung chỉ xuất hiện ở các eo Ranvier và <i>nhảy cóc</i> từ eo này sang eo khác, tốc độ đến 120 m/s và tiết kiệm năng lượng, dùng cho vận động và cảm giác cần nhanh. Khi myelin bị phá hủy (đa xơ cứng, Guillain-Barré), xung chậm hoặc bị chặn, gây yếu cơ, tê bì."
+},
+{
+"k": "p",
+"h": "<b>V. Cơ chế dẫn truyền qua synapse.</b> Synapse gồm màng trước synapse (cúc tận cùng chứa túi chất dẫn truyền), khe synapse và màng sau synapse (mang thụ thể đặc hiệu). Ở <i>synapse hóa học</i>, quá trình diễn ra theo năm bước:"
+},
+{
+"k": "n",
+"h": "1. Xung thần kinh đến cúc tận cùng làm kênh Ca²⁺ mở, Ca²⁺ đi vào."
+},
+{
+"k": "n",
+"h": "2. Ca²⁺ làm các túi synapse di chuyển, hòa màng và giải phóng chất dẫn truyền vào khe (xuất bào)."
+},
+{
+"k": "n",
+"h": "3. Chất dẫn truyền khuếch tán qua khe và gắn vào thụ thể đặc hiệu ở màng sau, làm mở kênh ion."
+},
+{
+"k": "n",
+"h": "4. Màng sau bị khử cực (điện thế kích thích, ví dụ glutamate mở kênh Na⁺) hoặc ưu phân cực (điện thế ức chế, ví dụ GABA mở kênh Cl⁻). Nếu tổng các điện thế kích thích đạt ngưỡng ở gò sợi trục, neuron sau phát xung mới."
+},
+{
+"k": "n",
+"h": "5. Chất dẫn truyền bị loại khỏi khe bằng khuếch tán, tái hấp thu vào màng trước hoặc bị enzyme phân giải (acetylcholinesterase phân giải acetylcholine), để tín hiệu không kéo dài."
+},
+{
+"k": "img",
+"src": "img/cs-7-2.png",
+"w": 256,
+"hh": 213
+},
+{
+"k": "cap",
+"h": "Hình 3. Các bước truyền tin qua synapse hóa học"
+},
+{
+"k": "p",
+"h": "Như vậy tín hiệu chuyển theo chuỗi <b>điện – hóa – điện</b>, chỉ đi một chiều và có độ trễ synapse. Ở <i>synapse điện</i>, ion đi thẳng qua khe nối (gap junction), tín hiệu gần như tức thì và có thể hai chiều, gặp ở phản xạ thoát hiểm, cơ tim, võng mạc. Synapse hóa học chậm hơn nhưng linh hoạt: có thể kích thích hoặc ức chế, khuếch đại, và thay đổi theo kinh nghiệm. Đó là <i>tính dẻo synapse</i>: tăng cường dài hạn (LTP) làm synapse dùng nhiều mạnh lên, suy giảm dài hạn (LTD) làm synapse ít dùng yếu đi, đúng nguyên lý của Hebb \"neurons that fire together, wire together\". Synapse cũng là đích tác động của thuốc hướng thần, ví dụ SSRI chặn tái hấp thu serotonin để điều trị trầm cảm."
+},
+{
+"k": "p",
+"h": "<b>Kết luận.</b> Cấu trúc chuyên hóa của neuron (sợi nhánh để nhận, sợi trục có myelin để truyền nhanh, cúc tận cùng để chuyển tín hiệu) phù hợp hoàn toàn với vai trò của nó. Thông tin đi trong neuron bằng tín hiệu điện và giữa các neuron bằng tín hiệu hóa học. Hiểu hai cơ chế này giúp giải thích học tập và trí nhớ (tính dẻo synapse), các bệnh mất myelin, và cơ chế tác dụng của thuốc điều trị rối loạn tâm thần."
+}
+],
+"err": "chỉ viết cấu trúc mà quên \"vai trò\"; quên giai đoạn trơ (giải thích vì sao xung đi một chiều); không nêu vai trò của Ca²⁺ ở synapse."
+},
+{
+"n": 2,
+"t": "Cấu trúc và hoạt động của hệ thần kinh trung ương ở người.",
+"an": "<i>Đề hỏi hai vế: </i><b>cấu trúc</b><i> (não và tủy sống, cách được bảo vệ, chất xám và chất trắng) và </i><b>hoạt động</b><i> (hệ thần kinh trung ương làm việc thế nào). Khác với câu 7 chỉ hỏi về não, câu này phải có tủy sống và phần hoạt động.</i>",
+"key": "\"Vị trí – bảo vệ – não – tủy – hoạt động\"",
+"ol": [
+{
+"k": "li",
+"h": "Vị trí trong hệ thần kinh: trung ương và ngoại biên; chức năng chung."
+},
+{
+"k": "li",
+"h": "Bảo vệ: xương, 3 màng (cứng, nhện, mềm), dịch não tủy, hàng rào máu não."
+},
+{
+"k": "li",
+"h": "Não: đại não (thùy), não trung gian, hệ viền, thân não, tiểu não (tóm tắt)."
+},
+{
+"k": "li",
+"h": "Tủy sống: hình dạng, chất xám chữ H, chất trắng, rễ lưng – bụng; dẫn truyền và phản xạ."
+},
+{
+"k": "li",
+"h": "Hoạt động: (1) phản xạ, cung phản xạ 5 khâu; (2) dẫn truyền, bắt chéo; (3) phân tích – tổng hợp ở vỏ não, phối hợp thứ bậc; (4) điều hòa nội môi qua tự chủ và nội tiết; (5) phát triển và tính dẻo."
+}
+],
+"b": [
+{
+"k": "p",
+"h": "<b>Mở bài.</b> Hệ thần kinh người gồm hệ thần kinh trung ương (não bộ và tủy sống) và hệ thần kinh ngoại biên (12 đôi dây thần kinh sọ, 31 đôi dây thần kinh tủy và các hạch). Hệ thần kinh trung ương là \"bộ chỉ huy\": nhận thông tin từ ngoại biên, xử lý, diễn giải, lưu trữ, rồi ra lệnh cho cơ và tuyến; nó cũng là nơi diễn ra suy nghĩ, cảm xúc và ý thức. Tổn thương trung ương thường gây mất chức năng lâu dài vì neuron ở đây rất ít tái tạo."
+},
+{
+"k": "img",
+"src": "img/cs-8-3.png",
+"w": 389,
+"hh": 140
+},
+{
+"k": "cap",
+"h": "Hình 4. Sơ đồ phân chia hệ thần kinh"
+},
+{
+"k": "h",
+"h": "I. Cấu trúc.",
+"s": 2
+},
+{
+"k": "n",
+"h": "<i>1. Bảo vệ.</i> Não nằm trong hộp sọ, tủy sống trong ống sống. Cả hai được bọc"
+},
+{
+"k": "p",
+"h": "bởi ba lớp màng: màng cứng (ngoài cùng, dai), màng nhện và màng mềm (sát mô thần kinh, giàu mạch máu). Giữa màng nhện và màng mềm là dịch não tủy, làm đệm chống va đập và trao đổi chất. Hàng rào máu não do tế bào hình sao duy trì ngăn chất độc từ máu vào não."
+},
+{
+"k": "n",
+"h": "<i>2. Não bộ.</i> Gồm: <i>đại não</i> lớn nhất, hai bán cầu nối bởi thể chai, vỏ não là chất"
+},
+{
+"k": "p",
+"h": "xám gấp nếp chia thành thùy trán, đỉnh, thái dương, chẩm và thùy đảo; bên trong là chất trắng và các nhân xám như hạch nền. <i>Não trung gian</i> gồm đồi thị (trạm trung chuyển cảm giác) và vùng dưới đồi (điều hòa nội môi, điều khiển tuyến yên). <i>Hệ viền</i> gồm hạch hạnh nhân, hồi hải mã, hồi đai, chi phối cảm xúc, trí nhớ, động lực. <i>Thân não</i> (não giữa, cầu não, hành não) chứa nhân của 10/12 đôi dây sọ và các trung khu sống còn: hô hấp, tim mạch, thức – ngủ. <i>Tiểu não</i> phối hợp vận động, giữ thăng bằng."
+},
+{
+"k": "n",
+"h": "<i>3. Tủy sống.</i> Là dải mô thần kinh dài trong ống sống, từ hành não đến ngang"
+},
+{
+"k": "p",
+"h": "đốt thắt lưng. Mặt cắt ngang có chất xám hình chữ H (cánh chữ H) ở giữa chứa thân neuron: sừng sau nhận sợi cảm giác, sừng trước chứa neuron vận động; bao quanh là chất trắng gồm các bó sợi dẫn truyền lên và xuống. Từ tủy sống đi ra 31 đôi dây thần kinh tủy (8 cổ, 12 ngực, 5 thắt lưng, 5 cùng, 1 cụt); mỗi dây có rễ lưng (sau) chứa sợi cảm giác và rễ bụng (trước) chứa sợi vận động."
+},
+{
+"k": "h",
+"h": "II. Hoạt động.",
+"s": 2
+},
+{
+"k": "n",
+"h": "<i>1. Hoạt động phản xạ.</i> Phản xạ là phản ứng của cơ thể với kích thích thông qua"
+},
+{
+"k": "p",
+"h": "hệ thần kinh. Cơ sở là cung phản xạ năm khâu: thụ thể → neuron cảm giác → trung khu thần kinh → neuron vận động → cơ quan đáp ứng. Tủy sống và thân não là trung khu của các phản xạ không điều kiện (rụt tay khi chạm vật nóng, phản xạ đầu gối, nuốt, ho); vỏ não là nơi hình thành phản xạ có điều kiện qua học tập (Pavlov)."
+},
+{
+"k": "img",
+"src": "img/cs-9-4.png",
+"w": 389,
+"hh": 64
+},
+{
+"k": "cap",
+"h": "Hình 5. Năm khâu của cung phản xạ"
+},
+{
+"k": "n",
+"h": "<i>2. Hoạt động dẫn truyền.</i> Các bó chất trắng trong tủy sống dẫn cảm giác đi lên"
+},
+{
+"k": "p",
+"h": "não (qua đồi thị đến vỏ não) và dẫn lệnh vận động đi xuống. Bó tháp (vỏ não – tủy sống) bắt chéo ở hành não nên bán cầu trái điều khiển nửa người phải và ngược lại. Khi tủy sống bị cắt ngang, phần dưới chỗ tổn thương mất cảm giác và vận động tự ý dù phản xạ tủy vẫn còn."
+},
+{
+"k": "n",
+"h": "<i>3. Hoạt động phân tích – tổng hợp và phối hợp thứ bậc.</i> Thông tin đi qua nhiều"
+},
+{
+"k": "p",
+"h": "tầng: tủy sống, thân não xử lý phản xạ đơn giản; đồi thị lọc và chuyển tiếp; vỏ não cảm giác phân tích, vùng liên hợp tổng hợp thành tri giác có ý nghĩa; vỏ trước trán lập kế hoạch, ra quyết định, kiểm soát xung động; tiểu não và hạch nền tinh chỉnh vận động. Các vùng hoạt động như một mạng lưới, không vùng nào làm việc một mình."
+},
+{
+"k": "n",
+"h": "<i>4. Điều hòa nội môi.</i> Vùng dưới đồi và thân não điều khiển hệ thần kinh tự chủ"
+},
+{
+"k": "p",
+"h": "(giao cảm: \"chiến đấu hay bỏ chạy\"; phó giao cảm: \"nghỉ ngơi và tiêu hóa\") và điều khiển hệ nội tiết qua tuyến yên, giữ ổn định thân nhiệt, nhịp tim, đường huyết, giấc ngủ, đói, khát."
+},
+{
+"k": "n",
+"h": "<i>5. Phát triển và tính dẻo.</i> Não phát triển từ thai kỳ đến khoảng 20–25 tuổi qua"
+},
+{
+"k": "p",
+"h": "sinh neuron, di cư, tạo synapse, cắt tỉa và myelin hóa; khoảng 90% kết nối hình thành trước 5 tuổi; vỏ não trước trán trưởng thành muộn nhất. Suốt đời, hệ thần kinh trung ương thay đổi kết nối theo kinh nghiệm (tính dẻo), là cơ sở của học tập và phục hồi sau tổn thương. Di truyền tạo khung cấu trúc, môi trường tinh chỉnh kết nối."
+},
+{
+"k": "p",
+"h": "<b>Kết luận.</b> Hệ thần kinh trung ương có cấu trúc thứ bậc từ tủy sống đến vỏ não, được bảo vệ chặt chẽ, và hoạt động theo nguyên tắc phản xạ, dẫn truyền, phân tích – tổng hợp, phối hợp với hệ nội tiết. Hiểu điều này giúp tâm lý học giải thích cơ sở của hành vi, vai trò của giáo dục trong giai đoạn não phát triển, và hậu quả khi từng phần bị tổn thương."
+}
+],
+"err": "chỉ liệt kê các phần não mà bỏ tủy sống; không có phần \"hoạt động\" (phản xạ, dẫn truyền). Phần não ở câu này chỉ cần tóm tắt, phần chi tiết để dành cho câu 7."
+},
+{
+"n": 3,
+"t": "Cấu tạo và chức năng của các tuyến nội tiết, vai trò của hormone đối với hoạt động điều hòa các chức năng sống trong cơ thể người.",
+"an": "<i>Đề có hai vế: </i><b>từng tuyến</b><i> (vị trí, cấu tạo, hormone, chức năng) và </i><b>vai trò của hormone</b><i> trong điều hòa (nhóm theo chức năng sống). Đây là câu \"kể nhiều\", nên học theo sơ đồ từ trên xuống.</i>",
+"key": "\"Đồi – Yên – Giáp – Cận – Thượng – Tụy – Tùng – Sinh dục\"",
+"ol": [
+{
+"k": "li",
+"h": "Khái niệm tuyến nội tiết, hormone; đặc điểm tác dụng (lượng nhỏ, đặc hiệu, qua máu, chậm và kéo dài)."
+},
+{
+"k": "li",
+"h": "Từng tuyến theo thứ tự trên: vị trí, hormone, chức năng."
+},
+{
+"k": "li",
+"h": "Vai trò hormone: chuyển hóa – năng lượng; sinh trưởng – phát triển; sinh sản; nội môi (đường, nước – muối, calci); stress; nhịp sinh học; hành vi, tâm lý."
+},
+{
+"k": "li",
+"h": "Cơ chế điều hòa ngược âm; phối hợp thần kinh – nội tiết."
+}
+],
+"b": [
+{
+"k": "p",
+"h": "<b>Mở bài.</b> Tuyến nội tiết là tuyến không có ống dẫn, tiết sản phẩm là <i>hormone</i> trực tiếp vào máu. Hormone là chất truyền tin hóa học, được tiết với lượng rất nhỏ nhưng có hoạt tính cao, theo máu đến tác động lên các tế bào đích có thụ thể phù hợp ở xa nơi tiết. Hệ nội tiết cùng hệ thần kinh điều hòa mọi chức năng sống; trung tâm điều khiển là vùng dưới đồi, \"tuyến chỉ huy\" là tuyến yên."
+},
+{
+"k": "img",
+"src": "img/cs-11-5.png",
+"w": 389,
+"hh": 233
+},
+{
+"k": "cap",
+"h": "Hình 6. Hệ nội tiết: trục vùng dưới đồi – tuyến yên và các tuyến khác"
+},
+{
+"k": "h",
+"h": "I. Cấu tạo và chức năng các tuyến nội tiết.",
+"s": 2
+},
+{
+"k": "n",
+"h": "1. <i>Vùng dưới đồi:</i> thuộc não trung gian, vừa là cấu trúc thần kinh vừa tiết hormone. Nó tiết các hormone giải phóng (CRH, TRH, GnRH, GHRH) điều khiển tuyến yên, và sản xuất ADH, oxytocin chuyển xuống thùy sau tuyến yên. Đây là cầu nối biến tín hiệu thần kinh thành tín hiệu hormone."
+},
+{
+"k": "n",
+"h": "2. <i>Tuyến yên:</i> nhỏ như hạt đậu, nằm ở nền sọ ngay dưới vùng dưới đồi, gồm thùy trước và thùy sau. Thùy trước tiết GH (tăng trưởng, tổng hợp protein), TSH (kích thích tuyến giáp), ACTH (kích thích vỏ thượng thận), LH và FSH (kích thích tuyến sinh dục, tạo trứng, tinh trùng), prolactin (tiết sữa). Thùy sau giải phóng ADH (giữ nước ở thận, điều hòa huyết áp) và oxytocin (co tử cung khi sinh, tiết sữa, gắn bó). Vì điều khiển nhiều tuyến khác nên được gọi là \"tuyến chỉ huy\"."
+},
+{
+"k": "n",
+"h": "3. <i>Tuyến giáp:</i> hình con bướm, nằm trước cổ, tiết T3, T4 điều hòa chuyển hóa cơ bản, tăng trưởng và phát triển não (thiếu ở trẻ gây chậm phát triển trí tuệ)."
+},
+{
+"k": "n",
+"h": "4. <i>Tuyến cận giáp:</i> bốn tuyến nhỏ sau tuyến giáp, tiết PTH điều hòa nồng độ calci trong máu, cần cho dẫn truyền thần kinh và co cơ."
+},
+{
+"k": "n",
+"h": "5. <i>Tuyến thượng thận:</i> nằm trên hai thận, gồm hai phần. <i>Vỏ thượng thận</i> tiết cortisol (hormone stress: tăng đường huyết, chống viêm) và aldosterone (giữ muối, nước, huyết áp). <i>Tủy thượng thận</i> tiết adrenaline, noradrenaline theo lệnh hệ giao cảm: tăng nhịp tim, huyết áp, phản ứng \"chiến đấu hay bỏ chạy\"."
+},
+{
+"k": "n",
+"h": "6. <i>Tuyến tụy</i> (phần nội tiết, các đảo tụy): tiết insulin làm giảm đường huyết và glucagon làm tăng đường huyết."
+},
+{
+"k": "n",
+"h": "7. <i>Tuyến tùng:</i> nằm sâu trong não, tiết melatonin về đêm, điều hòa nhịp thức – ngủ."
+},
+{
+"k": "n",
+"h": "8. <i>Tuyến sinh dục:</i> buồng trứng tiết estrogen, progesterone (đặc điểm sinh dục nữ, chu kỳ kinh nguyệt, thai kỳ); tinh hoàn tiết testosterone (đặc điểm sinh dục nam, ham muốn, ảnh hưởng hành vi)."
+},
+{
+"k": "n",
+"h": "9. <i>Các cơ quan khác cũng tiết hormone:</i> tuyến ức (phát triển miễn dịch), mô mỡ (leptin, giảm thèm ăn), dạ dày (ghrelin, gây đói), thận (renin, erythropoietin), nhau thai."
+},
+{
+"k": "h",
+"h": "II. Vai trò của hormone đối với điều hòa các chức năng sống.",
+"s": 2
+},
+{
+"k": "li",
+"h": "<i>Chuyển hóa và năng lượng:</i> T3, T4 quy định tốc độ chuyển hóa; insulin và glucagon giữ đường huyết ổn định; cortisol huy động năng lượng."
+},
+{
+"k": "li",
+"h": "<i>Sinh trưởng và phát triển:</i> GH, T3, T4 cần cho tăng trưởng thể chất và phát triển não; hormone sinh dục quyết định dậy thì."
+},
+{
+"k": "li",
+"h": "<i>Sinh sản:</i> GnRH → LH, FSH → estrogen, progesterone, testosterone điều khiển sinh giao tử, chu kỳ, mang thai; oxytocin và prolactin cho sinh nở và nuôi con."
+},
+{
+"k": "li",
+"h": "<i>Cân bằng nội môi:</i> ADH và aldosterone giữ nước, muối, huyết áp; PTH giữ calci máu."
+},
+{
+"k": "li",
+"h": "<i>Thích nghi với stress:</i> adrenaline (nhanh) và cortisol qua trục HPA (chậm, kéo dài) giúp cơ thể đối phó với đe dọa."
+},
+{
+"k": "li",
+"h": "<i>Nhịp sinh học:</i> melatonin, cortisol dao động theo ngày đêm."
+},
+{
+"k": "li",
+"h": "<i>Hành vi và tâm lý:</i> hormone ảnh hưởng tâm trạng, gắn bó (oxytocin), ham muốn (testosterone), ăn uống (ghrelin, leptin); cortisol cao kéo dài làm tổn thương hồi hải mã, liên quan trầm cảm và suy giảm trí nhớ."
+},
+{
+"k": "p",
+"h": "Để các vai trò trên được thực hiện chính xác, sự tiết hormone được điều hòa chủ yếu bằng <i>cơ chế ngược âm tính</i>: khi hormone đích tăng, nó ức chế ngược vùng dưới đồi và tuyến yên (ví dụ T3, T4 tăng thì TRH, TSH giảm). Nhờ vậy nồng độ hormone luôn dao động trong giới hạn an toàn."
+},
+{
+"k": "p",
+"h": "<b>Kết luận.</b> Các tuyến nội tiết tạo thành một hệ thống thứ bậc do vùng dưới đồi – tuyến yên điều khiển, phối hợp chặt với hệ thần kinh: thần kinh điều chỉnh nhanh và cục bộ, nội tiết điều chỉnh chậm, rộng và lâu dài. Hormone vì thế không chỉ điều hòa chức năng sinh lý mà còn ảnh hưởng sâu đến cảm xúc và hành vi, là cơ sở để tâm lý học hiểu stress, rối loạn khí sắc và sự khác biệt giới."
+}
+],
+"err": "liệt kê tuyến mà không nêu vị trí, cấu tạo (đề hỏi \"cấu tạo\"); quên phần \"vai trò\" nhóm theo chức năng sống. Lưu ý: bảng 2.2 trong sách ghi ACTH \"kiểm soát hormone sinh dục\", nhiều khả năng là lỗi in; bài mẫu theo kiến thức chuẩn là ACTH kích thích vỏ thượng thận tiết cortisol."
+},
+{
+"n": 4,
+"t": "Trình bày ảnh hưởng của stress và sự lão hóa tới việc học và trí nhớ.",
+"an": "<i>Đề hỏi </i><b>ảnh hưởng</b><i>, nên trước hết phải nói ngắn gọn học và trí nhớ dựa trên cơ chế nào (hồi hải mã, synapse), rồi mới đến stress, lão hóa và khi cả hai kết hợp. Nội dung chính lấy từ mục 5.7 của sách (tr. 166–168).</i>",
+"key": "\"Nền – Stress hai mặt – Lão hóa – Cộng dồn – Bảo vệ\"",
+"ol": [
+{
+"k": "li",
+"h": "<b>Nền:</b> học và nhớ dựa trên tính dẻo synapse (LTP), hồi hải mã tạo ký ức, vỏ trước trán điều khiển trí nhớ làm việc, hạch hạnh nhân gắn cảm xúc."
+},
+{
+"k": "li",
+"h": "<b>Stress hai mặt:</b> cấp, vừa phải → cortisol giúp tỉnh táo, mã hóa tốt; mạn tính → cortisol dư tổn thương hồi hải mã, khó truy xuất, trí nhớ \"kiểu thói quen\", hạch hạnh nhân mạnh → ký ức tiêu cực khắc sâu."
+},
+{
+"k": "li",
+"h": "<b>Lão hóa:</b> HPA kém hiệu quả, viêm tăng, BDNF và chất dẫn truyền giảm, biểu hiện gen tổng hợp protein synapse thay đổi; học mới chậm nhưng ký ức lâu dài, kỹ năng được giữ."
+},
+{
+"k": "li",
+"h": "<b>Cộng dồn:</b> \"não già bị căng thẳng\" dễ tổn thương, tăng nguy cơ Alzheimer."
+},
+{
+"k": "li",
+"h": "<b>Bảo vệ:</b> học hỏi, vận động, ngủ, quản lý stress, quan hệ xã hội."
+}
+],
+"b": [
+{
+"k": "p",
+"h": "<b>Mở bài.</b> Học tập là quá trình thu nhận kiến thức, kỹ năng qua kinh nghiệm; trí nhớ là khả năng mã hóa, lưu trữ và truy xuất những gì đã học. Theo giáo trình, căng thẳng (stress) mạn tính và lão hóa đều ảnh hưởng tiêu cực đến việc học và trí nhớ bằng cách gây ra sự \"hao mòn\" sinh học, cụ thể là nồng độ cortisol cao làm tổn thương vùng hồi hải mã. Tuy vậy, stress cấp tính ở mức vừa phải đôi khi lại tăng cường trí nhớ. Bài viết trình bày cơ sở thần kinh của học và nhớ, rồi phân tích ảnh hưởng của stress, của lão hóa và của sự kết hợp hai yếu tố này."
+},
+{
+"k": "p",
+"h": "<b>I. Cơ sở thần kinh của học tập và trí nhớ.</b> Trí nhớ hình thành dựa trên tính dẻo thần kinh: khi tiếp nhận thông tin mới hoặc lặp lại một hành vi, các neuron liên quan tăng cường kết nối (tăng cường dài hạn, LTP), liên kết dùng thường xuyên mạnh lên, liên kết ít dùng suy yếu. <i>Hồi hải mã</i> đóng vai trò trung tâm trong hình thành trí nhớ, nhất là khi học thông tin mới gắn với bối cảnh; theo thời gian ký ức được lưu trữ phân tán trong vỏ não và bớt phụ thuộc hồi hải mã. <i>Vỏ não trước trán</i> giữ trí nhớ làm việc và kiểm soát việc truy xuất. <i>Hạch hạnh nhân</i> gắn màu sắc cảm xúc cho ký ức. Vì vậy, yếu tố nào tác động lên hồi hải mã, vỏ trước trán, hạch hạnh nhân và synapse đều ảnh hưởng đến học và nhớ."
+},
+{
+"k": "h",
+"h": "II. Ảnh hưởng của stress.",
+"s": 2
+},
+{
+"k": "n",
+"h": "<i>1. Cơ chế.</i> Khi gặp tác nhân gây căng thẳng, trục vùng dưới đồi – tuyến yên –"
+},
+{
+"k": "p",
+"h": "tuyến thượng thận (HPA) được hoạt hóa: CRH → ACTH → vỏ thượng thận tiết glucocorticoid, đặc biệt là cortisol. Hồi hải mã có rất nhiều thụ thể cortisol và tham gia phản hồi âm để tắt trục HPA."
+},
+{
+"k": "n",
+"h": "<i>2. Stress ngắn hạn, mức vừa phải.</i> Cortisol và adrenaline làm tăng sự tỉnh táo,"
+},
+{
+"k": "p",
+"h": "chú ý và khả năng mã hóa thông tin, nên có thể hỗ trợ việc học. Ví dụ hồi hộp vừa phải trước buổi thuyết trình giúp ta tập trung và nhớ bài tốt hơn. Mối quan hệ hình"
+},
+{
+"k": "g",
+"h": "chữ U ngược giữa mức kích thích và hiệu quả (định luật Yerkes–Dodson) là bổ sung ngoài sách."
+},
+{
+"k": "n",
+"h": "<i>3. Stress mạn tính.</i> Khi stress kéo dài, lượng cortisol dư thừa làm gián đoạn"
+},
+{
+"k": "p",
+"h": "hoạt động của hồi hải mã (teo sợi nhánh, giảm sinh neuron mới), gây khó khăn trong việc nhớ lại chi tiết và giảm khả năng tập trung. Đồng thời: (a) stress làm não chuyển từ bộ nhớ linh hoạt, phức tạp sang bộ nhớ cứng nhắc \"giống như thói quen\", khiến việc thích nghi với thông tin mới trở nên khó khăn; (b) căng thẳng ngay trước khi truy xuất thường làm suy giảm khả năng ghi nhớ, ví dụ \"quên bài\" lúc vào phòng thi dù đã học kỹ; (c) stress làm thay đổi cân bằng giữa hồi hải mã và hạch hạnh nhân: hạch hạnh nhân hoạt động mạnh hơn nên ký ức cảm xúc tiêu cực (sợ hãi, lo âu, tổn thương) được củng cố mạnh mẽ, còn trí nhớ logic, học thuật, trung tính bị suy yếu. Điều này giải thích vì sao con người nhớ rất rõ trải nghiệm sang chấn nhưng gặp khó khăn trong học tập khi sống trong môi trường stress kéo dài, và có xu hướng \"mắc kẹt\" trong ký ức tiêu cực. Nếu kéo dài, stress mạn tính có thể dẫn đến suy giảm nhận thức và trong một số trường hợp góp phần vào thoái hóa thần kinh."
+},
+{
+"k": "img",
+"src": "img/cs-15-6.png",
+"w": 318,
+"hh": 230
+},
+{
+"k": "cap",
+"h": "Hình 7. Stress mạn tính, lão hóa và trí nhớ"
+},
+{
+"k": "p",
+"h": "<b>III. Ảnh hưởng của lão hóa.</b> Lão hóa là quá trình tự nhiên kèm thay đổi trong hoạt động của não bộ: (1) tính dẻo của não giảm và tình trạng viêm tăng, làm suy giảm xử lý nhận thức và cảm xúc; (2) trục HPA rối loạn chức năng, điều chỉnh phản ứng căng thẳng kém hiệu quả hơn, khiến não dễ bị tổn thương bởi tác hại của cortisol; (3) giảm nồng độ các chất dẫn truyền thần kinh, giảm các yếu tố tăng trưởng thần kinh như BDNF, thay đổi biểu hiện gen liên quan đến tổng hợp protein cần cho synapse. Hệ quả: tốc độ xử lý thông tin và khả năng hình thành trí nhớ mới chậm lại; người cao tuổi khó ghi nhớ thông tin mới hoặc làm nhiều việc cùng lúc. Tuy nhiên không phải mọi dạng trí nhớ đều suy giảm như nhau: ký ức lâu dài, kinh nghiệm sống và các kỹ năng đã được rèn luyện thường vẫn được bảo tồn khá tốt."
+},
+{
+"k": "p",
+"h": "<b>IV. Khi stress và lão hóa kết hợp.</b> Sự kết hợp này khiến cá nhân khó thích nghi với tình huống mới và khó học thông tin mới một cách hiệu quả. Giáo trình dùng hình ảnh \"não bộ già bị căng thẳng\": não già dễ bị tổn thương hơn vì căng thẳng đẩy nhanh quá trình suy giảm tự nhiên của các chức năng nhận thức theo tuổi tác. Lão hóa kết hợp với căng thẳng mạn tính làm tăng nguy cơ mắc các rối loạn thoái hóa thần kinh như bệnh Alzheimer."
+},
+{
+"k": "p",
+"h": "<b>V. Bảo vệ khả năng học và trí nhớ.</b> Lão hóa không đồng nghĩa với suy giảm hoàn toàn trí nhớ. Lối sống tích cực giúp não tiếp tục thích nghi và thay đổi: thường xuyên học hỏi và tham gia hoạt động trí tuệ, duy trì vận động thể chất, kiểm soát stress hiệu quả (thiền, hít thở, hỗ trợ xã hội), ngủ đủ để củng cố trí nhớ. Nhờ đó con người có thể bảo tồn khả năng học tập, trí nhớ và chất lượng sống ngay cả khi tuổi cao."
+},
+{
+"k": "p",
+"h": "<b>Kết luận.</b> Stress có ảnh hưởng hai mặt: vừa phải và ngắn hạn thì hỗ trợ học, mạn tính thì gây hại qua cortisol và hồi hải mã. Lão hóa làm giảm tính dẻo, BDNF và hiệu quả trục HPA; kết hợp với stress thì tác hại cộng dồn. Với tâm lý học và giáo dục, điều này gợi ý: tạo môi trường học tập ít áp lực, dạy kỹ năng quản lý stress, và khuyến khích học tập suốt đời để bảo vệ não bộ."
+}
+],
+"err": "chỉ viết \"stress có hại\" mà bỏ mặt tích cực của stress vừa phải; không nêu cơ chế (cortisol, hồi hải mã, hạch hạnh nhân, BDNF); quên ý \"kỹ năng và ký ức lâu dài được bảo tồn\"."
+},
+{
+"n": 5,
+"t": "So sánh cơ chế tác dụng của hormone loại steroid với hormone loại nonsteroid. Vai trò của cơ chế điều hòa tiết hormone.",
+"an": "<i>Đề có hai vế: </i><b>so sánh</b><i> (phải có cả giống nhau lẫn khác nhau) và </i><b>vai trò</b><i> của cơ chế điều hòa (không chỉ mô tả cơ chế mà phải nói vì sao nó quan trọng).</i>",
+"key": "\"Giống 3 – Khác 6 – Điều hòa 3 – Vai trò 4\"",
+"ol": [
+{
+"k": "li",
+"h": "<b>Giống:</b> đều là chất truyền tin hóa học qua máu; tác động tế bào đích có thụ thể đặc hiệu; lượng nhỏ, hiệu quả lớn, được điều hòa ngược."
+},
+{
+"k": "li",
+"h": "<b>Khác (bảng):</b> bản chất; tính tan và vận chuyển; vị trí thụ thể; cơ chế (gen – protein mới hay chất truyền tin thứ hai); tốc độ, thời gian; ví dụ. Ngoại lệ T3, T4."
+},
+{
+"k": "li",
+"h": "<b>Điều hòa:</b> ngược âm (trục giáp, trục HPA); ngược dương (oxytocin); thần kinh và nhịp sinh học."
+},
+{
+"k": "li",
+"h": "<b>Vai trò:</b> giữ nồng độ ổn định, cân bằng nội môi; thích nghi; phối hợp các tuyến; khi hỏng → bệnh (ví dụ cortisol, Addison, trầm cảm)."
+}
+],
+"b": [
+{
+"k": "p",
+"h": "<b>Mở bài.</b> Hormone là chất truyền tin hóa học do tuyến nội tiết tiết vào máu, tác động lên tế bào đích có thụ thể phù hợp. Dựa vào bản chất hóa học, hormone chia làm hai nhóm: hormone steroid (dẫn xuất cholesterol) và hormone không steroid (dẫn xuất acid amin, peptide, protein). Hai nhóm này tác động lên tế bào theo hai cơ chế khác nhau, và lượng hormone luôn được điều chỉnh bởi các cơ chế điều hòa tiết."
+},
+{
+"k": "p",
+"h": "<b>I. Điểm giống nhau.</b> Cả hai loại đều do tuyến nội tiết tiết trực tiếp vào máu; chỉ tác động lên tế bào đích mang thụ thể đặc hiệu (như chìa khóa và ổ khóa); có hoạt tính mạnh dù nồng độ rất thấp; tác dụng cuối cùng là thay đổi hoạt động của tế bào đích; và đều chịu sự điều hòa ngược."
+},
+{
+"k": "h",
+"h": "II. Điểm khác nhau.",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Tiêu chí</b>",
+"<b>Hormone steroid</b>",
+"<b>Hormone không steroid</b>"
+],
+[
+"Bản chất",
+"Lipid, tổng hợp từ cholesterol",
+"Acid amin, peptide, protein"
+],
+[
+"Ví dụ",
+"Cortisol, aldosterone, estrogen, progesterone, testosterone",
+"Insulin, glucagon, adrenaline, ADH, hormone tuyến yên"
+],
+[
+"Tính tan",
+"Tan trong lipid, đi xuyên qua màng tế bào; trong máu cần protein vận chuyển",
+"Tan trong nước, lưu thông tự do trong máu nhưng không qua được màng"
+],
+[
+"Vị trí thụ thể",
+"Trong bào tương hoặc trong nhân",
+"Trên bề mặt màng tế bào"
+],
+[
+"Cơ chế",
+"Phức hợp hormone – thụ thể đi vào nhân, gắn vào DNA, hoạt hóa gen, phiên mã mRNA, tổng hợp protein mới (tác dụng trực tiếp lên gen)",
+"Hormone là \"chất truyền tin thứ nhất\"; gắn thụ thể màng làm hoạt hóa enzyme (adenylyl cyclase) tạo \"chất truyền tin thứ hai\" (cAMP, hoặc Ca²⁺ – calmodulin), kích hoạt chuỗi enzyme có sẵn"
+],
+[
+"Tốc độ, thời gian",
+"Chậm (vài chục phút đến vài ngày), tác dụng kéo dài",
+"Nhanh (giây đến phút), tác dụng ngắn hơn"
+],
+[
+"Đặc điểm",
+"Thay đổi lâu dài cấu trúc, chức năng tế bào",
+"Khuếch đại tín hiệu rất mạnh theo chuỗi: một phân tử hormone hoạt hóa hàng nghìn phân tử enzyme"
+]
+]
+},
+{
+"k": "img",
+"src": "img/cs-17-7.png",
+"w": 389,
+"hh": 177
+},
+{
+"k": "cap",
+"h": "Hình 8. Hai cơ chế tác dụng của hormone"
+},
+{
+"k": "p",
+"h": "<i>Ngoại lệ:</i> hormone tuyến giáp T3, T4 không phải steroid nhưng vẫn khuếch tán vào nhân và gắn trực tiếp thụ thể trên DNA, tác dụng giống steroid. <i>Ví dụ minh họa:</i> adrenaline (không steroid) làm tim đập nhanh trong vài giây khi gặp nguy hiểm, còn cortisol (steroid) huy động năng lượng và thay đổi chuyển hóa trong nhiều giờ khi stress kéo dài. Ngoài ra một hormone có thể gây đáp ứng khác nhau ở tế bào đích khác nhau (adrenaline làm co mạch ở da nhưng giãn mạch ở cơ)."
+},
+{
+"k": "p",
+"h": "<b>III. Cơ chế điều hòa tiết hormone.</b> (1) <i>Điều hòa ngược âm tính</i> (chủ yếu): khi hormone đích tăng, nó ức chế ngược vùng dưới đồi và tuyến yên; khi giảm thì sự ức chế được gỡ bỏ. Ví dụ trục giáp: TRH → TSH → T3, T4; T3, T4 tăng ức chế TRH, TSH. Trục HPA: CRH → ACTH → cortisol, cortisol tăng ức chế CRH, ACTH. (2) <i>Điều hòa ngược dương tính</i> (hiếm, ngắn hạn): hormone đích làm tăng tiết thêm, ví dụ oxytocin tăng dần khi chuyển dạ cho đến khi sinh xong. (3) <i>Điều hòa thần kinh và nhịp sinh học:</i> hệ giao cảm ra lệnh tủy thượng thận tiết adrenaline; ánh sáng qua nhân trên giao thoa thị giác điều chỉnh melatonin."
+},
+{
+"k": "img",
+"src": "img/cs-18-8.png",
+"w": 199,
+"hh": 248
+},
+{
+"k": "cap",
+"h": "Hình 9. Điều hòa ngược âm tính: trục vùng dưới đồi – tuyến yên – tuyến giáp"
+},
+{
+"k": "h",
+"h": "IV. Vai trò của cơ chế điều hòa tiết hormone.",
+"s": 2
+},
+{
+"k": "li",
+"h": "<i>Giữ nồng độ hormone ổn định</i> trong giới hạn cần thiết, tránh thừa hoặc thiếu; đây là nền tảng của cân bằng nội môi (đường huyết, nước – muối, calci, thân nhiệt)."
+},
+{
+"k": "li",
+"h": "<i>Giúp cơ thể thích nghi linh hoạt:</i> tăng tiết khi cần (stress, vận động, sinh nở) và tự tắt khi hết nhu cầu, tiết kiệm năng lượng."
+},
+{
+"k": "li",
+"h": "<i>Phối hợp các tuyến thành hệ thống thống nhất</i> dưới sự chỉ huy của vùng dưới đồi – tuyến yên, và phối hợp nội tiết với thần kinh."
+},
+{
+"k": "li",
+"h": "<i>Khi cơ chế này rối loạn thì gây bệnh:</i> dùng cortisol liều cao kéo dài (ví dụ điều trị) ức chế tuyến yên giảm ACTH làm vỏ thượng thận teo, suy thêm; ở người trầm cảm, phản hồi âm của trục HPA kém nên cortisol cao kéo dài, gây tổn thương hồi hải mã."
+},
+{
+"k": "p",
+"h": "<b>Kết luận.</b> Hormone steroid tác động chậm, sâu và lâu dài qua gen; hormone không steroid tác động nhanh và khuếch đại qua chất truyền tin thứ hai. Cả hai được giữ trong giới hạn an toàn nhờ điều hòa ngược, chủ yếu là ngược âm. Hiểu điều này giúp giải thích ảnh hưởng của hormone stress lên tâm lý và cơ sở của nhiều rối loạn."
+}
+],
+"err": "chỉ nêu khác nhau mà quên giống nhau (đề yêu cầu \"so sánh\"); chỉ mô tả cơ chế điều hòa mà không nêu \"vai trò\"."
+},
+{
+"n": 6,
+"t": "Mô tả các rối loạn thần kinh nhận thức. Phân biệt rối loạn thần kinh nhận thức và rối loạn tâm thần.",
+"an": "<i>Đề có hai vế: </i><b>mô tả</b><i> (khái niệm, phân mức, các loại, biểu hiện, cơ chế) và </i><b>phân biệt</b><i> (bảng nhiều tiêu chí + ý nghĩa của việc phân biệt).</i>",
+"key": "\"Định nghĩa – 2 mức – 5 loại – cơ chế – bảng 5 tiêu chí – ý",
+"ol": [
+{
+"k": "h",
+"h": "nghĩa\"",
+"s": 2
+},
+{
+"k": "li",
+"h": "Tâm lý học thần kinh (Kalat, 2018) làm nền; NCD: suy giảm nhận thức mắc phải do bệnh não thực thể; 6 lĩnh vực nhận thức."
+},
+{
+"k": "li",
+"h": "2 mức theo APA (2013): nặng (sa sút trí tuệ, mất tự lập) và nhẹ (còn tự lập; 6,7% tuổi 60–64, &gt; 25% tuổi 80–84). Phân biệt với mê sảng."
+},
+{
+"k": "li",
+"h": "5 loại: Alzheimer, mạch máu, thể Lewy, Parkinson, chấn thương sọ não."
+},
+{
+"k": "li",
+"h": "Cơ chế: neuron chết, mất synapse, mạng lưới thoái hóa, não teo."
+},
+{
+"k": "li",
+"h": "Rối loạn tâm thần: khái niệm, khung 4D, DSM-5."
+},
+{
+"k": "li",
+"h": "Bảng: bản chất, nguyên nhân, triệu chứng lõi, ví dụ, xử trí. Ý nghĩa."
+}
+],
+"b": [
+{
+"k": "p",
+"h": "<b>Mở bài.</b> Tâm lý học thần kinh nghiên cứu mối quan hệ giữa não bộ và hành vi; như Kalat (2018) nhận định, mọi hoạt động tinh thần đều gắn với hoạt động điện – hóa học trong các vùng não cụ thể. Trong thực hành, hai nhóm vấn đề thường bị nhầm lẫn là rối loạn thần kinh nhận thức và rối loạn tâm thần, vì cả hai đều có thể biểu hiện \"hay quên\", \"thay đổi tính tình\". Bài viết mô tả các rối loạn thần kinh nhận thức rồi phân biệt chúng với rối loạn tâm thần."
+},
+{
+"k": "h",
+"h": "I. Mô tả các rối loạn thần kinh nhận thức (NCD).",
+"s": 2
+},
+{
+"k": "n",
+"h": "<i>1. Khái niệm.</i> Rối loạn thần kinh nhận thức là tình trạng suy giảm chức năng"
+},
+{
+"k": "p",
+"h": "nhận thức <i>mắc phải</i> (trước đó người bệnh đã có mức nhận thức bình thường), là hậu quả sinh lý trực tiếp của bệnh lý não thực thể. Suy giảm có thể ở một hay nhiều trong sáu lĩnh vực: chú ý phức hợp, chức năng điều hành, học tập và trí nhớ, ngôn ngữ, vận động – tri giác, nhận thức xã hội."
+},
+{
+"k": "n",
+"h": "<i>2. Hai mức độ theo APA (2013).</i>"
+},
+{
+"k": "li",
+"h": "<i>NCD nặng</i> (trước đây gọi là sa sút trí tuệ, dementia): suy giảm rõ rệt ở ít nhất một lĩnh vực, đủ để làm mất khả năng sống độc lập; người bệnh cần trợ giúp trong việc quản lý tiền bạc, dùng thuốc, sinh hoạt. Đây không phải là lão hóa bình thường."
+},
+{
+"k": "li",
+"h": "<i>NCD nhẹ</i> (suy giảm nhận thức nhẹ): suy giảm ở mức nhẹ nhưng đo được bằng trắc nghiệm; người bệnh vẫn tự lập nhưng phải tốn nhiều thời gian, nỗ lực hoặc dùng chiến lược bù trừ. Đây là giai đoạn trung gian giữa lão hóa bình thường và sa sút trí tuệ; tỉ lệ khoảng 6,7% ở tuổi 60–64 và trên 25% ở tuổi 80–84. Cần phân biệt với mê sảng, là tình trạng suy giảm tạm thời do nhiễm trùng, thuốc, rối loạn chuyển hóa."
+},
+{
+"k": "img",
+"src": "img/cs-20-9.png",
+"w": 389,
+"hh": 157
+},
+{
+"k": "cap",
+"h": "Hình 10. Rối loạn thần kinh nhận thức: hai mức độ, nguyên nhân và cơ chế"
+},
+{
+"k": "n",
+"h": "<i>3. Các loại thường gặp (theo nguyên nhân).</i>"
+},
+{
+"k": "li",
+"h": "<i>Do bệnh Alzheimer:</i> thường gặp nhất; khởi phát âm thầm, tiến triển từ từ; suy giảm trí nhớ gần (quên việc mới xảy ra) rồi lan sang ngôn ngữ, định hướng, chức năng điều hành; não teo dần (Hình 4.1 trong sách: não khỏe, suy giảm nhận thức nhẹ, Alzheimer)."
+},
+{
+"k": "li",
+"h": "<i>Do bệnh mạch máu não:</i> xuất hiện sau đột quỵ hoặc nhiều ổ nhồi máu nhỏ; suy giảm thường theo từng nấc, nổi bật ở tốc độ xử lý và chức năng điều hành."
+},
+{
+"k": "li",
+"h": "<i>Thể Lewy:</i> kèm ảo giác thị giác, rối loạn vận động kiểu Parkinson, mức tỉnh táo dao động."
+},
+{
+"k": "li",
+"h": "<i>Do bệnh Parkinson:</i> tổn thương hạch nền (thiếu dopamine) trong \"mạch vòng\" điều khiển vận động, về sau ảnh hưởng cả nhận thức và đời sống người bệnh."
+},
+{
+"k": "li",
+"h": "<i>Do chấn thương sọ não:</i> suy giảm chú ý, trí nhớ, điều hành tùy vị trí và mức độ tổn thương."
+},
+{
+"k": "n",
+"h": "<i>4. Cơ chế và đánh giá.</i> Điểm chung là neuron chết dần, synapse mất đi, mạng"
+},
+{
+"k": "p",
+"h": "lưới thần kinh thoái hóa; ở Alzheimer và mạch máu, suy giảm lan rộng và thấy rõ trên ảnh chụp não (CT, MRI, PET). Nhà tâm lý học thần kinh dùng trắc nghiệm thần kinh – tâm lý (trí nhớ, chú ý, tốc độ xử lý, điều hành, ngôn ngữ) để vẽ \"bản đồ chức năng\" của người bệnh, gợi ý vị trí tổn thương và lập kế hoạch phục hồi nhận thức."
+},
+{
+"k": "p",
+"h": "<b>II. Rối loạn tâm thần.</b> Rối loạn tâm thần là tình trạng ảnh hưởng đến suy nghĩ, cảm xúc, tâm trạng và hành vi, ngắn hạn hoặc mạn tính, do tương tác của di truyền, sinh học, tâm lý và môi trường xã hội (tiền sử gia đình, mất cân bằng hóa học não, sang chấn thời thơ ấu, stress kéo dài...). Để xác định, người ta dùng khung 4D: lệch chuẩn, đau khổ, rối loạn chức năng và nguy hiểm. DSM-5 xem rối loạn tâm thần là hội chứng lâm sàng phản ánh rối loạn trong các quá trình sinh học, tâm lý hoặc phát triển, kèm đau khổ hoặc suy giảm chức năng. Ví dụ: tâm thần phân liệt, trầm cảm, lo âu, PTSD, OCD."
+},
+{
+"k": "h",
+"h": "III. Phân biệt.",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Tiêu chí</b>",
+"<b>Rối loạn thần kinh nhận thức</b>",
+"<b>Rối loạn tâm thần</b>"
+],
+[
+"Bản chất",
+"Tổn thương cấu trúc, bệnh lý thực thể của não; hậu quả sinh lý trực tiếp của một bệnh khác (Nguyễn Sinh Phúc, 2015). Vấn đề ở \"phần cứng\"",
+"Rối loạn điều hòa hoạt động của mạng lưới và dẫn truyền thần kinh, phối hợp với stress, sang chấn, môi trường"
+],
+[
+"Nguyên nhân",
+"Thoái hóa (Alzheimer, Parkinson), mạch máu não, chấn thương sọ não, nhiễm trùng, chuyển hóa",
+"Đa yếu tố: di truyền, hóa học não, sang chấn, stress, xã hội"
+],
+[
+"Triệu chứng lõi",
+"Suy giảm nhận thức khách quan, tiến triển, cản trở sự độc lập (Đặng Hoàng Minh, 2022)",
+"Thay đổi khí sắc, tư duy, tri giác, hành vi, đau khổ chủ quan; không nhất thiết suy giảm nhận thức tiến triển"
+],
+[
+"Đánh giá",
+"Trắc nghiệm nhận thức thấp; ảnh chụp não có tổn thương",
+"Có thể than \"kém tập trung, hay quên\" nhưng trắc nghiệm nhận thức bình thường"
+],
+[
+"Ví dụ",
+"Quên nặng, lạc đường ở nơi quen thuộc",
+"Người trầm cảm than hay quên do thiếu động lực, chú ý"
+],
+[
+"Xử trí",
+"Điều trị nguyên nhân y khoa, phục hồi nhận thức, điều chỉnh môi trường sống, hỗ trợ gia đình",
+"Liệu pháp tâm lý kết hợp thuốc hướng thần"
+]
+]
+},
+{
+"k": "p",
+"h": "<i>Ý nghĩa của việc phân biệt:</i> giúp chẩn đoán chính xác và tiên lượng đúng; tránh chỉ dùng thuốc tâm thần mà che lấp một bệnh thể chất tiềm ẩn, hoặc làm thủ thuật, phẫu thuật không cần thiết; chuyển người bệnh đến đúng chuyên gia (bác sĩ thần kinh, bác sĩ tâm thần, nhà tâm lý); phối hợp liên ngành khi triệu chứng chồng chéo (bệnh Huntington có cả triệu chứng vận động lẫn tâm thần); giúp gia đình hiểu diễn tiến bệnh để chăm sóc."
+},
+{
+"k": "p",
+"h": "<b>Kết luận.</b> Rối loạn thần kinh nhận thức là suy giảm nhận thức mắc phải do não bị tổn thương thực thể, chia hai mức nhẹ và nặng với nhiều nguyên nhân. Rối loạn tâm thần là sự vận hành lệch của mạng lưới não dưới tác động của nhiều yếu tố. Ranh giới không tuyệt đối, vì rối loạn tâm thần cũng có thay đổi ở não và NCD thường kèm triệu chứng tâm thần, nhưng phân biệt \"phần cứng tổn thương\" với \"phần mềm vận hành lệch\" là bước đầu tiên của đánh giá tâm lý lâm sàng."
+}
+],
+"err": "phần \"mô tả\" chỉ có định nghĩa mà thiếu hai mức độ và các loại; bảng phân biệt chỉ có 2 tiêu chí; quên ý nghĩa của việc phân biệt. Phần mô tả biểu hiện riêng của Alzheimer và mạch máu (quên việc gần, suy giảm theo nấc) là kiến thức lâm sàng chuẩn, sách chỉ nêu tên các loại."
+},
+{
+"n": 7,
+"t": "Mô tả chi tiết cấu tạo và chức năng cơ bản các phần của não người.",
+"an": "<i>Đề nhấn mạnh </i><b>chi tiết</b><i>: phải đi từng phần, mỗi phần nêu vị trí, cấu tạo, chức năng, ví dụ tổn thương. Không cần tủy sống.</i>",
+"key": "\"Từ dưới lên: Thân – Tiểu – Trung gian – Viền – Đại não\"",
+"ol": [
+{
+"k": "li",
+"h": "Khái quát: não trong hộp sọ, 3 màng, dịch não tủy; các phần chính."
+},
+{
+"k": "li",
+"h": "Thân não: hành não, cầu não, não giữa; 10/12 đôi dây sọ; trung khu sống còn; hệ lưới."
+},
+{
+"k": "li",
+"h": "Tiểu não: 2 bán cầu, vỏ, tế bào Purkinje; phối hợp, thăng bằng, kỹ năng."
+},
+{
+"k": "li",
+"h": "Não trung gian: đồi thị, vùng dưới đồi."
+},
+{
+"k": "li",
+"h": "Hệ viền: hạch hạnh nhân, hồi hải mã, hồi đai."
+},
+{
+"k": "li",
+"h": "Đại não: 2 bán cầu, thể chai, chất xám – trắng, hạch nền; 5 thùy; Brodmann; chuyên biệt bán cầu, Broca – Wernicke."
+}
+],
+"b": [
+{
+"k": "p",
+"h": "<b>Mở bài.</b> Não người nằm trong hộp sọ, nặng khoảng 1,3–1,4 kg (con số bổ sung ngoài sách), được bọc bởi ba lớp màng não (màng cứng, màng nhện, màng mềm) và ngâm trong dịch não tủy. Não là trung tâm điều khiển cao nhất của hệ thần kinh, gồm các phần: thân não, tiểu não, não trung gian, hệ viền và đại não. Mỗi phần có cấu tạo và chức năng riêng nhưng luôn phối hợp với nhau như một mạng lưới."
+},
+{
+"k": "img",
+"src": "img/cs-23-10.png",
+"w": 318,
+"hh": 376
+},
+{
+"k": "cap",
+"h": "Hình 11. Các phần của não và chức năng chính"
+},
+{
+"k": "n",
+"h": "<b>1. Thân não.</b> Nằm ở nền não, nối tủy sống với các phần phía trên, gồm ba"
+},
+{
+"k": "p",
+"h": "phần từ dưới lên: <i>hành não</i> (thấp nhất, nối với tủy sống) chứa trung khu hô hấp, tim mạch, huyết áp và các phản xạ nuốt, ho, hắt hơi, nôn; là nơi bó tháp bắt chéo; <i>cầu não</i> nối đại não với tiểu não, tham gia điều hòa hô hấp và giấc ngủ REM; <i>não giữa</i> chứa trung khu phản xạ thị giác, thính giác (quay đầu về phía tiếng động) và chất đen sản xuất dopamine (thoái hóa gây Parkinson). Thân não chứa nhân của 10/12 đôi dây thần kinh sọ và <i>hệ lưới</i> duy trì sự tỉnh táo, chu kỳ thức – ngủ. Tổn thương thân não có thể gây hôn mê, đe dọa tính mạng."
+},
+{
+"k": "n",
+"h": "<b>2. Tiểu não.</b> Nằm phía sau dưới đại não, sau thân não; gồm hai bán cầu tiểu"
+},
+{
+"k": "p",
+"h": "não, có vỏ chất xám gấp nếp rất mịn và chất trắng bên trong. Dù chỉ chiếm khoảng 10% thể tích, tiểu não chứa khoảng 55–70 tỷ neuron, hơn một nửa số neuron của não; tế bào Purkinje là neuron đặc trưng, gửi tín hiệu ức chế. Chức năng: phối hợp vận động cho mượt mà, chính xác (không khởi phát vận động), giữ thăng bằng nhờ tín hiệu tiền đình, học kỹ năng vận động (đi xe đạp, chơi đàn), so sánh động tác dự định với thực tế để sửa lỗi; còn góp phần vào chú ý, ngôn ngữ, cảm xúc. Tổn thương gây đi loạng choạng, run khi cử động."
+},
+{
+"k": "n",
+"h": "<b>3. Não trung gian.</b> Nằm giữa thân não và đại não, gồm: <i>đồi thị</i>, khối chất xám"
+},
+{
+"k": "p",
+"h": "lớn hình trứng, là trạm trung chuyển và lọc mọi thông tin cảm giác (trừ khứu giác) trước khi lên vỏ não, tham gia chú ý và ý thức; <i>vùng dưới đồi</i>, nhỏ nhưng rất quan trọng, điều hòa nội môi (thân nhiệt, đói, khát, giấc ngủ qua nhân trên giao thoa thị giác, hành vi tình dục), điều khiển hệ thần kinh tự chủ và tuyến yên, là cầu nối thần kinh – nội tiết (tiết CRH, TRH, GnRH, ADH, oxytocin)."
+},
+{
+"k": "n",
+"h": "<b>4. Hệ viền (limbic).</b> Một vòng cấu trúc nằm sâu ở mặt trong bán cầu, quanh"
+},
+{
+"k": "p",
+"h": "não trung gian, gồm: <i>hạch hạnh nhân</i> (phát hiện đe dọa, cảm xúc sợ hãi, gắn cảm xúc cho ký ức), <i>hồi hải mã</i> (hình thành trí nhớ khai báo mới, định hướng không gian; rất nhạy với cortisol), <i>hồi đai (vỏ não vành đai)</i> (điều hòa cảm xúc, phát hiện lỗi). Hệ viền chi phối cảm xúc, động lực, trí nhớ và hành vi tình dục; rối loạn hệ viền liên quan lo âu, trầm cảm, PTSD."
+},
+{
+"k": "img",
+"src": "img/cs-24-11.png",
+"w": 256,
+"hh": 222
+},
+{
+"k": "cap",
+"h": "Hình 12. Hệ viền (Hình 2.26 trong giáo trình)"
+},
+{
+"k": "n",
+"h": "<b>5. Đại não.</b> Phần lớn nhất, gồm hai bán cầu trái và phải ngăn bởi rãnh liên bán"
+},
+{
+"k": "p",
+"h": "cầu, nối nhau bởi <i>thể chai</i>. Bề mặt là <i>vỏ não</i>, lớp chất xám dày vài milimet gấp nếp thành hồi và rãnh để tăng diện tích; bên dưới là <i>chất trắng</i> gồm các sợi có myelin nối các vùng; sâu hơn là các nhân xám, quan trọng nhất là <i>hạch nền</i> (khởi động và chọn lọc vận động, hình thành thói quen; tổn thương gây Parkinson, Huntington). Mỗi bán cầu chia thành các thùy bởi rãnh trung tâm và rãnh bên:"
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Thùy</b>",
+"<b>Vị trí</b>",
+"<b>Chức năng</b>"
+],
+[
+"Trán",
+"Phía trước rãnh trung tâm",
+"Vỏ trước trán: lập kế hoạch, ra quyết định, trí nhớ làm việc, kiểm soát xung động, nhân cách; vỏ vận động sơ cấp (vùng 4), tiền vận động (vùng 6); vùng Broca (44, 45): tạo lời nói"
+],
+[
+"Đỉnh",
+"Sau rãnh trung tâm",
+"Vỏ cảm giác thân thể (vùng 1, 2, 3): xúc giác, nhiệt, đau; nhận thức không gian"
+],
+[
+"Thái dương",
+"Dưới rãnh bên",
+"Vỏ thính giác (41, 42); vùng Wernicke (22): hiểu ngôn ngữ; trí nhớ (cùng hồi hải mã)"
+],
+[
+"Chẩm",
+"Phía sau",
+"Vỏ thị giác (vùng 17) và vùng liên hợp thị giác"
+],
+[
+"Đảo",
+"Nằm sâu trong rãnh bên",
+"Vị giác, cảm giác nội tạng, cảm xúc, nhận biết trạng thái cơ thể"
+]
+]
+},
+{
+"k": "img",
+"src": "img/cs-25-12.png",
+"w": 256,
+"hh": 142
+},
+{
+"k": "cap",
+"h": "Hình 13. Các vùng chức năng của vỏ não (Hình 2.23 trong giáo trình)"
+},
+{
+"k": "p",
+"h": "Brodmann chia vỏ não thành 52 vùng theo cấu trúc tế bào, nhưng sự phân vùng chỉ có tính tương đối vì các vùng luôn phối hợp. Vỏ não vận động và cảm giác điều khiển nửa người <i>bên đối diện</i>, sắp xếp theo bản đồ cơ thể (bàn tay, môi chiếm diện tích lớn). Hai bán cầu có chuyên biệt hóa: ngôn ngữ chủ yếu ở bán cầu trái (tổn thương Broca: hiểu nhưng nói khó; tổn thương Wernicke: nói trôi chảy nhưng vô nghĩa)."
+},
+{
+"k": "p",
+"h": "<b>Kết luận.</b> Não có tổ chức thứ bậc: thân não đảm bảo sự sống và tỉnh táo, tiểu não và hạch nền tinh chỉnh vận động, não trung gian chuyển tiếp và điều hòa nội môi, hệ viền tạo cảm xúc và trí nhớ, vỏ đại não thực hiện các chức năng tâm lý cấp cao. Mọi hoạt động tâm lý là kết quả phối hợp của nhiều phần, nên tổn thương ở đâu sẽ để lại dấu hiệu tâm lý – hành vi tương ứng, là cơ sở cho chẩn đoán trong tâm lý học thần kinh."
+}
+],
+"err": "chỉ kể tên các thùy; thiếu thân não, tiểu não; không nêu vị trí, cấu tạo mà chỉ có chức năng. Mẹo nhớ: đi \"từ dưới lên\" giống thứ tự tiến hóa, phần cổ (sống còn) ở dưới, phần mới (tư duy) ở trên."
+},
+{
+"n": 8,
+"t": "Giải thích cơ sở thần kinh của các rối loạn: tâm thần phân liệt, rối loạn khí sắc, rối loạn lo âu, rối loạn ám ảnh cưỡng chế.",
+"an": "<i>Đề chỉ hỏi </i><b>cơ sở thần kinh</b><i>, không hỏi triệu chứng hay trị liệu (phần đó là câu 9). Mỗi rối loạn chỉ cần một câu định nghĩa, rồi giải thích theo ba lớp: </i><b>cấu trúc – chất dẫn truyền, hormone – mạng lưới</b><i>, và nối cơ chế với triệu chứng.</i>",
+"key": "mỗi rối loạn một \"chìa khóa\"",
+"ol": [
+{
+"k": "li",
+"h": "<b>Khung chung:</b> rối loạn mạng lưới; ba lớp; mô hình dễ tổn thương – stress."
+},
+{
+"k": "li",
+"h": "<b>TTPL – \"dopamine hai đường + glutamate + DMN\":</b> giãn não thất, giảm chất xám (trán, thái dương, hồi hải mã); mesolimbic ↑ (dương tính), mesocortical ↓ (âm tính); NMDA; DMN quá mức; mất kết nối; stress oxy hóa, HPA."
+},
+{
+"k": "li",
+"h": "<b>Khí sắc – \"monoamine + cortisol + trán yếu, viền mạnh\":</b> trầm cảm: mạng monoamine, HPA cortisol cao → hồi hải mã teo, DMN, PFC ↓ – hạch hạnh nhân ↑, OFC ↓ mất khoái cảm, viêm; hưng cảm: PFC phải ↓, dưới vỏ trái ↑, phần thưởng ↑, dopamine ↑."
+},
+{
+"k": "li",
+"h": "<b>Lo âu – \"mạch sợ hãi\":</b> hạch hạnh nhân ↑ (SLC6A4), PFC ↓ kết nối yếu, hồi hải mã, thùy đảo; GABA, serotonin ↓, glutamate; giao cảm, HPA."
+},
+{
+"k": "li",
+"h": "<b>OCD – \"vòng CSTC kẹt\":</b> OFC, ACC, nhân đuôi, đồi thị ↑ → tín hiệu \"chưa đúng\"; hệ thói quen; serotonin, glutamate."
+}
+],
+"b": [
+{
+"k": "p",
+"h": "<b>Mở bài.</b> Khoa học thần kinh hiện đại xem nhiều rối loạn tâm thần là \"rối loạn mạng lưới\": sự thiếu hụt chức năng xảy ra trên những mạch thần kinh cụ thể, chứ không chỉ là \"mất cân bằng hóa học\" đơn thuần. Cơ sở thần kinh của mỗi rối loạn gồm ba lớp: thay đổi cấu trúc não, rối loạn chất dẫn truyền thần kinh và hormone, và rối loạn kết nối giữa các mạng. Theo mô hình dễ tổn thương – stress, bệnh xuất hiện khi yếu tố dễ tổn thương bẩm sinh (gen, phát triển não) cộng hưởng với tác nhân môi trường, qua cơ chế tương tác gen – não – môi trường và biểu sinh. Bài viết giải thích cơ sở thần kinh của bốn nhóm rối loạn: tâm thần phân liệt, rối loạn khí sắc, rối loạn lo âu và rối loạn ám ảnh cưỡng chế."
+},
+{
+"k": "p",
+"h": "<b>I. Tâm thần phân liệt.</b> Đây là rối loạn tâm thần mạn tính, nghiêm trọng, ảnh hưởng khoảng 1% dân số, đặc trưng bởi mất kết nối với thực tại, với ba nhóm triệu chứng dương tính, âm tính và nhận thức."
+},
+{
+"k": "n",
+"h": "1. <i>Cấu trúc:</i> giãn não thất là phát hiện sớm và nhất quán nhất; giảm chất xám và chất trắng lan tỏa (NIMH, 2023), nổi bật ở vỏ não trước trán (liên quan triệu chứng âm tính, suy giảm nhận thức), thùy thái dương và hồi hải mã (rối loạn trí nhớ, nhạy cảm stress); hồi thái dương trên, nơi xử lý âm thanh, giảm thể tích liên quan ảo thanh. Chất trắng suy giảm toàn vẹn ủng hộ <i>giả thuyết mất kết nối</i>: bệnh là sự phối hợp lệch giữa các vùng."
+},
+{
+"k": "n",
+"h": "2. <i>Dopamine:</i> giả thuyết dopamine (thập niên 1960) dựa trên hai bằng chứng: mọi thuốc chống loạn thần đều đối kháng thụ thể D2, và amphetamine làm tăng dopamine gây loạn thần. Giả thuyết hiện đại: dopamine <i>tăng</i> ở đường trung não – viền (mesolimbic) khiến não gắn tầm quan trọng sai cho những kích thích vô nghĩa (tín hiệu nổi bật sai lệch), sinh ra ảo giác, hoang tưởng; dopamine <i>giảm</i> ở đường trung não – vỏ (mesocortical) gây triệu chứng âm tính và suy giảm nhận thức."
+},
+{
+"k": "n",
+"h": "3. <i>Glutamate:</i> chất đối kháng thụ thể NMDA (ketamine, PCP) gây ra ở người khỏe một hội chứng giống tâm thần phân liệt với đủ ba nhóm triệu chứng, nên suy giảm chức năng NMDA giải thích được toàn bộ phổ triệu chứng và cả rối loạn dopamine."
+},
+{
+"k": "n",
+"h": "4. <i>Mạng mặc định (DMN):</i> mạng này (vỏ trước trán giữa, vỏ đai sau) hoạt động khi tâm trí lang thang, tự phản tỉnh. Ở người bệnh, DMN hoạt động và kết nối quá mức, không được ức chế khi làm nhiệm vụ, nên kích thích trung tính bị gán là liên quan đến bản thân (nghe tivi tưởng đang nói về mình), làm mờ ranh giới giữa trong và ngoài."
+},
+{
+"k": "n",
+"h": "5. <i>Stress oxy hóa và trục HPA:</i> mất cân bằng gốc oxy tự do – chất chống oxy hóa gây tổn thương neuron; cortisol cao kéo dài gây độc thần kinh, teo hồi hải mã, làm nặng rối loạn glutamate và dopamine, tạo vòng xoáy bệnh lý."
+},
+{
+"k": "img",
+"src": "img/cs-27-13.png",
+"w": 442,
+"hh": 99
+},
+{
+"k": "cap",
+"h": "Hình 14. Giả thuyết dopamine và glutamate trong tâm thần phân liệt"
+},
+{
+"k": "p",
+"h": "<b>II. Rối loạn khí sắc.</b> Nhóm rối loạn có thay đổi cảm xúc kéo dài và đáng kể theo hướng trầm cảm hoặc hưng cảm."
+},
+{
+"k": "n",
+"h": "<i>1. Trầm cảm.</i> (a) <i>Hệ monoamine:</i> serotonin (điều hòa cảm xúc và các chất"
+},
+{
+"k": "p",
+"h": "khác), dopamine (phần thưởng, động lực), norepinephrine (tỉnh táo) hoạt động như một mạng lưới tương hỗ; trầm cảm là mất cân bằng toàn hệ thống, thiếu serotonin không phải nguyên nhân độc lập. (b) <i>Trục HPA:</i> cortisol duy trì cao bất thường ngay cả khi không có stress; cortisol dư làm giảm sinh neuron ở hồi hải mã, giảm serotonin tự do, rối loạn chất vận chuyển serotonin; hồi hải mã teo lại thì phản hồi âm càng kém, cortisol càng cao, tạo vòng xoáy. (c) <i>Mạng lưới:</i> DMN hoạt động quá mức (gây nghiền ngẫm) và mất tương quan nghịch với mạng điều hành; vỏ não trước trán kích hoạt không đủ nên mất kiểm soát từ trên xuống, hạch hạnh nhân và hệ viền hoạt động quá mức, cảm xúc tiêu cực kéo dài; vỏ trán ổ mắt giảm đáp ứng với kích thích tích cực, gây mất khoái cảm. (d) <i>Cấu trúc:</i> giảm thể tích hồi hải mã (dấu ấn sinh học của trầm cảm nặng, kéo dài), vỏ trước trán; viêm mạn tính; giảm kết nối synapse."
+},
+{
+"k": "img",
+"src": "img/cs-28-14.png",
+"w": 256,
+"hh": 181
+},
+{
+"k": "cap",
+"h": "Hình 15. Vòng xoáy cortisol – hồi hải mã trong trầm cảm"
+},
+{
+"k": "n",
+"h": "<i>2. Hưng cảm và rối loạn lưỡng cực.</i> Giảm hoạt động vỏ não trước trán bên"
+},
+{
+"k": "p",
+"h": "phải (vùng bụng giữa, bụng bên) và tăng hoạt động dưới vỏ (hạch hạnh nhân, hạch nền, vỏ đai trước bên trái) làm suy yếu điều tiết cảm xúc; mạch phần thưởng tăng hoạt động khiến người bệnh thiên về kích thích tích cực, theo đuổi mục tiêu cực đoan, tự đại; giảm kết nối trán – viền – thể vân làm yếu kiểm soát từ trên xuống; dopamine tăng, chất vận chuyển dopamine ở thể vân giảm; serotonin, glutamate rối loạn. Về lâu dài người bệnh lưỡng cực có vỏ trước trán nhỏ hơn, giảm chất xám, giãn não thất. Có thể thấy trầm cảm và hưng cảm là hai cực của cùng một sự mất cân bằng giữa vỏ trước trán \"điều tiết\" và hệ viền, hệ phần thưởng \"cảm xúc\"."
+},
+{
+"k": "p",
+"h": "<b>III. Rối loạn lo âu.</b> Nhóm rối loạn có nỗi sợ hãi, lo lắng quá mức, dai dẳng (lo âu lan tỏa, hoảng sợ, ám sợ, lo âu xã hội). Theo Garrett và Hough (2017), chúng có chung một <i>mạch sợ hãi</i> hoạt động thiếu phối hợp:"
+},
+{
+"k": "li",
+"h": "<i>Hạch hạnh nhân</i>, trung tâm báo động, hoạt động quá mức, nhất là ở người mang biến thể gen SLC6A4 (vận chuyển serotonin)."
+},
+{
+"k": "li",
+"h": "<i>Vỏ não trước trán</i> lẽ ra đánh giá lại rủi ro và ức chế hạch hạnh nhân, nhưng kết nối giữa hai vùng suy yếu nên \"phanh\" không ăn."
+},
+{
+"k": "li",
+"h": "<i>Hồi hải mã</i> gắn bối cảnh và củng cố ký ức sợ; khi cortisol kéo dài thì hồi hải mã bị ảnh hưởng."
+},
+{
+"k": "li",
+"h": "<i>Thùy đảo</i> tích hợp cảm giác nội tạng, bị kích thích quá mức nên người bệnh cảm nhận cơ thể như đang gặp nguy (tim đập, khó thở trong cơn hoảng sợ)."
+},
+{
+"k": "li",
+"h": "<i>Chất dẫn truyền:</i> GABA và serotonin thiếu hụt, glutamate tăng cường nỗi sợ trong khi GABA \"không hãm phanh đúng cách\"; di truyền đóng góp 20–47%."
+},
+{
+"k": "p",
+"h": "Khi hạch hạnh nhân báo động, vùng dưới đồi kích hoạt hệ giao cảm và trục HPA, gây các triệu chứng cơ thể \"chiến đấu hay bỏ chạy\". Cơn hoảng sợ là \"báo động giả\" của cơ chế sinh tồn; ám sợ là ký ức sợ hình thành qua điều kiện hóa."
+},
+{
+"k": "img",
+"src": "img/cs-29-15.png",
+"w": 256,
+"hh": 169
+},
+{
+"k": "cap",
+"h": "Hình 16. Mạch sợ hãi trong rối loạn lo âu"
+},
+{
+"k": "p",
+"h": "<b>IV. Rối loạn ám ảnh cưỡng chế (OCD).</b> Rối loạn gồm ý nghĩ ám ảnh xâm nhập và hành vi cưỡng chế lặp lại để giảm lo âu. Cơ sở thần kinh là <i>vòng mạch vỏ não – thể vân – đồi thị (CSTC)</i>: bình thường vòng này phát hiện lỗi rồi \"đóng\" vấn đề khi đã xử lý. Ở người OCD, vỏ não trước trán ổ mắt (OFC) liên tục đánh giá tình huống là nguy hiểm, vỏ đai trước (ACC) liên tục báo lỗi, nhân đuôi thuộc hạch nền không lọc được tín hiệu, đồi thị khuếch đại và gửi ngược lên vỏ não. Cả vòng hoạt động quá mức nên cảm giác \"chưa đúng, chưa xong\" không tắt, sinh ra ám ảnh. Thêm vào đó, mất cân bằng giữa hệ hành vi hướng mục tiêu và hệ thói quen khiến cưỡng chế trở nên tự động. Ngoài ra có giảm thể tích hạch hạnh nhân, OFC; hạch hạnh nhân tăng phản ứng với cảm xúc tiêu cực; mạng mở rộng gồm thùy đảo; chất dẫn truyền liên quan là serotonin, glutamate, cùng dopamine, GABA. Bằng chứng: SSRI, ERP, kích thích não sâu đều hiệu quả nhờ điều chỉnh lại vòng CSTC."
+},
+{
+"k": "img",
+"src": "img/cs-30-16.png",
+"w": 389,
+"hh": 99
+},
+{
+"k": "cap",
+"h": "Hình 17. Vòng lặp CSTC trong OCD"
+},
+{
+"k": "h",
+"h": "V. Bảng tổng hợp.",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Rối loạn</b>",
+"<b>Cấu trúc, mạng lưới</b>",
+"<b>Chất dẫn truyền, hormone</b>"
+],
+[
+"TTPL",
+"Giãn não thất; vỏ trước trán, thái dương, hồi hải mã giảm; DMN quá mức; mất kết nối",
+"Dopamine (mesolimbic ↑, mesocortical ↓), glutamate (NMDA ↓); cortisol"
+],
+[
+"Trầm cảm",
+"Hồi hải mã nhỏ; vỏ trước trán yếu; hạch hạnh nhân, DMN quá mức",
+"Serotonin, NE, dopamine mất cân bằng; cortisol cao"
+],
+[
+"Hưng cảm",
+"Vỏ trước trán phải ↓; hạch hạnh nhân, hạch nền, vỏ đai trước trái ↑",
+"Dopamine ↑"
+],
+[
+"Lo âu",
+"Hạch hạnh nhân ↑, kết nối với vỏ trước trán ↓; thùy đảo",
+"GABA, serotonin ↓; glutamate"
+],
+[
+"OCD",
+"Vòng CSTC (OFC, ACC, nhân đuôi, đồi thị) ↑",
+"Serotonin, glutamate"
+]
+]
+},
+{
+"k": "p",
+"h": "<b>Kết luận.</b> Bốn nhóm rối loạn đều có chung một mẫu: mất cân bằng giữa vỏ não trước trán (kiểm soát từ trên xuống) và các cấu trúc dưới vỏ (hệ viền, hạch nền, hệ phần thưởng), trên nền rối loạn chất dẫn truyền và trục HPA. Mỗi rối loạn lại có \"chữ ký\" riêng: dopamine và DMN ở tâm thần phân liệt, cortisol – hồi hải mã ở trầm cảm, hạch hạnh nhân ở lo âu, vòng CSTC ở OCD. Hiểu cơ sở thần kinh giúp giải thích vì sao thuốc và liệu pháp tâm lý có hiệu quả, nhưng cần nhớ đây là tương tác sinh học – tâm lý – xã hội, không phải nguyên nhân sinh học đơn thuần."
+}
+],
+"err": "sa vào kể triệu chứng và trị liệu (lạc đề sang câu 9); với khí sắc chỉ viết trầm cảm mà quên hưng cảm; chỉ viết \"thiếu serotonin\" mà không nói đến mạng lưới. Nếu thời gian ít, ưu tiên mỗi rối loạn: 1 cấu trúc + 1 chất dẫn truyền + 1 mạng lưới + 1 sơ đồ."
+},
+{
+"n": 9,
+"t": "Nguyên nhân, triệu chứng, phòng ngừa và trị liệu bệnh tâm thần phân liệt, các rối loạn khí sắc, rối loạn lo âu, rối loạn căng thẳng sau sang chấn, rối loạn ám ảnh cưỡng chế.",
+"an": "<i>Đề có 5 rối loạn × 4 mục = 20 ô. Bài 9 điểm phải đủ cả 20 ô, nên viết theo một khung cố định cho mỗi rối loạn: </i><b>khái niệm → nguyên nhân → triệu chứng → phòng ngừa → trị liệu</b><i>. Phần nguyên nhân chỉ cần nêu ngắn cơ chế sinh học (phần cơ chế chi tiết là câu 8).</i>",
+"key": "bảng 5 × 4",
+"ol": [
+{
+"k": "t",
+"r": [
+[
+"",
+"<b>Nguyên nhân</b>",
+"<b>Triệu chứng</b>",
+"<b>Phòng ngừa</b>",
+"<b>Trị liệu</b>"
+],
+[
+"TTPL",
+"Di truyền 60–80%; stress thai kỳ, sang chấn, cần sa; dopamine, glutamate",
+"Dương tính, âm tính, nhận thức",
+"Quản lý stress, tránh chất, phát hiện sớm",
+"Thuốc chống loạn thần (D2) + tâm lý xã hội"
+],
+[
+"Khí sắc",
+"Di truyền; stress, mất mát; bệnh, thuốc, rượu; monoamine, cortisol",
+"Trầm cảm: buồn, mất hứng thú...; hưng cảm ≥ 1 tuần; lưỡng cực I, II",
+"Lối sống, ngủ đều, hỗ trợ xã hội",
+"CBT, thuốc chống trầm cảm, lithium, thể dục"
+],
+[
+"Lo âu",
+"Di truyền 20–47%; hạch hạnh nhân, GABA; sang chấn, bắt nạt",
+"Giao cảm, lo lắng, né tránh; 4 dạng",
+"Thể dục, thiền, giảm caffeine",
+"Benzodiazepine, SSRI; phơi nhiễm; CBT"
+],
+[
+"PTSD",
+"Sự kiện sang chấn + yếu tố dễ tổn thương",
+"4 nhóm, &gt; 1 tháng",
+"Hỗ trợ xã hội sớm, tránh rượu",
+"CBT, liệu pháp tập trung sang chấn, EMDR"
+],
+[
+"OCD",
+"Di truyền, serotonin, PANDAS, stress",
+"Ám ảnh + cưỡng chế &gt; 1 giờ/ngày",
+"Nhận biết sớm, quản lý stress",
+"ERP + SSRI; DBS, rTMS"
+]
+]
+}
+],
+"b": [
+{
+"k": "p",
+"h": "<b>Mở bài.</b> Rối loạn tâm thần là tình trạng ảnh hưởng đến suy nghĩ, cảm xúc, tâm trạng và hành vi, gây đau khổ hoặc suy giảm chức năng. Theo mô hình sinh học – tâm lý – xã hội, nguyên nhân của chúng là sự tương tác giữa yếu tố dễ tổn thương (di truyền, phát triển não) và tác nhân môi trường (stress, sang chấn, chất gây nghiện). Bài viết trình bày nguyên nhân, triệu chứng, phòng ngừa và trị liệu của năm nhóm rối loạn: tâm thần phân liệt, rối loạn khí sắc, rối loạn lo âu, rối loạn căng thẳng sau sang chấn và rối loạn ám ảnh cưỡng chế."
+},
+{
+"k": "p",
+"h": "<b>I. Tâm thần phân liệt.</b> Rối loạn mạn tính, nghiêm trọng, ảnh hưởng khoảng 1% dân số, đặc trưng bởi mất kết nối với thực tại; khởi phát 16–30 tuổi, nam sớm hơn nữ; người bệnh chết sớm hơn trung bình trên 15 năm."
+},
+{
+"k": "p",
+"h": "<i>Nguyên nhân:</i> di truyền đóng góp 60–80% nguy cơ, người thân bậc một có nguy cơ cao gấp khoảng 10 lần; môi trường gồm stress và nhiễm trùng thai kỳ, sang chấn, sử dụng chất gây nghiện (đặc biệt cần sa hàm lượng THC cao ở tuổi vị thành niên). Về sinh học: dopamine tăng ở đường mesolimbic, giảm ở đường mesocortical, suy giảm thụ thể NMDA của glutamate, giãn não thất, giảm chất xám, mạng mặc định hoạt động quá mức, cortisol cao kéo dài."
+},
+{
+"k": "p",
+"h": "<i>Triệu chứng:</i> (1) <i>dương tính</i>: ảo giác (thường là ảo thanh), hoang tưởng (niềm tin sai nhưng cố hữu), tư duy và lời nói rối loạn (\"đầu gà đuôi vịt\", đặt từ mới), cảm xúc trái ngược, hành vi kỳ dị (trời nắng mặc áo bông); (2) <i>âm tính</i>: giảm động lực, cảm xúc khô lạnh, thu mình, tư duy nghèo nàn, ý chí suy giảm, bỏ bê vệ sinh; (3) <i>nhận thức</i>: khó khăn về trí nhớ, chú ý, ra quyết định. Chẩn đoán dựa trên lâm sàng, quan sát, tiền sử, loại trừ bệnh khác; DSM-5 đã bỏ phân loại các thể."
+},
+{
+"k": "p",
+"h": "<i>Phòng ngừa:</i> quản lý stress; giáo dục sức khỏe để ngăn lạm dụng chất, nhất là cần sa ở tuổi vị thành niên; tăng khả năng phục hồi (resilience) và can thiệp nâng đỡ để ngăn hoặc làm chậm chuyển từ trạng thái nguy cơ cao sang bệnh toàn phát; phát hiện và điều trị sớm."
+},
+{
+"k": "p",
+"h": "<i>Trị liệu:</i> bệnh chưa chữa khỏi hoàn toàn nhưng kiểm soát được. Thuốc chống loạn thần (đối kháng thụ thể D2) làm giảm triệu chứng dương tính cấp nhưng có tác dụng phụ đáng kể và ít hiệu quả với triệu chứng âm tính, nhận thức. Kết hợp liệu pháp tâm lý xã hội, phục hồi chức năng, hỗ trợ gia đình; chất chống oxy hóa tự nhiên đang được nghiên cứu. Nhiều người kiểm soát được triệu chứng, một số thuyên giảm."
+},
+{
+"k": "p",
+"h": "<b>II. Rối loạn khí sắc.</b> Nhóm rối loạn có thay đổi cảm xúc kéo dài, đáng kể: trầm cảm nặng, trầm cảm dai dẳng, rối loạn lưỡng cực; ảnh hưởng khoảng 15% trẻ em và thanh thiếu niên, phổ biến hơn ở nữ."
+},
+{
+"k": "p",
+"h": "<i>Nguyên nhân:</i> di truyền gia đình (lưỡng cực có tính di truyền cao); stress mạn tính, mất người thân, khó khăn tài chính, sang chấn thời thơ ấu; bệnh mạn tính, đau, một số thuốc (steroid), rượu, ma túy; với lưỡng cực, thiếu ngủ và chất kích thích có thể khởi phát cơn. Về sinh học: mất cân bằng mạng monoamine (serotonin, norepinephrine, dopamine), cortisol cao kéo dài làm teo hồi hải mã, vỏ trước trán điều tiết yếu, hệ viền hoạt động quá mức; ở hưng cảm, dopamine và hệ phần thưởng tăng hoạt động."
+},
+{
+"k": "p",
+"h": "<i>Triệu chứng: Trầm cảm</i>: buồn bã dai dẳng, mất hứng thú, mệt mỏi, thay đổi ăn uống và giấc ngủ, khó tập trung, cảm giác vô giá trị, tội lỗi, tuyệt vọng, thu mình, nặng có ý nghĩ tự sát. <i>Hưng cảm</i> (ít nhất 1 tuần): tâm trạng hưng phấn hoặc cáu gắt, năng lượng cao, giảm nhu cầu ngủ, nói nhanh, bay bổng ý tưởng, tự trọng quá mức, hành vi liều lĩnh (chi tiêu, đầu tư, lái xe); hưng cảm nhẹ ít nhất 4 ngày, không gây suy giảm nghiêm trọng. <i>Lưỡng cực I</i>: ít nhất một cơn hưng cảm toàn diện; <i>lưỡng cực II</i>: ít nhất một cơn trầm cảm nặng và một cơn hưng cảm nhẹ; <i>khí sắc chu kỳ</i>: hưng cảm nhẹ và trầm cảm nhẹ xen kẽ ít nhất 2 năm."
+},
+{
+"k": "p",
+"h": "<i>Phòng ngừa:</i> lối sống lành mạnh, tập thể dục đều, ngủ đủ và đúng giờ (7–8 tiếng), hạn chế rượu bia, caffeine, duy trì hỗ trợ xã hội, quản lý stress, tìm giúp đỡ sớm khi có dấu hiệu."
+},
+{
+"k": "p",
+"h": "<i>Trị liệu:</i> nhờ tính dẻo của não, liệu pháp nhận thức – hành vi (CBT), thuốc chống trầm cảm và tập thể dục có thể kích thích kết nối synapse mới, giảm viêm, đảo ngược phần nào sự teo hồi hải mã. Với lưỡng cực: thuốc ổn định khí sắc (lithium) là nền tảng, phối hợp thuốc chống loạn thần hoặc chống trầm cảm theo chỉ định; CBT giúp quản lý stress và nhận biết dấu hiệu cảnh báo sớm; giữ nhịp ngủ đều; tránh rượu, ma túy."
+},
+{
+"k": "p",
+"h": "<b>III. Rối loạn lo âu.</b> Nhóm rối loạn có nỗi sợ hãi hoặc lo lắng quá mức, dai dẳng, ảnh hưởng cuộc sống. DSM-5 phân biệt lo âu (dự đoán nguy hiểm trong tương lai) và sợ hãi (phản ứng với đe dọa trước mắt)."
+},
+{
+"k": "p",
+"h": "<i>Nguyên nhân:</i> di truyền 20–47% (lo âu lan tỏa 30–50%), biến thể gen SLC6A4; mạch sợ hãi hoạt động lệch: hạch hạnh nhân quá mức, kết nối với vỏ trước trán yếu, thiếu GABA, serotonin; trục HPA rối loạn; trải nghiệm bị bắt nạt, xa lánh, sang chấn; ký ức sợ hình thành qua điều kiện hóa (ám sợ)."
+},
+{
+"k": "p",
+"h": "<i>Triệu chứng:</i> chung là phản ứng giao cảm \"chiến đấu hay bỏ chạy\" (tim nhanh, thở nhanh, căng cơ, vã mồ hôi, chóng mặt, buồn nôn), bồn chồn, cáu kỉnh, khó tập trung, mất ngủ, né tránh. Bốn dạng: <i>lo âu lan tỏa</i> (lo lắng quá mức, khó kiểm soát về nhiều việc ít nhất 6 tháng; nữ gấp đôi nam); <i>hoảng sợ</i> (cơn sợ dữ dội, bất ngờ, đạt đỉnh trong vài phút, ít nhất 4/13 triệu chứng như tim đập mạnh, khó thở, sợ chết; lo sợ cơn tiếp theo); <i>ám sợ</i> (sợ phi lý một vật, tình huống cụ thể và né tránh); <i>lo âu xã hội</i> (sợ bị đánh giá, làm xấu hổ; đỏ mặt, run, tránh giao tiếp mắt)."
+},
+{
+"k": "p",
+"h": "<i>Phòng ngừa:</i> can thiệp sớm; tập thể dục, dinh dưỡng hợp lý, giảm chất kích thích; yoga, thiền, chánh niệm, thở sâu; duy trì quan hệ xã hội."
+},
+{
+"k": "p",
+"h": "<i>Trị liệu:</i> thuốc (Garrett và Hough, 2017): benzodiazepine gắn thụ thể GABA- A, tăng ức chế ở hạch hạnh nhân, tác dụng nhanh nhưng dễ lệ thuộc; thuốc chống trầm cảm SSRI, SNRI. Liệu pháp phơi nhiễm dựa trên quá trình dập tắt: cho tiếp xúc dần với kích thích gây sợ trong môi trường an toàn. CBT thay đổi suy nghĩ thảm họa hóa, tăng kiểm soát của vỏ trước trán. Kích thích điện qua da (locus coeruleus) đang được nghiên cứu."
+},
+{
+"k": "p",
+"h": "<b>IV. Rối loạn căng thẳng sau sang chấn (PTSD).</b> Rối loạn xuất hiện sau khi trải qua hoặc chứng kiến sự kiện kinh hoàng, triệu chứng kéo dài hơn một tháng; nếu chỉ trong tháng đầu thì gọi là rối loạn căng thẳng cấp tính."
+},
+{
+"k": "p",
+"h": "<i>Nguyên nhân:</i> sự kiện sang chấn (chiến tranh, tấn công tình dục, bạo lực, thảm họa, cái chết đột ngột của người thân) gặp yếu tố dễ tổn thương; không phải ai trải qua sang chấn cũng mắc. Về sinh học: hạch hạnh nhân hoạt động quá mức, hồi hải mã giảm thể tích và chức năng, vỏ trước trán giữa (mPFC) hoạt động kém; norepinephrine tăng mạn tính; cortisol cơ bản thấp \"nghịch lý\" do phản hồi âm của trục HPA quá mạnh."
+},
+{
+"k": "img",
+"src": "img/cs-34-17.png",
+"w": 318,
+"hh": 148
+},
+{
+"k": "cap",
+"h": "Hình 18. \"Bộ ba\" cơ chế của PTSD"
+},
+{
+"k": "p",
+"h": "<i>Triệu chứng:</i> bốn nhóm, thường bắt đầu trong 3 tháng nhưng có thể nhiều năm sau: (1) <i>xâm nhập</i>: hồi tưởng (flashback), ác mộng, ký ức tự bật ra; (2) <i>né tránh</i> người, nơi, tình huống gợi nhớ; (3) <i>thay đổi tiêu cực về nhận thức và khí sắc</i>: tội lỗi, tự trách, tê liệt cảm xúc; (4) <i>kích thích và phản ứng quá mức</i>: cảnh giác, dễ giật mình, cáu kỉnh, mất ngủ (70–90% mất ngủ, ác mộng)."
+},
+{
+"k": "p",
+"h": "<i>Phòng ngừa:</i> hỗ trợ từ gia đình, bạn bè ngay sau sự kiện là yếu tố bảo vệ quan trọng; tránh tự \"điều trị\" bằng rượu, ma túy; can thiệp sớm với rối loạn căng thẳng cấp tính."
+},
+{
+"k": "p",
+"h": "<i>Trị liệu:</i> não dẻo dai nên các thay đổi không nhất thiết vĩnh viễn, điều trị có thể làm tăng thể tích hồi hải mã. CBT thay đổi suy nghĩ méo mó, tăng hoạt động vỏ trước trán để ức chế hạch hạnh nhân; liệu pháp xử lý sang chấn tập trung giúp đối mặt ký ức trong môi trường an toàn; EMDR (giải mẫn cảm và tái xử lý bằng chuyển động mắt) giúp tích hợp ký ức, giảm hoạt động hạch hạnh nhân; chánh niệm, yoga, thiền."
+},
+{
+"k": "p",
+"h": "<b>V. Rối loạn ám ảnh cưỡng chế (OCD).</b> Rối loạn mạn tính gồm ám ảnh (ý nghĩ, thôi thúc xâm nhập, lặp lại, không mong muốn) và cưỡng chế (hành vi hay hành động tinh thần lặp lại để giảm lo âu)."
+},
+{
+"k": "p",
+"h": "<i>Nguyên nhân:</i> di truyền mạnh (nghiên cứu song sinh); rối loạn serotonin; nhiễm trùng (PANDAS/PANS: OCD khởi phát đột ngột ở trẻ sau nhiễm liên cầu khuẩn nhóm A); sang chấn, biến cố lớn (sinh con, mất người thân); tính cách cầu toàn. Về sinh học: vòng mạch vỏ não – thể vân – đồi thị (CSTC) hoạt động quá mức. Nội dung ám ảnh thay đổi theo văn hóa (sợ HIV/AIDS thập niên 1980, COVID-19)."
+},
+{
+"k": "p",
+"h": "<i>Triệu chứng:</i> ám ảnh và cưỡng chế chiếm hơn 1 giờ mỗi ngày; ví dụ sợ vi trùng → rửa tay quá nhiều, sợ quên khóa cửa → kiểm tra lặp lại, sắp xếp, đếm. Người bệnh thường biết là phi lý nhưng vẫn bị thôi thúc; cưỡng chế giảm khó chịu tạm thời nhưng củng cố nỗi sợ, tạo vòng luẩn quẩn."
+},
+{
+"k": "p",
+"h": "<i>Phòng ngừa:</i> nhận biết và can thiệp sớm, nhất là ở trẻ khởi phát đột ngột sau nhiễm trùng; quản lý stress; giáo dục để gia đình không vô tình củng cố nghi thức."
+},
+{
+"k": "p",
+"h": "<i>Trị liệu:</i> CBT, đặc biệt liệu pháp tiếp xúc và ngăn ngừa phản ứng (ERP), kết hợp thuốc ức chế tái hấp thu serotonin (SSRI, Clomipramine) giảm 50–100% triệu chứng ở người tuân thủ đầy đủ; liệu pháp nhận thức dựa trên chánh niệm; ca nặng kháng trị dùng kích thích não sâu (DBS) hoặc kích thích từ xuyên sọ (rTMS). Tất cả hiệu quả nhờ điều chỉnh lại vòng CSTC."
+},
+{
+"k": "p",
+"h": "<b>Kết luận.</b> Năm nhóm rối loạn đều có nguyên nhân đa yếu tố: di truyền và thay đổi não tạo nền dễ tổn thương, stress và sang chấn là tác nhân khởi phát. Vì vậy phòng ngừa tập trung vào quản lý stress, lối sống, hỗ trợ xã hội và phát hiện sớm, còn trị liệu hiệu quả nhất là kết hợp thuốc (tác động lên chất dẫn truyền) với liệu pháp tâm lý (tác động lên mạng lưới não nhờ tính dẻo). Đây chính là vai trò của nhà tâm lý học trong hệ thống chăm sóc sức khỏe tâm thần."
+}
+],
+"err": "bỏ sót một trong 20 ô (hay quên nhất là \"phòng ngừa\" của OCD và PTSD); viết quá dài phần nguyên nhân sinh học rồi hết giờ. Mẹo: trên giấy nháp kẻ bảng 5 × 4 rồi tích từng ô khi viết xong."
+}
+],
+"intro": [
+{
+"k": "t",
+"r": [
+[
+"<b>Tiêu chí</b>",
+"<b>Cụ thể</b>"
+],
+[
+"Trả lời đúng mọi vế của đề",
+"Đề có mấy động từ (phân tích, giải thích, so sánh, mô tả, phân biệt) thì bài có bấy nhiêu phần, đặt tiêu đề theo đúng động từ đó."
+],
+[
+"Định nghĩa ở mở bài",
+"Câu đầu tiên định nghĩa khái niệm chính bằng thuật ngữ của sách."
+],
+[
+"Cơ chế ba lớp",
+"Cấu trúc não → chất dẫn truyền, hormone → biểu hiện hành vi."
+],
+[
+"Con số, tác giả",
+"Mỗi bài có ít nhất 3–4 con số (−70 mV, 120 m/s...) hoặc tác giả, năm (APA 2013, LeDoux 1996...)."
+],
+[
+"Ít nhất một sơ đồ",
+"Vẽ bằng khung chữ và mũi tên, 2–3 phút, đặt đúng chỗ giải thích cơ chế."
+],
+[
+"Ví dụ hoặc liên hệ",
+"Một ví dụ đời sống hoặc lâm sàng cho mỗi ý lớn."
+],
+[
+"Kết luận có ý nghĩa",
+"Nêu ý nghĩa với tâm lý học (chẩn đoán, trị liệu, giáo dục) và tương tác sinh học – tâm lý – xã hội."
+]
+]
+},
+{
+"k": "g",
+"h": "Bài mẫu dưới đây dài khoảng 3–4 trang giấy thi. Nếu thời gian làm bài ngắn, giữ nguyên dàn ý và các con số, rút ngắn phần giải thích. Phần nào lấy ngoài giáo trình đều ghi rõ \"bổ sung ngoài sách\"; có thể bỏ những phần đó mà bài vẫn đủ ý."
+}
+]
+}

@@ -1,0 +1,5322 @@
+{
+"ch": [
+"Chương 1. Những vấn đề chung",
+"Chương 2. Các lý thuyết về nhân cách",
+"Chương 3. Nhân cách và sự hình thành, phát triển",
+"Chương 4. Rối loạn nhân cách",
+"Chương 5. Đánh giá nhân cách"
+],
+"q": [
+{
+"n": 1,
+"s": "Theo giáo trình, Tâm lý học nhân cách là:",
+"o": [
+"Khoa học nghiên cứu các quá trình nhận thức của con người",
+"Một phân ngành của Y học nghiên cứu các rối loạn nhân cách",
+"Một ngành của Triết học nghiên cứu bản chất con người",
+"Một phân ngành của Tâm lý học, nghiên cứu cơ chế hình thành và phát triển nhân cách trong những điều kiện, hoàn cảnh khác nhau"
+],
+"a": 3,
+"e": "Định nghĩa của sách xoay quanh cụm “cơ chế hình thành và phát triển nhân cách”. Các phương án khác gán môn học cho Triết học, Y học hoặc chỉ nói về nhận thức nên đều sai.",
+"c": 0
+},
+{
+"n": 2,
+"s": "Ở Mỹ, Tâm lý học nhân cách trở thành một hướng nghiên cứu chính của Tâm lý học vào khoảng:",
+"o": [
+"Năm 1879",
+"Những năm 60 của thế kỷ XX",
+"Những năm 30 của thế kỷ XX",
+"Cuối thế kỷ XIX"
+],
+"a": 1,
+"e": "Sách nêu: nhân cách bắt đầu được nghiên cứu ở Mỹ từ những năm 30, nhưng đến những năm 60 mới thành hướng nghiên cứu chính. Năm 1879 là năm Wundt lập phòng thực nghiệm, lúc đó chưa ai quan tâm nhân cách.",
+"c": 0
+},
+{
+"n": 3,
+"s": "Phòng thực nghiệm tâm lý đầu tiên trên thế giới do Wundt thành lập năm 1879 ở:",
+"o": [
+"Moskva, Nga",
+"Boston, Mỹ",
+"Vienna, Áo",
+"Leipzig (Laixich), Đức"
+],
+"a": 3,
+"e": "Đây là mốc Tâm lý học trở thành khoa học độc lập. Vienna gắn với Freud, Moskva gắn với Vygotsky, Leonchiev.",
+"c": 0
+},
+{
+"n": 4,
+"s": "Giáo trình nhận định Tâm lý học nhân cách là:",
+"o": [
+"Một phân ngành muộn, ra đời từ giữa thế kỷ XX",
+"Phân ngành ra đời sớm nhất của Tâm lý học",
+"Phân ngành ra đời đầu thế kỷ XXI",
+"Phân ngành ra đời cùng lúc với Tâm lý học năm 1879"
+],
+"a": 0,
+"e": "Vì phải đợi đến thập niên 30–60 của thế kỷ XX mới được quan tâm, sách gọi đây là “phân ngành muộn”.",
+"c": 0
+},
+{
+"n": 5,
+"s": "Trong cuốn “Mẫu hình và trưởng thành trong nhân cách”, Allport đã phân tích bao nhiêu định nghĩa về nhân cách?",
+"o": [
+"35",
+"100",
+"50",
+"16"
+],
+"a": 2,
+"e": "Sách ghi rõ Allport phân tích 50 định nghĩa khác nhau. 16 là số yếu tố của Cattell, 35 là số nét cấp I của Cattell.",
+"c": 0
+},
+{
+"n": 6,
+"s": "Đối tượng nghiên cứu của Tâm lý học nhân cách theo giáo trình là:",
+"o": [
+"Các quá trình nhận thức cảm tính và lý tính",
+"Các rối loạn tâm thần",
+"Hoạt động của hệ thần kinh trung ương",
+"Quan niệm về nhân cách, sự hình thành và phát triển nhân cách con người"
+],
+"a": 3,
+"e": "Đối tượng có hai ý: quan niệm về nhân cách và sự hình thành, phát triển nhân cách. Các phương án khác là đối tượng của ngành khác.",
+"c": 0
+},
+{
+"n": 7,
+"s": "Nội dung nào KHÔNG thuộc các vấn đề mà Tâm lý học nhân cách cần giải quyết theo giáo trình?",
+"o": [
+"Cơ chế hình thành, phát triển nhân cách",
+"Điều trị bằng thuốc cho người rối loạn tâm thần",
+"Các giai đoạn phát triển nhân cách",
+"Sự suy thoái nhân cách"
+],
+"a": 1,
+"e": "Năm vấn đề là: cơ chế; các thành tố cấu trúc; các giai đoạn; các yếu tố ảnh hưởng; sự suy thoái nhân cách. Điều trị bằng thuốc là việc của y học.",
+"c": 0
+},
+{
+"n": 8,
+"s": "Giáo trình tiếp cận nhân cách chủ yếu theo hướng:",
+"o": [
+"Tâm lý học hành vi",
+"Tâm lý học hoạt động, lấy chủ nghĩa Mác – Lênin làm kim chỉ nam",
+"Tâm lý học nhân văn",
+"Phân tâm học"
+],
+"a": 1,
+"e": "Sách nói rõ cuốn tài liệu bàn về nhân cách theo cách tiếp cận của Tâm lý học hoạt động. Các trường phái khác chỉ được giới thiệu để có cái nhìn toàn diện.",
+"c": 0
+},
+{
+"n": 9,
+"s": "Nguyên tắc cơ bản, chỉ đạo việc nghiên cứu nhân cách là:",
+"o": [
+"Nghiên cứu nhân cách tách khỏi môi trường xã hội",
+"Nghiên cứu nhân cách tại một thời điểm nhất định",
+"Nghiên cứu nhân cách không tách rời hoạt động, giao tiếp của cá nhân",
+"Nghiên cứu nhân cách chỉ bằng trắc nghiệm"
+],
+"a": 2,
+"e": "Hoạt động, giao tiếp vừa là con đường hình thành vừa là phương thức duy nhất biểu hiện nhân cách. Nguyên tắc thứ hai là nghiên cứu theo một tiến trình, không phải một thời điểm.",
+"c": 0
+},
+{
+"n": 10,
+"s": "Theo giáo trình, hoạt động và giao tiếp đối với nhân cách là:",
+"o": [
+"Là yếu tố tiền đề",
+"Vừa là con đường hình thành, vừa là phương thức duy nhất để biểu hiện nhân cách",
+"Chỉ là phương tiện đánh giá",
+"Chỉ là điều kiện phụ"
+],
+"a": 1,
+"e": "Đây là câu chữ gần như nguyên văn trong phần phương pháp luận. “Tiền đề” là vai trò của yếu tố sinh học.",
+"c": 0
+},
+{
+"n": 11,
+"s": "Vì sao phải nghiên cứu nhân cách theo một tiến trình chứ không phải trong một thời điểm?",
+"o": [
+"Vì nhân cách bất biến",
+"Vì nhân cách do di truyền quyết định",
+"Vì theo duy vật biện chứng, mọi sự vật đều vận động, nhân cách cũng vậy",
+"Vì trắc nghiệm chỉ đo được một lần"
+],
+"a": 2,
+"e": "Sách lập luận từ duy vật biện chứng: vạn vật đều vận động nên phải nghiên cứu ở nhiều thời điểm.",
+"c": 0
+},
+{
+"n": 12,
+"s": "Phương pháp xem xét tường tận một trường hợp cuộc đời nhân cách theo chiều dọc của sự phát triển là:",
+"o": [
+"Điều tra bằng bảng hỏi",
+"Nghiên cứu trường hợp",
+"Thực nghiệm",
+"Trắc nghiệm"
+],
+"a": 1,
+"e": "“Theo chiều dọc”, “một trường hợp”, “tường tận” là dấu hiệu của nghiên cứu trường hợp.",
+"c": 0
+},
+{
+"n": 13,
+"s": "Hạn chế nào thuộc về phương pháp nghiên cứu trường hợp?",
+"o": [
+"Không phù hợp với các nhân cách đặc biệt",
+"Quá đơn giản về thiết bị",
+"Kết quả không khái quát được cho nhiều khách thể",
+"Không đi sâu được vào nguyên nhân"
+],
+"a": 2,
+"e": "Nghiên cứu trường hợp đi rất sâu và rất hợp với nhân cách đặc biệt, nhưng chỉ đúng với một người nên không khái quát được. Ngoài ra còn tốn công, cần kinh nghiệm và thông tin dễ chủ quan.",
+"c": 0
+},
+{
+"n": 14,
+"s": "Nghiên cứu trường hợp đặc biệt phù hợp với:",
+"o": [
+"Những đặc điểm kỳ lạ, ít thấy, đặc thù như các rối loạn nhân cách",
+"Khảo sát trên mẫu lớn",
+"So sánh giữa nhiều nhóm",
+"Chuẩn hóa thang đo"
+],
+"a": 0,
+"e": "Sách nêu ví dụ: rối loạn nhân cách ranh giới, phụ thuộc, tự kỷ, ăn cắp, nói tục. Các phương án còn lại là thế mạnh của trắc nghiệm.",
+"c": 0
+},
+{
+"n": 15,
+"s": "Để thông tin trong nghiên cứu trường hợp chân thực hơn, sách khuyên kết hợp:",
+"o": [
+"Chỉ phỏng vấn khách thể",
+"Chỉ đọc hồ sơ",
+"Chỉ dùng trắc nghiệm",
+"Quan sát khách thể và hỏi chuyện gia đình"
+],
+"a": 3,
+"e": "Vì khách thể thường gặp khó khăn và thông tin dễ chủ quan, cần thông tin từ hai phía.",
+"c": 0
+},
+{
+"n": 16,
+"s": "Một trắc nghiệm thông thường gồm 4 phần là:",
+"o": [
+"Câu hỏi, đáp án, điểm, xếp loại",
+"Phỏng vấn, quan sát, đo lường, kết luận",
+"Văn bản trắc nghiệm, hướng dẫn quy trình, hướng dẫn đánh giá, bản chuẩn hóa",
+"Mục tiêu, nội dung, phương pháp, kết quả"
+],
+"a": 2,
+"e": "Bốn phần của trắc nghiệm theo sách. Nhớ “văn bản – quy trình – đánh giá – chuẩn hóa”.",
+"c": 0
+},
+{
+"n": 17,
+"s": "Ưu điểm của phương pháp trắc nghiệm theo giáo trình là:",
+"o": [
+"Rất dễ soạn thảo",
+"Đi sâu vào nguyên nhân của từng cá nhân",
+"Chú trọng quá trình hỏi chuyện",
+"Được chuẩn hóa trên mẫu đủ lớn nên có độ tin cậy và độ hiệu lực cao"
+],
+"a": 3,
+"e": "Trắc nghiệm mạnh về chuẩn hóa, tin cậy, hiệu lực, so sánh được, định lượng được. Nhược điểm của nó là cứng nhắc, bỏ qua quá trình và rất khó soạn.",
+"c": 0
+},
+{
+"n": 18,
+"s": "Hạn chế của phương pháp trắc nghiệm là:",
+"o": [
+"Cứng nhắc, chỉ quan tâm kết quả định lượng, không chú trọng quá trình",
+"Không định lượng được",
+"Tốn nhiều năm theo dõi một người",
+"Không có độ tin cậy"
+],
+"a": 0,
+"e": "Theo sách, trắc nghiệm cứng nhắc khi áp một thước đo chung, chỉ quan tâm con số cuối, không loại trừ được nhân tố ảnh hưởng và khó soạn chuẩn.",
+"c": 0
+},
+{
+"n": 19,
+"s": "Theo giáo trình, khái niệm “đánh giá” được hiểu là:",
+"o": [
+"Chỉ là một khâu nhỏ của chẩn đoán",
+"Theo nghĩa rộng, bao gồm cả nhiệm vụ chẩn đoán",
+"Đồng nghĩa với đo lường",
+"Không liên quan đến chẩn đoán"
+],
+"a": 1,
+"e": "Sách nêu có tác giả coi đánh giá là chẩn đoán, có tác giả coi là đo lường, nhưng cuốn tài liệu chọn nghĩa rộng: đánh giá bao gồm cả chẩn đoán.",
+"c": 0
+},
+{
+"n": 20,
+"s": "“Chẩn đoán” là công việc:",
+"o": [
+"Xác định bản chất và nguyên nhân của một rối nhiễu",
+"Dùng thang đo chuẩn hóa để thu thập thông tin",
+"Điều trị rối nhiễu",
+"Phân loại khí chất"
+],
+"a": 0,
+"e": "Chẩn đoán là tìm bản chất và nguyên nhân. Dùng thang đo chuẩn hóa thu thập thông tin là “đo lường”.",
+"c": 0
+},
+{
+"n": 21,
+"s": "Hai tác phẩm của Freud được giáo trình nhắc đến là:",
+"o": [
+"“Khoa học và hành vi con người” và “Trị liệu thân chủ trọng tâm”",
+"“Tâm lý học cá nhân” và “Các kiểu tâm lý”",
+"“Mẫu hình và trưởng thành trong nhân cách” và “Hoạt động – Ý thức – Nhân cách”",
+"“Những nghiên cứu về hysteria” (1885) và “Phân tích các giấc mơ” (1899)"
+],
+"a": 3,
+"e": "Khoa học và hành vi con người là của Skinner, Trị liệu thân chủ trọng tâm là của Rogers, Mẫu hình và trưởng thành trong nhân cách là của Allport, Hoạt động – Ý thức – Nhân cách là của Leonchiev.",
+"c": 1
+},
+{
+"n": 22,
+"s": "Theo Freud, phần tâm lý lớn nhất và chi phối hành vi con người là:",
+"o": [
+"Vô thức",
+"Tiền ý thức",
+"Tự ý thức",
+"Ý thức"
+],
+"a": 0,
+"e": "Freud ví tâm lý như tảng băng: ý thức là phần nổi nhỏ, vô thức là phần chìm lớn nhất và chi phối hành vi.",
+"c": 1
+},
+{
+"n": 23,
+"s": "Freud dùng thí nghiệm thôi miên (người bị thôi miên bò trên sàn rồi tự bịa lý do) để chứng minh:",
+"o": [
+"Con người học qua quan sát",
+"Hành vi là phản xạ có điều kiện",
+"Vô thức có thật và chi phối hành vi",
+"Ý thức quyết định mọi hành vi"
+],
+"a": 2,
+"e": "Người đó không biết lý do thật (mệnh lệnh khi bị thôi miên) nhưng vẫn làm, chứng tỏ có một phần tâm lý ngoài ý thức điều khiển.",
+"c": 1
+},
+{
+"n": 24,
+"s": "Trong giấc mơ, mong muốn bị dồn nén được gọi là:",
+"o": [
+"Cái siêu tôi",
+"Nội dung hiển hiện",
+"Nội dung ẩn tàng",
+"Tiền ý thức"
+],
+"a": 2,
+"e": "Nội dung hiển hiện là những gì ta nhớ được về giấc mơ; nội dung ẩn tàng là mong muốn thật đã bị biến đổi qua cô đặc, chuyển di, tượng trưng hóa…",
+"c": 1
+},
+{
+"n": 25,
+"s": "Cơ chế nào KHÔNG thuộc các cơ chế biến đổi giấc mơ theo Freud?",
+"o": [
+"Cô đặc",
+"Chuyển di",
+"Củng cố âm tính",
+"Tượng trưng hóa"
+],
+"a": 2,
+"e": "Các cơ chế giấc mơ là cô đặc, chuyển di, tượng trưng hóa, kịch hóa, chế biến lần hai. Củng cố âm tính là khái niệm của Skinner.",
+"c": 1
+},
+{
+"n": 26,
+"s": "Theo Freud, con người có hai bản năng cơ bản là:",
+"o": [
+"Bản năng sống và bản năng tự thể hiện",
+"Bản năng ăn và bản năng ngủ",
+"Bản năng tự vệ và bản năng bầy đàn",
+"Bản năng tính dục và bản năng phá hủy"
+],
+"a": 3,
+"e": "Freud nêu hai xung năng: tính dục (sống) và phá hủy (chết). “Tự thể hiện” là khái niệm của Maslow.",
+"c": 1
+},
+{
+"n": 27,
+"s": "Khối nào trong cấu trúc nhân cách của Freud hoạt động theo nguyên tắc thỏa mãn ngay lập tức?",
+"o": [
+"Vô thức tập thể",
+"Cái ấy (Id)",
+"Cái siêu tôi (Superego)",
+"Cái tôi (Ego)"
+],
+"a": 1,
+"e": "Cái ấy là phần bản năng, nền tảng, đòi thỏa mãn ngay. Cái tôi theo nguyên tắc thực tế; cái siêu tôi theo chuẩn mực đạo đức.",
+"c": 1
+},
+{
+"n": 28,
+"s": "Freud ví khối nào là “vừa là ông chủ vừa là đầy tớ của cái ấy”?",
+"o": [
+"Tiền ý thức",
+"Cái siêu tôi",
+"Vô thức",
+"Cái tôi"
+],
+"a": 3,
+"e": "Cái tôi điều khiển cái ấy (ông chủ) nhưng cũng phải tìm cách thỏa mãn nó (đầy tớ).",
+"c": 1
+},
+{
+"n": 29,
+"s": "Theo Freud, cái siêu tôi hình thành trong khoảng tuổi nào và bằng cách nào?",
+"o": [
+"0–1 tuổi, qua bú mẹ",
+"12 tuổi, qua học tập ở trường",
+"3–6 tuổi, qua đồng nhất hóa với cha mẹ",
+"Sau 18 tuổi, qua lao động"
+],
+"a": 2,
+"e": "Siêu tôi là lương tâm, chuẩn mực; trẻ tiếp nhận chuẩn mực bằng cách đồng nhất mình với cha mẹ khoảng 3–6 tuổi; nó hoạt động bằng kiểm duyệt, chèn ép.",
+"c": 1
+},
+{
+"n": 30,
+"s": "Giai đoạn môi miệng (0–1 tuổi) theo Freud kết thúc khi:",
+"o": [
+"Trẻ cai sữa",
+"Trẻ biết đi vệ sinh",
+"Trẻ xuất hiện phức cảm Oedipus",
+"Trẻ đi học"
+],
+"a": 0,
+"e": "Môi miệng kết thúc khi cai sữa. Hậu môn kết thúc khi hình thành thói quen đi vệ sinh. Oedipus thuộc giai đoạn dương vật.",
+"c": 1
+},
+{
+"n": 31,
+"s": "Phức cảm Oedipus và Electra xuất hiện ở giai đoạn nào?",
+"o": [
+"Tiềm tàng",
+"Sinh dục",
+"Dương vật (3–5 tuổi)",
+"Môi miệng"
+],
+"a": 2,
+"e": "Ở giai đoạn dương vật trẻ gắn bó với cha/mẹ khác giới và ganh đua với cha/mẹ cùng giới.",
+"c": 1
+},
+{
+"n": 32,
+"s": "Giai đoạn tiềm tàng theo Freud kéo dài khoảng:",
+"o": [
+"Từ 12 tuổi trở đi",
+"3–5 tuổi",
+"5–12 tuổi",
+"0–1 tuổi"
+],
+"a": 2,
+"e": "Thứ tự: môi miệng 0–1, hậu môn, dương vật 3–5, tiềm tàng 5–12, sinh dục từ 12.",
+"c": 1
+},
+{
+"n": 33,
+"s": "Người bị sếp mắng ở cơ quan, về nhà quát mắng con. Đây là cơ chế phòng vệ:",
+"o": [
+"Thăng hoa",
+"Phóng chiếu",
+"Thoái bộ",
+"Di chuyển"
+],
+"a": 3,
+"e": "Cảm xúc được trút sang một đối tượng an toàn hơn (con) thay vì đối tượng gốc (sếp), đó là di chuyển.",
+"c": 1
+},
+{
+"n": 34,
+"s": "Một người có xung năng hung hăng trở thành võ sĩ thi đấu chuyên nghiệp. Cơ chế phòng vệ là:",
+"o": [
+"Phủ định",
+"Thăng hoa",
+"Dồn nén",
+"Hình thành phản ứng"
+],
+"a": 1,
+"e": "Thăng hoa là chuyển năng lượng bản năng thành hoạt động được xã hội chấp nhận như thể thao, nghệ thuật.",
+"c": 1
+},
+{
+"n": 35,
+"s": "Trượt thi, sinh viên nói “Đề ra quá sai, không ai làm được”. Đây là cơ chế:",
+"o": [
+"Thoái bộ",
+"Đồng nhất hóa",
+"Hợp lý hóa (viện lý)",
+"Thăng hoa"
+],
+"a": 2,
+"e": "Hợp lý hóa là tìm lý do nghe có vẻ hợp lý để che đi nguyên nhân thật của thất bại.",
+"c": 1
+},
+{
+"n": 36,
+"s": "Cơ chế phòng vệ được Freud đưa ra từ năm 1926 và được ai phát triển tiếp?",
+"o": [
+"Carl Rogers",
+"Anna Freud, con gái ông",
+"Alfred Adler",
+"Carl Jung"
+],
+"a": 1,
+"e": "Sách ghi Freud nêu cơ chế phòng vệ từ 1926 và Anna Freud phát triển.",
+"c": 1
+},
+{
+"n": 37,
+"s": "Hạn chế chung của học thuyết Freud là:",
+"o": [
+"Bỏ qua vai trò của vô thức",
+"Quá đề cao bản năng tính dục, sinh vật hóa con người, xem nhẹ yếu tố xã hội",
+"Chỉ dựa vào thống kê",
+"Quá đề cao vai trò của giáo dục"
+],
+"a": 1,
+"e": "Freud có công chỉ ra vô thức và vai trò của thơ ấu, nhưng bị phê phán vì sinh vật hóa con người.",
+"c": 1
+},
+{
+"n": 38,
+"s": "Theo Jung, libido là:",
+"o": [
+"Khát vọng ưu việt",
+"Năng lượng sống nói chung",
+"Bản năng phá hủy",
+"Năng lượng tính dục"
+],
+"a": 1,
+"e": "Jung mở rộng libido thành năng lượng sống chung, khác với Freud (năng lượng tính dục). Khát vọng ưu việt là của Adler.",
+"c": 1
+},
+{
+"n": 39,
+"s": "Khái niệm “vô thức tập thể” và “nguyên mẫu” thuộc về:",
+"o": [
+"Sigmund Freud",
+"Gordon Allport",
+"Carl Jung",
+"Alfred Adler"
+],
+"a": 2,
+"e": "Jung chia nhân cách thành cái tôi, vô thức cá nhân và vô thức tập thể (chứa các nguyên mẫu chung của loài người).",
+"c": 1
+},
+{
+"n": 40,
+"s": "Cấu trúc nhân cách theo Jung gồm:",
+"o": [
+"Xu hướng, năng lực, phong cách, cái tôi",
+"Cái ấy, cái tôi, cái siêu tôi",
+"Nét bề mặt, nét ngầm, nét bệnh lý",
+"Cái tôi, vô thức cá nhân, vô thức tập thể"
+],
+"a": 3,
+"e": "Cái ấy – cái tôi – cái siêu tôi là của Freud; xu hướng – năng lực – phong cách – cái tôi là của Lê Khanh; các loại nét là của Cattell.",
+"c": 1
+},
+{
+"n": 41,
+"s": "Jung chia ra bao nhiêu kiểu nhân cách?",
+"o": [
+"4 kiểu",
+"8 kiểu (2 thái độ × 4 chức năng)",
+"16 kiểu",
+"2 kiểu"
+],
+"a": 1,
+"e": "Hai thái độ hướng ngoại/hướng nội kết hợp với bốn chức năng tư duy, tình cảm, trực giác, cảm giác thành 8 kiểu.",
+"c": 1
+},
+{
+"n": 42,
+"s": "Theo Jung, bước ngoặt lớn của sự phát triển nhân cách xảy ra ở tuổi:",
+"o": [
+"12–15",
+"18",
+"35–40",
+"3"
+],
+"a": 2,
+"e": "Jung chia hai giai đoạn, bước ngoặt ở khoảng 35–40 tuổi (khủng hoảng giữa đời), con người hướng vào nội tâm và ý nghĩa cuộc sống.",
+"c": 1
+},
+{
+"n": 43,
+"s": "Phương pháp đặc trưng mà Jung sử dụng là:",
+"o": [
+"Quan sát trực tiếp",
+"Thí nghiệm búp bê Bobo",
+"Phân tích 300 bức thư",
+"Trắc nghiệm liên tưởng từ"
+],
+"a": 3,
+"e": "300 bức thư là phương pháp tài liệu cá nhân của Allport; búp bê Bobo là của Bandura.",
+"c": 1
+},
+{
+"n": 44,
+"s": "Năm 1920, Adler thành lập hội:",
+"o": [
+"Tâm lý học hành vi",
+"Tâm lý học nhân văn",
+"Tâm lý học Cá nhân",
+"Phân tâm học"
+],
+"a": 2,
+"e": "Adler làm việc với Freud 9 năm rồi tách ra, năm 1920 lập hội Tâm lý học Cá nhân.",
+"c": 1
+},
+{
+"n": 45,
+"s": "Theo Adler, động lực cơ bản thúc đẩy con người là:",
+"o": [
+"Khát vọng vươn tới sự ưu việt, tự khẳng định",
+"Bản năng tính dục",
+"Nhu cầu sinh lý",
+"Phản xạ có điều kiện"
+],
+"a": 0,
+"e": "Adler nhấn mạnh nguồn gốc xã hội và mục đích tương lai; con người cố vượt qua cảm giác tự ti để vươn tới sự ưu việt.",
+"c": 1
+},
+{
+"n": 46,
+"s": "Ba nguyên nhân dẫn đến mặc cảm tự ti theo Adler là:",
+"o": [
+"Khiếm khuyết cơ thể, được nuông chiều, bị thờ ơ bỏ rơi",
+"Thiếu ăn, thiếu ngủ, thiếu an toàn",
+"Cái ấy, cái tôi, cái siêu tôi",
+"Di truyền, môi trường, giáo dục"
+],
+"a": 0,
+"e": "Ba nguồn gốc mặc cảm tự ti là thua kém về cơ thể, sự nuông chiều và sự thờ ơ, bỏ rơi.",
+"c": 1
+},
+{
+"n": 47,
+"s": "Theo Adler, đứa con nào dễ cảm thấy bị “truất ngôi” và có thể trở nên độc đoán?",
+"o": [
+"Con thứ hai",
+"Con út",
+"Con đầu",
+"Con một"
+],
+"a": 2,
+"e": "Con đầu mất vị trí trung tâm khi em ra đời. Adler cho rằng nhiều tội phạm, người loạn thần là con đầu.",
+"c": 1
+},
+{
+"n": 48,
+"s": "Theo Adler, đứa con thường có tính ganh đua, lạc quan, luôn cố vượt anh chị là:",
+"o": [
+"Con thứ hai",
+"Con một",
+"Con đầu",
+"Con út"
+],
+"a": 0,
+"e": "Con thứ hai luôn có “người chạy trước” để đuổi theo nên ganh đua và lạc quan.",
+"c": 1
+},
+{
+"n": 49,
+"s": "Khi cố bù đắp cảm giác tự ti một cách quá mức, Adler gọi đó là:",
+"o": [
+"Tự hiện thực hóa",
+"Đồng nhất hóa",
+"Thăng hoa",
+"Siêu đẳng bù trừ (mặc cảm tự tôn)"
+],
+"a": 3,
+"e": "Bù trừ hợp lý giúp phát triển, nhưng bù trừ quá mức thành siêu đẳng bù trừ.",
+"c": 1
+},
+{
+"n": 50,
+"s": "Allport định nghĩa nhân cách là:",
+"o": [
+"Cái tổng hợp tâm lý cao nhất",
+"Tổ hợp các hành vi tạo tác",
+"Tổ chức động của những hệ thống tâm – thể trong cá nhân, quy định những hành vi và suy nghĩ đặc thù",
+"Hệ thống thứ bậc của các động cơ tạo ý"
+],
+"a": 2,
+"e": "Hành vi tạo tác là Skinner, thứ bậc động cơ tạo ý là Leonchiev, cái tổng hợp tâm lý cao nhất là Vygotsky.",
+"c": 1
+},
+{
+"n": 51,
+"s": "Quan điểm nào là của Allport?",
+"o": [
+"Nhân cách người trưởng thành không bị quyết định bởi thời thơ ấu",
+"Nhân cách là tổng các phản xạ có điều kiện",
+"Nhân cách do vô thức tập thể quy định",
+"Nhân cách được quyết định ở 5 năm đầu đời"
+],
+"a": 0,
+"e": "Allport phản đối Freud ở điểm này; với ông di truyền chỉ cung cấp nguyên liệu thô.",
+"c": 1
+},
+{
+"n": 52,
+"s": "Allport phân biệt hai loại nét là:",
+"o": [
+"Nét bình thường và nét bệnh lý",
+"Nét chung và nét cá nhân",
+"Nét bề mặt và nét ngầm",
+"Hướng nội và hướng ngoại"
+],
+"a": 1,
+"e": "Nét bề mặt, nét ngầm, nét bệnh lý là phân loại của Cattell.",
+"c": 1
+},
+{
+"n": 53,
+"s": "Theo Allport, giai đoạn cái tôi “tự đánh giá” (lòng tự trọng) xuất hiện khoảng:",
+"o": [
+"Sau 12 tuổi",
+"0–1 tuổi",
+"4–6 tuổi",
+"2–3 tuổi"
+],
+"a": 3,
+"e": "Bảy giai đoạn: cơ thể 0–1; tự xác định 1–2; tự đánh giá 2–3; mở rộng 3– 4; hình ảnh cái tôi 4–6; điều khiển lý trí 6–12; nỗ lực sau 12.",
+"c": 1
+},
+{
+"n": 54,
+"s": "Theo Allport, giai đoạn cuối cùng (sau 12 tuổi) của sự phát triển cái tôi là:",
+"o": [
+"Hình ảnh cái tôi",
+"Mở rộng cái tôi",
+"Cảm nhận cơ thể",
+"Nỗ lực, phấn đấu của bản thân"
+],
+"a": 3,
+"e": "Sau 12 tuổi con người có mục tiêu dài hạn và nỗ lực vì mục tiêu đó.",
+"c": 1
+},
+{
+"n": 55,
+"s": "Trong phương pháp phân tích tài liệu cá nhân, Allport đã nghiên cứu:",
+"o": [
+"4.500 nét bề mặt",
+"300 bức thư của một người phụ nữ",
+"800 bệnh nhân tâm thần",
+"700 quân nhân"
+],
+"a": 1,
+"e": "800 bệnh nhân là mẫu của MMPI; 700 quân nhân là nghiên cứu của Eysenck; 4.500 nét bề mặt là của Cattell.",
+"c": 1
+},
+{
+"n": 56,
+"s": "Theo Cattell, nét nằm ẩn bên dưới, là nguồn gốc của nhiều nét bề mặt gọi là:",
+"o": [
+"Nét cá nhân",
+"Nét bệnh lý",
+"Nét chung",
+"Nét ngầm (nét gốc)"
+],
+"a": 3,
+"e": "Ví dụ trong sách: nét ngầm “thiện chí” nằm dưới các nét bề mặt quảng giao, vị tha, hài hước.",
+"c": 1
+},
+{
+"n": 57,
+"s": "Bằng phân tích nhân tố, Cattell xác định được bao nhiêu nét cấp I?",
+"o": [
+"35 nét (23 bình thường và 12 bệnh lý)",
+"4.500 nét",
+"5 nét",
+"16 nét"
+],
+"a": 0,
+"e": "16 là số yếu tố đo trong 16PF; 4.500 là số nét bề mặt ban đầu.",
+"c": 1
+},
+{
+"n": 58,
+"s": "Bảng hỏi nhân cách HSPQ của Cattell dùng cho lứa tuổi:",
+"o": [
+"8–12 tuổi",
+"4–6 tuổi",
+"6–8 tuổi",
+"12–18 tuổi"
+],
+"a": 3,
+"e": "PSPQ 4–6, ESPQ 6–8, CPQ 8–12, HSPQ 12–18.",
+"c": 1
+},
+{
+"n": 59,
+"s": "Năm yếu tố trong lý thuyết năm yếu tố gồm:",
+"o": [
+"Hướng ngoại, tính thần kinh, tính tâm thần, trí tuệ, ý chí",
+"Xu hướng, năng lực, tính cách, khí chất, cái tôi",
+"Sinh lý, an toàn, yêu thương, tôn trọng, tự thể hiện",
+"Tính thần kinh, hướng ngoại, cởi mở với hiểu biết, dễ chịu, ý thức (tận tâm)"
+],
+"a": 3,
+"e": "Năm bậc nhu cầu là của Maslow; E, N, P là ba chiều của Eysenck.",
+"c": 1
+},
+{
+"n": 60,
+"s": "Theo Eysenck, nhân cách có các chiều (kiểu) cơ bản là:",
+"o": [
+"Id, Ego, Superego",
+"16 yếu tố nguyên phát",
+"Hướng ngoại – hướng nội, tính thần kinh, tính tâm thần",
+"Tư duy, tình cảm, trực giác, cảm giác"
+],
+"a": 2,
+"e": "Eysenck dùng ba chiều E, N, P. Tư duy, tình cảm, trực giác, cảm giác là bốn chức năng của Jung.",
+"c": 1
+},
+{
+"n": 61,
+"s": "Theo Eysenck, so với người hướng nội, người hướng ngoại có:",
+"o": [
+"Ngưỡng cảm giác thấp hơn",
+"Mức kích thích vỏ não cao hơn",
+"Mức kích thích vỏ não thấp hơn, ngưỡng cảm giác cao hơn",
+"Hình thành phản xạ có điều kiện nhanh hơn"
+],
+"a": 2,
+"e": "Vì vỏ não “thiếu kích thích” nên người hướng ngoại đi tìm kích thích bên ngoài. Người hướng nội hình thành phản xạ có điều kiện nhanh hơn.",
+"c": 1
+},
+{
+"n": 62,
+"s": "Bốn cấp độ cấu trúc nhân cách theo Eysenck, từ thấp đến cao, là:",
+"o": [
+"Thói quen → hành vi → kiểu → nét",
+"Hành vi chuyên biệt → thói quen → nét → kiểu",
+"Kiểu → nét → thói quen → hành vi",
+"Nét → thói quen → kiểu → hành vi"
+],
+"a": 1,
+"e": "Hành vi cụ thể lặp lại thành thói quen, nhiều thói quen gom thành nét, nhiều nét gom thành kiểu.",
+"c": 1
+},
+{
+"n": 63,
+"s": "Theo Eysenck, điểm cao ở chiều tính thần kinh (N) và tính tâm thần (P):",
+"o": [
+"Không có nghĩa là bệnh lý",
+"Là dấu hiệu trí tuệ thấp",
+"Chỉ gặp ở người hướng ngoại",
+"Chắc chắn là bệnh tâm thần"
+],
+"a": 0,
+"e": "Sách nhấn mạnh N và P chỉ là xu hướng, không đồng nghĩa với bệnh.",
+"c": 1
+},
+{
+"n": 64,
+"s": "Công thức S – R (kích thích – phản ứng) dựa trên học thuyết của Pavlov là của:",
+"o": [
+"J.B. Watson",
+"A. Maslow",
+"C. Rogers",
+"A. Bandura"
+],
+"a": 0,
+"e": "Bandura dùng S – O – R (thêm yếu tố con người, nhận thức ở giữa).",
+"c": 1
+},
+{
+"n": 65,
+"s": "Câu nói “Hãy cho tôi một tá trẻ khỏe mạnh… tôi có thể biến bất kỳ đứa nào thành bác sĩ, luật sư hay kẻ trộm” thể hiện:",
+"o": [
+"Quan điểm vô thức của Freud",
+"Quan điểm di truyền quyết định",
+"Quan điểm môi trường quyết định nhân cách của Watson",
+"Quan điểm tự hiện thực hóa của Rogers"
+],
+"a": 2,
+"e": "Watson coi con người như tờ giấy trắng, môi trường kích thích quyết định tất cả.",
+"c": 1
+},
+{
+"n": 66,
+"s": "Tác phẩm “Khoa học và hành vi con người” (1953) là của:",
+"o": [
+"S. Freud",
+"A. Bandura",
+"J.B. Watson",
+"B.F. Skinner"
+],
+"a": 3,
+"e": "Skinner (1904–1990) coi nhân cách là tổ hợp các hành vi tạo tác.",
+"c": 1
+},
+{
+"n": 67,
+"s": "Một em học sinh được tắt đi tiếng nhắc nhở khó chịu mỗi khi làm bài đúng giờ, nên ngày càng làm bài đúng giờ hơn. Đây là:",
+"o": [
+"Củng cố âm tính",
+"Điều kiện hóa cổ điển",
+"Trừng phạt",
+"Củng cố dương tính"
+],
+"a": 0,
+"e": "Bớt đi cái khó chịu để tăng hành vi là củng cố âm tính. Trừng phạt thì làm giảm hành vi.",
+"c": 1
+},
+{
+"n": 68,
+"s": "Theo Skinner, để đánh giá nhân cách có thể dùng:",
+"o": [
+"Trắc nghiệm liên tưởng từ",
+"Quan sát trực tiếp (từ 2 người quan sát trở lên), báo cáo hành vi, đo sinh lý",
+"Phân tích giấc mơ",
+"Kể chuyện theo tranh TAT"
+],
+"a": 1,
+"e": "Đây là ba kỹ thuật đánh giá trong mục Skinner. Liên tưởng từ là của Jung; phân tích giấc mơ là của Freud.",
+"c": 1
+},
+{
+"n": 69,
+"s": "Thí nghiệm búp bê Bobo gắn với:",
+"o": [
+"J.B. Watson",
+"Albert Bandura",
+"Carl Rogers",
+"B.F. Skinner"
+],
+"a": 1,
+"e": "Trẻ xem người lớn đánh búp bê Bobo rồi bắt chước, chứng minh học tập qua quan sát.",
+"c": 1
+},
+{
+"n": 70,
+"s": "Bộ ba tác động qua lại trong quyết định luận tương hỗ của Bandura là:",
+"o": [
+"Cái ấy – cái tôi – cái siêu tôi",
+"Nhu cầu – động cơ – mục đích",
+"Môi trường – hành vi – cá nhân",
+"Kích thích – phản ứng – củng cố"
+],
+"a": 2,
+"e": "Bandura cho rằng ba yếu tố môi trường, hành vi và cá nhân tác động qua lại lẫn nhau.",
+"c": 1
+},
+{
+"n": 71,
+"s": "Thứ tự các giai đoạn học tập qua quan sát theo Bandura là:",
+"o": [
+"Chú ý → ghi nhớ → tái tạo → khích lệ, thúc đẩy",
+"Tái tạo → chú ý → ghi nhớ → khích lệ",
+"Ghi nhớ → chú ý → khích lệ → tái tạo",
+"Khích lệ → tái tạo → ghi nhớ → chú ý"
+],
+"a": 0,
+"e": "Phải chú ý đến mẫu, rồi ghi nhớ, rồi tái tạo hành vi, cuối cùng cần có động lực để thực hiện.",
+"c": 1
+},
+{
+"n": 72,
+"s": "Bandura quan niệm nhân cách là:",
+"o": [
+"Kết quả của xung đột bản năng",
+"Tổ chức động của hệ thống tâm – thể",
+"Hệ thống thái độ",
+"Hành vi tập nhiễm, tập hợp các cấu trúc nhận thức"
+],
+"a": 3,
+"e": "Theo Bandura, nhân cách được hình thành qua học tập xã hội, là “hành vi tập nhiễm”.",
+"c": 1
+},
+{
+"n": 73,
+"s": "Theo Maslow, nhu cầu bậc thấp nhất là:",
+"o": [
+"Nhu cầu tự thể hiện",
+"Nhu cầu an toàn",
+"Nhu cầu sinh lý",
+"Nhu cầu tôn trọng"
+],
+"a": 2,
+"e": "Thứ tự từ thấp lên: sinh lý, an toàn, chấp nhận và yêu thương, tôn trọng, tự thể hiện.",
+"c": 1
+},
+{
+"n": 74,
+"s": "Theo Maslow, khi nhu cầu an toàn không được đáp ứng, con người dễ:",
+"o": [
+"Hưng phấn",
+"Lo âu",
+"Tự hiện thực hóa",
+"Thăng hoa"
+],
+"a": 1,
+"e": "Sách nêu thiếu an toàn dẫn đến lo âu.",
+"c": 1
+},
+{
+"n": 75,
+"s": "Maslow chia nhu cầu tôn trọng thành hai mức, trong đó mức cao hơn là:",
+"o": [
+"Được yêu thương",
+"Được người khác tôn trọng",
+"Được an toàn",
+"Tự trọng (tự tôn trọng bản thân)"
+],
+"a": 3,
+"e": "Mức thấp là được người khác tôn trọng; mức cao là tự trọng.",
+"c": 1
+},
+{
+"n": 76,
+"s": "Nhu cầu tự thể hiện được Maslow xếp vào loại:",
+"o": [
+"Nhu cầu sinh lý",
+"Nhu cầu thiếu hụt",
+"Nhu cầu tâm căn",
+"Nhu cầu phát triển"
+],
+"a": 3,
+"e": "Bốn bậc dưới là nhu cầu thiếu hụt; tự thể hiện là nhu cầu phát triển. Nhu cầu tâm căn là nhu cầu bệnh lý.",
+"c": 1
+},
+{
+"n": 77,
+"s": "Tác phẩm “Trị liệu thân chủ trọng tâm” (1951) là của:",
+"o": [
+"Carl Jung",
+"Alfred Adler",
+"Abraham Maslow",
+"Carl Rogers"
+],
+"a": 3,
+"e": "Rogers là đại diện thứ hai của Tâm lý học nhân văn trong giáo trình.",
+"c": 1
+},
+{
+"n": 78,
+"s": "Theo Rogers, khi cái tôi – quan niệm không phù hợp với kinh nghiệm cơ thể, con người sẽ:",
+"o": [
+"Thăng hoa",
+"Bị tổn thương, lo âu",
+"Tự hiện thực hóa",
+"Phát triển đầy đủ chức năng"
+],
+"a": 1,
+"e": "Sự không tương thích giữa cái tôi và kinh nghiệm là nguồn gốc của lo âu, phát triển bất thường.",
+"c": 1
+},
+{
+"n": 79,
+"s": "Đứa trẻ chỉ được cha mẹ yêu thương khi đạt điểm cao, dần chối bỏ cảm xúc thật của mình. Rogers gọi hiện tượng này là:",
+"o": [
+"Điều kiện giá trị",
+"Khuynh hướng hiện thực hóa",
+"Vô thức tập thể",
+"Quan tâm tích cực vô điều kiện"
+],
+"a": 0,
+"e": "Tình yêu có điều kiện khiến trẻ bóp méo kinh nghiệm của mình để được chấp nhận.",
+"c": 1
+},
+{
+"n": 80,
+"s": "Người đặt nền móng cho Tâm lý học hoạt động, cho rằng sự phát triển văn hóa là hình thành các chức năng tâm lý cấp cao, là:",
+"o": [
+"G. Allport",
+"L.X. Vygotsky",
+"B.F. Skinner",
+"A.N. Leonchiev"
+],
+"a": 1,
+"e": "Vygotsky (1896–1934) với thuyết văn hóa – lịch sử và khái niệm công cụ tâm lý.",
+"c": 1
+},
+{
+"n": 81,
+"s": "Theo Vygotsky, nhân cách là:",
+"o": [
+"Sự thỏa mãn bản năng",
+"Tổ hợp hành vi tạo tác",
+"Thái độ văn hóa đối với thế giới bên ngoài, với người khác và với bản thân",
+"Tổ chức động của hệ thống tâm – thể"
+],
+"a": 2,
+"e": "Vygotsky gọi nhân cách là “cái tổng hợp tâm lý cao nhất”, là thái độ văn hóa của con người.",
+"c": 1
+},
+{
+"n": 82,
+"s": "Theo Leonchiev, sự khác nhau giữa cá thể và nhân cách là:",
+"o": [
+"Cá thể là cái sinh học có sẵn; nhân cách là cấu tạo tâm lý mới hình thành từ quan hệ xã hội",
+"Nhân cách có sẵn từ khi sinh, cá thể hình thành sau",
+"Cá thể và nhân cách là một",
+"Cá thể do giáo dục, nhân cách do di truyền"
+],
+"a": 0,
+"e": "Leonchiev nhấn mạnh nhân cách là sản phẩm của hoạt động trong các quan hệ xã hội.",
+"c": 1
+},
+{
+"n": 83,
+"s": "Theo Leonchiev, động cơ nằm ở đâu?",
+"o": [
+"Trong cái siêu tôi",
+"Ngoài chủ thể, trong đối tượng của hoạt động",
+"Trong bản năng vô thức",
+"Trong hệ thần kinh"
+],
+"a": 1,
+"e": "Đây là quan điểm đặc trưng của Tâm lý học hoạt động: động cơ là đối tượng đáp ứng nhu cầu.",
+"c": 1
+},
+{
+"n": 84,
+"s": "Sinh viên học tâm lý vì muốn trở thành nhà tâm lý giỏi giúp người khác. Theo Leonchiev, đó là:",
+"o": [
+"Nhu cầu sinh lý",
+"Củng cố dương tính",
+"Động cơ tạo ý",
+"Động cơ thúc đẩy"
+],
+"a": 2,
+"e": "Động cơ tạo ý cho hoạt động một ý nghĩa cá nhân. Động cơ thúc đẩy (ví dụ học vì học bổng) chỉ thêm lực đẩy.",
+"c": 1
+},
+{
+"n": 85,
+"s": "Trong 3 thông số cơ bản của nhân cách theo Leonchiev, thông số quan trọng nhất là:",
+"o": [
+"Độ rộng các mối quan hệ",
+"Kiểu thần kinh",
+"Mức độ thứ bậc của các hoạt động, động cơ",
+"Cấu trúc chung"
+],
+"a": 2,
+"e": "Thứ bậc động cơ quyết định cái gì là quan trọng nhất với một người, nên là thông số quan trọng nhất.",
+"c": 1
+},
+{
+"n": 86,
+"s": "Theo Leonchiev, tự ý thức phát triển mạnh nhất ở lứa tuổi:",
+"o": [
+"19–40",
+"0–3",
+"Sau 40",
+"12–15"
+],
+"a": 3,
+"e": "Thứ bậc động cơ hình thành ở 0–3 tuổi; tự ý thức phát triển mạnh nhất ở 12–15.",
+"c": 1
+},
+{
+"n": 87,
+"s": "Giáo trình đồng tình với định nghĩa nhân cách của tác giả nào?",
+"o": [
+"Nguyễn Quang Uẩn",
+"Phạm Minh Hạc",
+"Nguyễn Xuân Thức",
+"Nguyễn Ngọc Bích"
+],
+"a": 2,
+"e": "Sách viết: “chúng tôi đồng tình với quan điểm của tác giả Nguyễn Xuân Thức”.",
+"c": 2
+},
+{
+"n": 88,
+"s": "Định nghĩa nhân cách mà giáo trình lựa chọn là:",
+"o": [
+"Hệ thống các thái độ, thể hiện ở mức độ phù hợp với thang giá trị xã hội",
+"Tổ hợp những đặc điểm, thuộc tính tâm lý của cá nhân, biểu hiện bản sắc và giá trị xã hội của con người",
+"Hệ thống những phẩm giá xã hội của cá nhân",
+"Tổ hợp những đặc điểm, thuộc tính tâm lý của cá nhân, quy định hành vi xã hội và giá trị xã hội của cá nhân đó"
+],
+"a": 3,
+"e": "Cụm “quy định hành vi xã hội và giá trị xã hội” là của Nguyễn Xuân Thức. “Bản sắc và giá trị xã hội” là Nguyễn Quang Uẩn; “hệ thống thái độ” là Phạm Minh Hạc; “phẩm giá xã hội” là Nguyễn Ngọc Bích.",
+"c": 2
+},
+{
+"n": 89,
+"s": "“Độ phù hợp càng cao nhân cách càng lớn” là quan niệm của:",
+"o": [
+"Hồ Chí Minh",
+"Phạm Minh Hạc và cộng sự",
+"Kendra Cherry",
+"Nguyễn Xuân Thức"
+],
+"a": 1,
+"e": "Phạm Minh Hạc coi nhân cách là hệ thống thái độ, đo bằng độ phù hợp với thang giá trị của cộng đồng.",
+"c": 2
+},
+{
+"n": 90,
+"s": "Theo Chủ tịch Hồ Chí Minh, nhân cách là con người:",
+"o": [
+"Có năng lực trí tuệ cao",
+"Tự hiện thực hóa",
+"Có cái tôi mạnh",
+"Đầy đủ Đức và Tài"
+],
+"a": 3,
+"e": "Sách trích quan niệm của Hồ Chí Minh: nhân cách gắn với con người đầy đủ Đức và Tài.",
+"c": 2
+},
+{
+"n": 91,
+"s": "Theo giáo trình, nhận định nào ĐÚNG?",
+"o": [
+"Con người sinh ra chưa có nhân cách; khi chết chỉ còn lại các giá trị của nhân cách",
+"Con người sinh ra đã có nhân cách",
+"Nhân cách được di truyền từ cha mẹ",
+"Khi chết nhân cách vẫn tồn tại nguyên vẹn"
+],
+"a": 0,
+"e": "Sách khẳng định con người sinh ra chưa có nhân cách và khi qua đời cũng không còn nhân cách, chỉ còn giá trị của nó.",
+"c": 2
+},
+{
+"n": 92,
+"s": "Bốn đặc điểm của nhân cách theo giáo trình là:",
+"o": [
+"Tính xã hội, tính lịch sử, tính giai cấp, tính dân tộc",
+"Tính ổn định, tính thống nhất, tính tích cực, tính giao lưu",
+"Tính ổn định, tính bất biến, tính giao lưu, tính cá biệt",
+"Tính bẩm sinh, tính ổn định, tính thống nhất, tính tích cực"
+],
+"a": 1,
+"e": "Nhớ “Ổn – Thống – Tích – Giao”. Nhân cách không bẩm sinh, không bất biến.",
+"c": 2
+},
+{
+"n": 93,
+"s": "Đặc điểm của nhân cách giúp ta dự đoán trước hành vi của một người trong những tình huống quen thuộc là:",
+"o": [
+"Tính giao lưu",
+"Tính thống nhất",
+"Tính ổn định",
+"Tính tích cực"
+],
+"a": 2,
+"e": "Vì các thuộc tính đã hình thành lâu dài, khó thay đổi nên ta đoán được người đó sẽ phản ứng thế nào.",
+"c": 2
+},
+{
+"n": 94,
+"s": "Một người hiền lành cả đời bỗng vi phạm pháp luật lúc cuối đời. Theo giáo trình, trường hợp này:",
+"o": [
+"Chứng minh nhân cách không ổn định",
+"Là bằng chứng nhân cách do di truyền",
+"Không phủ nhận tính ổn định, vì là hậu quả của dồn nén âm ỉ bên trong",
+"Chứng minh nhân cách bất biến"
+],
+"a": 2,
+"e": "Sách giải thích người đó vốn che giấu con người thật để phù hợp chuẩn mực; đến lúc nào đó con người thật bộc lộ, nên vẫn là tính ổn định.",
+"c": 2
+},
+{
+"n": 95,
+"s": "Tính thống nhất của nhân cách thể hiện ở sự phù hợp giữa ba cấp độ:",
+"o": [
+"Nhân cách cá nhân, liên nhân cách, siêu nhân cách",
+"Ý thức, tiền ý thức, vô thức",
+"Sinh học, tâm lý, xã hội",
+"Cái ấy, cái tôi, cái siêu tôi"
+],
+"a": 0,
+"e": "Ba cấp độ này được trình bày trong mục tính thống nhất.",
+"c": 2
+},
+{
+"n": 96,
+"s": "Theo giáo trình, trước khoảng bao nhiêu tuổi nhân cách chưa tìm được sự ổn định và thống nhất tương đối?",
+"o": [
+"Khoảng 3 tuổi",
+"Khoảng 12 tuổi",
+"Khoảng 40 tuổi",
+"Khoảng 18 tuổi"
+],
+"a": 3,
+"e": "Giai đoạn hình thành và phát triển kéo dài đến khi cấu tạo sinh học gần trọn vẹn (khoảng 18 tuổi).",
+"c": 2
+},
+{
+"n": 97,
+"s": "“Nhân cách không tự nhiên sinh ra, được hình thành do tính tích cực hoạt động và giao lưu của cá nhân, thể hiện xu hướng vươn lên, hoàn thiện.” Đây là đặc điểm:",
+"o": [
+"Tính giao lưu",
+"Tính tích cực",
+"Tính thống nhất",
+"Tính ổn định"
+],
+"a": 1,
+"e": "Tính tích cực là xu hướng hoàn thiện của nhân cách.",
+"c": 2
+},
+{
+"n": 98,
+"s": "Trẻ bị bỏ rơi trong rừng, lớn lên cùng bầy thú, không có nhân cách người. Ví dụ này minh họa cho:",
+"o": [
+"Tính ổn định",
+"Tính thống nhất",
+"Vai trò của di truyền",
+"Tính giao lưu của nhân cách"
+],
+"a": 3,
+"e": "Không có giao lưu với con người thì không hình thành nhân cách. Ví dụ này cũng được dùng khi nói về vai trò của giao tiếp.",
+"c": 2
+},
+{
+"n": 99,
+"s": "Theo Leonchiev, cấu trúc nhân cách là:",
+"o": [
+"Tổ hợp 16 yếu tố",
+"Bốn thành tố xu hướng, năng lực, phong cách, cái tôi",
+"Ba khối cái ấy, cái tôi, cái siêu tôi",
+"Cấu tạo tâm lý tương đối bền vững của các động cơ tạo ý được sắp xếp thứ bậc"
+],
+"a": 3,
+"e": "Bốn thành tố xu hướng, năng lực, phong cách, cái tôi là của Lê Khanh.",
+"c": 2
+},
+{
+"n": 100,
+"s": "Giáo trình đồng ý với quan điểm của tác giả nào về cấu trúc nhân cách gồm xu hướng, năng lực, phong cách, cái tôi?",
+"o": [
+"Nguyễn Xuân Thức",
+"Phạm Minh Hạc",
+"Lê Khanh",
+"K.K. Platonov"
+],
+"a": 2,
+"e": "Sách viết: “chúng tôi đồng ý với quan điểm của tác giả Lê Khanh”.",
+"c": 2
+},
+{
+"n": 101,
+"s": "Thành tố nào trong cấu trúc nhân cách (theo Lê Khanh) gồm nhu cầu, hứng thú, thế giới quan, niềm tin, lý tưởng?",
+"o": [
+"Xu hướng",
+"Phong cách",
+"Cái tôi",
+"Năng lực"
+],
+"a": 0,
+"e": "Xu hướng là các xung lực tâm lý định hướng thái độ và tính tích cực của nhân cách.",
+"c": 2
+},
+{
+"n": 102,
+"s": "Theo Lê Khanh, phong cách của nhân cách được hợp thành bởi:",
+"o": [
+"Nhu cầu và hứng thú",
+"Tính cách và khí chất",
+"Năng lực và tài năng",
+"Ý thức và tự ý thức"
+],
+"a": 1,
+"e": "Phong cách thể hiện tính ổn định của nhân cách, giúp dự đoán cách người đó bộc lộ.",
+"c": 2
+},
+{
+"n": 103,
+"s": "Thành tố có vai trò điều khiển các thuộc tính tâm lý, tự kiểm tra và sửa chữa hành vi là:",
+"o": [
+"Cái tôi (tự ý thức)",
+"Xu hướng",
+"Phong cách",
+"Năng lực"
+],
+"a": 0,
+"e": "Cái tôi là phần tự ý thức của nhân cách.",
+"c": 2
+},
+{
+"n": 104,
+"s": "Theo Lê Khanh, năng lực của nhân cách được bộc lộ:",
+"o": [
+"Trước xu hướng",
+"Cùng lúc với khí chất",
+"Sau xu hướng, vì năng lực giúp hiện thực hóa xu hướng",
+"Chỉ khi trưởng thành"
+],
+"a": 2,
+"e": "Xu hướng định hướng trước, năng lực đảm bảo thực hiện được nên bộc lộ sau.",
+"c": 2
+},
+{
+"n": 105,
+"s": "Ba mặt cơ bản trong cấu trúc nhân cách được giáo trình đi sâu là:",
+"o": [
+"Nhận thức; tình cảm; ý chí",
+"Khí chất; tính cách; năng lực",
+"Nhu cầu; động cơ; cái tôi – tự ý thức",
+"Xu hướng; năng lực; tính cách"
+],
+"a": 2,
+"e": "Sách nói chỉ giới thiệu các mặt cơ bản: nhu cầu, động cơ và cái tôi – tự ý thức.",
+"c": 2
+},
+{
+"n": 106,
+"s": "Theo Tâm lý học hoạt động, nguồn gốc của nhu cầu là:",
+"o": [
+"Di truyền",
+"Vô thức",
+"Hoạt động",
+"Bản năng"
+],
+"a": 2,
+"e": "Nhu cầu xuất phát từ trạng thái thiếu thốn, nhưng theo Tâm lý học hoạt động thì hoạt động sinh ra nhu cầu mới.",
+"c": 2
+},
+{
+"n": 107,
+"s": "Theo Rubinstein, các bậc phát triển của nhu cầu là:",
+"o": [
+"Ý định → ý muốn → ý hướng",
+"Thiếu hụt → phát triển → tự thể hiện",
+"Nhu cầu → động cơ → mục đích",
+"Ý hướng → ý muốn → ý định"
+],
+"a": 3,
+"e": "Đầu tiên chỉ mơ hồ (ý hướng), rồi rõ đối tượng (ý muốn), rồi có kế hoạch thực hiện (ý định).",
+"c": 2
+},
+{
+"n": 108,
+"s": "Phân biệt nhu cầu và động cơ theo giáo trình:",
+"o": [
+"Nhu cầu là ý thức, động cơ là vô thức",
+"Động cơ là nguồn gốc, nhu cầu là mục đích",
+"Nhu cầu là nguồn gốc của tính tích cực; động cơ là mục đích (đối tượng) của hoạt động",
+"Nhu cầu và động cơ là một"
+],
+"a": 2,
+"e": "Ví dụ cái bánh: đói là nhu cầu, cái bánh là động cơ.",
+"c": 2
+},
+{
+"n": 109,
+"s": "Ba thành phần của động cơ là:",
+"o": [
+"Cái ấy, cái tôi, siêu tôi",
+"Nhận thức, xúc cảm, ý chí",
+"Xu hướng, năng lực, phong cách",
+"Sinh lý, an toàn, tôn trọng"
+],
+"a": 1,
+"e": "Động cơ có thành phần nhận thức (biết mình muốn gì), xúc cảm (thích, ghét), ý chí (quyết tâm).",
+"c": 2
+},
+{
+"n": 110,
+"s": "Cơ chế hình thành và phát triển nhân cách theo giáo trình là:",
+"o": [
+"Thỏa mãn bản năng tính dục",
+"Hình thành phản xạ có điều kiện",
+"Lĩnh hội kinh nghiệm văn hóa – xã hội – lịch sử thông qua hoạt động của cá nhân",
+"Sự chín muồi của các gen di truyền"
+],
+"a": 2,
+"e": "Sách lấy ví dụ tiếng khóc của trẻ dần trở thành phương tiện giao tiếp xã hội.",
+"c": 2
+},
+{
+"n": 111,
+"s": "Tiêu chí đánh giá sự hình thành nhân cách là:",
+"o": [
+"Trẻ biết đọc chữ",
+"Trẻ biết đi",
+"Sự xuất hiện ý thức bản ngã (cái tôi), khoảng 2–3 tuổi",
+"Trẻ đến tuổi dậy thì"
+],
+"a": 2,
+"e": "Khi trẻ ý thức được mình là ai, phân biệt mình với người khác thì nhân cách bắt đầu hình thành.",
+"c": 2
+},
+{
+"n": 112,
+"s": "Theo giáo trình, ý thức và tự ý thức hình thành qua:",
+"o": [
+"Hành động với đồ vật, vui chơi và tương tác",
+"Di truyền và bẩm sinh",
+"Phản xạ không điều kiện",
+"Học thuộc lòng"
+],
+"a": 0,
+"e": "Đây là ba con đường được nêu trong mục tiêu chí hình thành.",
+"c": 2
+},
+{
+"n": 113,
+"s": "Tiêu chí đánh giá sự phát triển nhân cách là đến tuổi vị thành niên (15–16), cá nhân:",
+"o": [
+"Có việc làm ổn định",
+"Lập gia đình",
+"Làm chủ được tự nhiên, xã hội và bản thân",
+"Đạt điểm cao trong trắc nghiệm trí tuệ"
+],
+"a": 2,
+"e": "Đây là tiêu chí phát triển theo sách.",
+"c": 2
+},
+{
+"n": 114,
+"s": "Giai đoạn hình thành nhân cách theo giáo trình là:",
+"o": [
+"19–40 tuổi",
+"1–3 tuổi",
+"0–1 tuổi",
+"4–18 tuổi"
+],
+"a": 1,
+"e": "Bốn giai đoạn: hình thành 1–3 (phần tổng kết ghi 2–3), phát triển 4–18, ổn định 19–40, cải tổ sau 40.",
+"c": 2
+},
+{
+"n": 115,
+"s": "Dấu hiệu nổi bật nhất đánh dấu sự hình thành nhân cách ở trẻ là:",
+"o": [
+"Cai sữa",
+"Khủng hoảng tuổi lên ba",
+"Khủng hoảng giữa đời",
+"Khủng hoảng tuổi dậy thì"
+],
+"a": 1,
+"e": "Trẻ muốn tách mình khỏi người khác, muốn độc lập, nên người lớn thấy trẻ “bướng bỉnh, ích kỷ”.",
+"c": 2
+},
+{
+"n": 116,
+"s": "Giai đoạn phát triển nhân cách theo giáo trình kéo dài từ:",
+"o": [
+"19 đến 40 tuổi",
+"Sau 40 tuổi",
+"4 đến 18 tuổi",
+"1 đến 3 tuổi"
+],
+"a": 2,
+"e": "Giai đoạn này chịu tác động của môi trường, giáo dục (gia đình, nhà trường) và tính tích cực hoạt động.",
+"c": 2
+},
+{
+"n": 117,
+"s": "Giai đoạn nhân cách ổn định theo giáo trình là:",
+"o": [
+"15–16 tuổi",
+"Sau 40 tuổi",
+"19–40 tuổi",
+"4–18 tuổi"
+],
+"a": 2,
+"e": "Sau 19 tuổi bản sắc cái tôi rõ nét, người trẻ chấp nhận bản thân.",
+"c": 2
+},
+{
+"n": 118,
+"s": "Giai đoạn sau 40 tuổi được giáo trình gọi là:",
+"o": [
+"Giai đoạn hình thành lần hai",
+"Giai đoạn suy thoái nhân cách",
+"Giai đoạn tiềm tàng",
+"Giai đoạn cải tổ nhân cách"
+],
+"a": 3,
+"e": "Đây là đỉnh cao cuộc đời nhưng cũng có khủng hoảng mới, con người muốn cải biến cái tôi.",
+"c": 2
+},
+{
+"n": 119,
+"s": "Các giai đoạn phát triển nhân cách trong giáo trình được chia dựa trên:",
+"o": [
+"Hoạt động chủ đạo của mỗi lứa tuổi",
+"Các bậc nhu cầu",
+"Sự phát triển tâm lý – tính dục",
+"Sự hình thành và phát triển của ý thức và tự ý thức (cái tôi)"
+],
+"a": 3,
+"e": "Sách nói rõ chia giai đoạn trên phương diện sự hình thành và phát triển cái “tôi”.",
+"c": 2
+},
+{
+"n": 120,
+"s": "Theo giáo trình, yếu tố sinh học (di truyền) có vai trò:",
+"o": [
+"Không có vai trò",
+"Chủ đạo",
+"Quyết định",
+"Tiền đề"
+],
+"a": 3,
+"e": "Di truyền là tiền đề vật chất, không quyết định nhân cách.",
+"c": 2
+},
+{
+"n": 121,
+"s": "Theo giáo trình, giáo dục có vai trò:",
+"o": [
+"Không đáng kể",
+"Thay thế hoạt động",
+"Tiền đề",
+"Chủ đạo"
+],
+"a": 3,
+"e": "Giáo dục định hướng, đẩy nhanh, khơi gợi tiềm năng, bù đắp khuyết tật, giáo dục lại.",
+"c": 2
+},
+{
+"n": 122,
+"s": "Theo giáo trình, yếu tố có vai trò quyết định trực tiếp đến sự hình thành và phát triển nhân cách là:",
+"o": [
+"Di truyền",
+"Môi trường tự nhiên",
+"Kiểu thần kinh",
+"Hoạt động của cá nhân"
+],
+"a": 3,
+"e": "Nhân cách hình thành và bộc lộ qua hoạt động; hoạt động chủ đạo tạo ra cấu tạo tâm lý mới. Giao tiếp cũng được sách gọi là yếu tố quyết định.",
+"c": 2
+},
+{
+"n": 123,
+"s": "Một trẻ khiếm thị được dạy đọc chữ nổi để học tập như bạn bè. Đây là vai trò nào của giáo dục?",
+"o": [
+"Đẩy nhanh sự phát triển",
+"Định hướng",
+"Giáo dục lại",
+"Bù đắp khuyết tật"
+],
+"a": 3,
+"e": "Giáo dục giúp bù đắp những thiếu hụt do bẩm sinh hoặc bệnh tật.",
+"c": 2
+},
+{
+"n": 124,
+"s": "Kỹ năng sống theo giáo trình là:",
+"o": [
+"Khả năng ghi nhớ kiến thức",
+"Khả năng làm bài trắc nghiệm",
+"Khả năng giao tiếp bằng ngoại ngữ",
+"Khả năng chuyển dịch kiến thức, thái độ, giá trị thành hành động thực tế tích cực"
+],
+"a": 3,
+"e": "Sách nhấn mạnh giáo dục định hướng giá trị trước rồi mới giáo dục kỹ năng sống.",
+"c": 2
+},
+{
+"n": 125,
+"s": "Theo giáo trình, ngôn ngữ trong giao tiếp được xem là:",
+"o": [
+"Phản xạ không điều kiện",
+"Hệ thống tín hiệu thứ nhất",
+"Công cụ lao động",
+"Hệ thống tín hiệu thứ hai"
+],
+"a": 3,
+"e": "Ngôn ngữ là hệ thống tín hiệu thứ hai giúp con người lĩnh hội kinh nghiệm xã hội.",
+"c": 2
+},
+{
+"n": 126,
+"s": "Theo giáo trình, nhân cách phát triển theo hai hướng là:",
+"o": [
+"Cá nhân và xã hội",
+"Ý thức và vô thức",
+"Hướng nội và hướng ngoại",
+"Hướng tích cực và hướng bệnh lý"
+],
+"a": 3,
+"e": "Hướng tích cực phù hợp giá trị xã hội; hướng bệnh lý không phù hợp giá trị xã hội.",
+"c": 3
+},
+{
+"n": 127,
+"s": "Tiêu chí nào KHÔNG thuộc 5 tiêu chí đánh giá nhân cách bình thường theo giáo trình?",
+"o": [
+"Sự tận tâm",
+"Chỉ số trí tuệ cao",
+"Tính dễ hợp",
+"Tính sẵn sàng trải nghiệm"
+],
+"a": 1,
+"e": "Năm tiêu chí: sẵn sàng trải nghiệm, tận tâm, hướng ngoại, dễ hợp, nhiễu tâm. Trí tuệ không nằm trong danh sách.",
+"c": 3
+},
+{
+"n": 128,
+"s": "Theo giáo trình, “tính dễ hợp” về bản chất là:",
+"o": [
+"Tính phục tùng người khác",
+"Tính cả tin",
+"Tính linh hoạt, dễ thích nghi của nhân cách",
+"Tính hướng ngoại"
+],
+"a": 2,
+"e": "Nếu thiếu tính dễ hợp, nhân cách khó tham gia vào các hoạt động và giao tiếp khác nhau.",
+"c": 3
+},
+{
+"n": 129,
+"s": "Theo giáo trình, một nhân cách bình thường là nhân cách:",
+"o": [
+"Phủ nhận mọi vấn đề tâm lý của mình",
+"Hoàn toàn không có nhiễu tâm",
+"Không bao giờ lo lắng",
+"Có nhiễu tâm, nhận thức được và có nhu cầu giải quyết nó"
+],
+"a": 3,
+"e": "Không nhận ra hoặc phủ nhận vấn đề tâm lý của mình mới là dấu hiệu bệnh lý.",
+"c": 3
+},
+{
+"n": 130,
+"s": "Theo DSM-5, tiêu chí nào thuộc chẩn đoán rối loạn nhân cách?",
+"o": [
+"Mẫu hình ổn định, lâu dài, khởi đầu trước khi trưởng thành",
+"Xuất hiện đột ngột sau 40 tuổi",
+"Chỉ xảy ra trong một tình huống",
+"Do dùng thuốc gây ra"
+],
+"a": 0,
+"e": "Các tiêu chí: sai lệch so với chuẩn văn hóa; không linh hoạt và lan tỏa; gây đau khổ, suy giảm chức năng; ổn định, lâu dài, khởi đầu trước trưởng thành; không do dùng thuốc.",
+"c": 3
+},
+{
+"n": 131,
+"s": "Ví dụ nào được giáo trình nêu để minh họa sự bất đồng trong chẩn đoán rối loạn nhân cách?",
+"o": [
+"ICD-10 không trình bày rối loạn nhân cách ranh giới, dạng phân lập",
+"MMPI không có thang trầm cảm",
+"NEO-PI-R không đo hướng ngoại",
+"DSM-5 không có nhóm rối loạn lo âu"
+],
+"a": 0,
+"e": "Đây là một trong bốn khó khăn khi chẩn đoán được sách liệt kê.",
+"c": 3
+},
+{
+"n": 132,
+"s": "Định nghĩa rối loạn nhân cách theo giáo trình là:",
+"o": [
+"Các đặc điểm nhân cách không linh hoạt, kém thích nghi một cách lâu bền, gây yếu kém chức năng hoặc làm cá nhân đau khổ",
+"Mọi hành vi khác người",
+"Những thay đổi cảm xúc nhất thời do căng thẳng",
+"Bệnh do nhiễm trùng hệ thần kinh"
+],
+"a": 0,
+"e": "Ba từ khóa: không linh hoạt, kém thích nghi lâu bền, gây suy giảm chức năng hoặc đau khổ.",
+"c": 3
+},
+{
+"n": 133,
+"s": "Người có rối loạn nhân cách thường:",
+"o": [
+"Không bao giờ gặp khó khăn trong quan hệ",
+"Cho rằng suy nghĩ của mình là bình thường nên hay đổ lỗi cho người khác",
+"Chỉ có triệu chứng thể chất",
+"Luôn tự nhận mình có bệnh và đi chữa"
+],
+"a": 1,
+"e": "Sách nêu đặc điểm này ngay sau định nghĩa.",
+"c": 3
+},
+{
+"n": 134,
+"s": "Chất dẫn truyền thần kinh phổ biến nhất, mức thấp liên quan đến bệnh Alzheimer là:",
+"o": [
+"GABA",
+"Acetylcholine",
+"Serotonin",
+"Dopamine"
+],
+"a": 1,
+"e": "Acetylcholine liên quan cơ, chú ý và trí nhớ; mức thấp liên quan Alzheimer.",
+"c": 3
+},
+{
+"n": 135,
+"s": "Tăng dopamine được giáo trình cho là liên quan đến:",
+"o": [
+"Giảm đau",
+"Tâm thần phân liệt",
+"Alzheimer",
+"Gây ngủ"
+],
+"a": 1,
+"e": "Dopamine tham gia kiểm soát cơ bắp và ảo giác.",
+"c": 3
+},
+{
+"n": 136,
+"s": "Chất dẫn truyền hoạt động chống lại norepinephrine, ức chế hoạt động và gây ngủ, liên quan rối loạn lo âu là:",
+"o": [
+"Acetylcholine",
+"Endorphins",
+"Serotonin",
+"Dopamine"
+],
+"a": 2,
+"e": "Endorphins thì ngăn chặn đau.",
+"c": 3
+},
+{
+"n": 137,
+"s": "Chất có tác dụng ức chế sự lan rộng các chất dẫn truyền thần kinh xấu, đặc biệt là dopamine, là:",
+"o": [
+"GABA",
+"Norepinephrine",
+"Acetylcholine",
+"Endorphins"
+],
+"a": 0,
+"e": "GABA phân phối rộng trong não, có tác dụng ức chế.",
+"c": 3
+},
+{
+"n": 138,
+"s": "Phần não được giáo trình gọi là “trạm tiếp sức”, truyền xung thần kinh xuyên suốt não là:",
+"o": [
+"Thalamus",
+"Hypothalamus",
+"Bán cầu não trái",
+"Hệ limbic"
+],
+"a": 0,
+"e": "Hypothalamus điều chỉnh xung năng cơ thể; hệ limbic liên quan cảm xúc, động cơ; bán cầu trái kiểm soát ngôn ngữ.",
+"c": 3
+},
+{
+"n": 139,
+"s": "Theo Marsha Linehan, nguyên nhân cơ bản nhất của rối loạn nhân cách là:",
+"o": [
+"Môi trường sống không lành mạnh",
+"Mất cân bằng dopamine",
+"Di truyền",
+"Suy nghĩ tự động lệch chuẩn"
+],
+"a": 0,
+"e": "Linehan, người thừa nhận mình từng bị rối loạn nhân cách, thuộc mô hình môi trường sống.",
+"c": 3
+},
+{
+"n": 140,
+"s": "Người mẹ phạt con ngồi “khoảng lặng”, người bố lại cho con ra và dỗ dành. Theo Linehan, đây là biểu hiện của:",
+"o": [
+"Lạm dụng thể chất",
+"Suy nghĩ tự động",
+"Củng cố dương tính đúng cách",
+"Gia đình mất hiệu lực do giáo dục không thống nhất"
+],
+"a": 3,
+"e": "Sự không thống nhất lặp đi lặp lại khiến trẻ không còn coi gia đình là điểm tựa.",
+"c": 3
+},
+{
+"n": 141,
+"s": "Theo mô hình nhận thức, gốc rễ của cảm xúc và hành vi rối loạn là:",
+"o": [
+"Kiểu thần kinh yếu",
+"Thiếu chất dẫn truyền thần kinh",
+"Những suy nghĩ tự động lệch chuẩn",
+"Gia đình mất hiệu lực"
+],
+"a": 2,
+"e": "Tình huống kích hoạt suy nghĩ tự động, từ đó sinh cảm xúc và hành vi. Suy nghĩ tự động bắt nguồn từ niềm tin hình thành thơ ấu.",
+"c": 3
+},
+{
+"n": 142,
+"s": "Đứa trẻ làm vỡ cốc nước khi mời bố, bị mắng là “vụng về”, lâu dần tin mình vụng về và chỉ nhìn mặt tiêu cực. Ví dụ này thuộc mô hình:",
+"o": [
+"Nhận thức",
+"Môi trường sống của Linehan",
+"Phân tâm",
+"Sinh lý"
+],
+"a": 0,
+"e": "Ví dụ “nhìn vào phần cốc bị vỡ” được sách dùng trong mô hình nhận thức.",
+"c": 3
+},
+{
+"n": 143,
+"s": "Giáo trình phân loại các rối loạn nhân cách theo:",
+"o": [
+"Cách phân loại của Freud",
+"ICD-10 của WHO",
+"MMPI",
+"DSM-5 của Hiệp hội Tâm thần Mỹ"
+],
+"a": 3,
+"e": "Sách nêu cả ICD-10 và DSM-5 là hai bộ chính thống, nhưng chọn DSM-5 để phân loại.",
+"c": 3
+},
+{
+"n": 144,
+"s": "Rối loạn nhân cách đặc trưng, phổ biến nhất của nhóm “hành vi kỳ quặc, dị thường” là:",
+"o": [
+"Rối loạn nhân cách ái kỷ",
+"Rối loạn nhân cách ranh giới",
+"Rối loạn nhân cách né tránh",
+"Rối loạn nhân cách hoang tưởng"
+],
+"a": 3,
+"e": "Nhóm này có hoang tưởng, không hứng thú, kì dị; sách tập trung vào hoang tưởng (4,4% ở Mỹ).",
+"c": 3
+},
+{
+"n": 145,
+"s": "Một người luôn nghi ngờ đồng nghiệp chơi xấu, nghi vợ ngoại tình dù không có bằng chứng, coi lời khen là chê bai. Đây là:",
+"o": [
+"Rối loạn nhân cách hoang tưởng",
+"Rối loạn nhân cách ám ảnh cưỡng bức",
+"Rối loạn nhân cách phân ly",
+"Rối loạn nhân cách phụ thuộc"
+],
+"a": 0,
+"e": "Đa nghi vô cớ, khó tin người, giữ hận thù là các dấu hiệu của hoang tưởng. Cảm xúc chính là lo lắng, nghi ngờ, tức giận.",
+"c": 3
+},
+{
+"n": 146,
+"s": "Chẩn đoán rối loạn nhân cách hoang tưởng cần có ít nhất:",
+"o": [
+"2 triệu chứng",
+"8 triệu chứng",
+"5 triệu chứng",
+"4 triệu chứng"
+],
+"a": 3,
+"e": "Hoang tưởng ≥ 4, né tránh ≥ 4, ám ảnh cưỡng bức ≥ 4, phụ thuộc ≥ 5, ranh giới ≥ 5, chống đối xã hội ≥ 3.",
+"c": 3
+},
+{
+"n": 147,
+"s": "Nhóm “lo âu, sợ hãi” gồm các rối loạn nhân cách:",
+"o": [
+"Hoang tưởng, kì dị, không hứng thú",
+"Né tránh, phụ thuộc, ám ảnh cưỡng bức",
+"Chống đối xã hội, ranh giới, phân ly, ái kỷ",
+"Ranh giới, né tránh, ái kỷ"
+],
+"a": 1,
+"e": "Nhóm kỳ quặc gồm hoang tưởng, không hứng thú, kì dị; nhóm kịch tính gồm chống đối xã hội, ranh giới, phân ly, ái kỷ.",
+"c": 3
+},
+{
+"n": 148,
+"s": "Một sinh viên rất muốn có bạn nhưng vì sợ bị chê, bị từ chối nên tránh mọi hoạt động tập thể, tự cho mình kém hấp dẫn. Đây là:",
+"o": [
+"Rối loạn nhân cách không hứng thú",
+"Rối loạn nhân cách ái kỷ",
+"Rối loạn nhân cách chống đối xã hội",
+"Rối loạn nhân cách né tránh"
+],
+"a": 3,
+"e": "Bản chất của né tránh là muốn được yêu thích nhưng sợ bị từ chối. Đây là phổ tiếp diễn với ám sợ xã hội.",
+"c": 3
+},
+{
+"n": 149,
+"s": "Theo DSM-5, tỉ lệ rối loạn nhân cách né tránh trong dân số là:",
+"o": [
+"4,4%",
+"2,4%",
+"5,6%",
+"10%"
+],
+"a": 1,
+"e": "4,4% là hoang tưởng ở Mỹ; 5,6% là ranh giới; 10% là tỉ lệ né tránh trong bệnh nhân tâm thần ngoại trú.",
+"c": 3
+},
+{
+"n": 150,
+"s": "“Tôi vốn không có năng lực nên không ứng phó được” và “Tôi cần ai đó chăm sóc tôi” là hai giả định của:",
+"o": [
+"Rối loạn nhân cách ranh giới",
+"Rối loạn nhân cách phụ thuộc",
+"Rối loạn nhân cách né tránh",
+"Rối loạn nhân cách ái kỷ"
+],
+"a": 1,
+"e": "Người phụ thuộc khó tự ra quyết định, khó phản đối người khác vì sợ mất hỗ trợ, chia tay là nhanh chóng tìm người mới để dựa.",
+"c": 3
+},
+{
+"n": 151,
+"s": "Đặc điểm nào thuộc rối loạn nhân cách ám ảnh cưỡng bức?",
+"o": [
+"Cần được ngưỡng mộ",
+"Đa nghi vô cớ",
+"Cầu toàn, quá chú ý chi tiết, cứng nhắc, không hào phóng về tiền",
+"Cảm xúc thay đổi đột ngột, thấy trống rỗng"
+],
+"a": 2,
+"e": "Người này còn quá chú tâm công việc, bỏ giải trí, không vứt bỏ đồ đã hết giá trị.",
+"c": 3
+},
+{
+"n": 152,
+"s": "Điểm phân biệt rối loạn nhân cách ám ảnh cưỡng bức với rối loạn ám ảnh cưỡng bức là:",
+"o": [
+"Người rối loạn ám ảnh cưỡng bức làm nghi thức vui vẻ",
+"Hai loại hoàn toàn giống nhau",
+"Người rối loạn nhân cách làm hành vi nghi thức một cách tự nguyện, vui vẻ; người rối loạn ám ảnh cưỡng bức buộc phải làm để giảm lo âu",
+"Rối loạn nhân cách chỉ là triệu chứng nhất thời"
+],
+"a": 2,
+"e": "Rối loạn nhân cách liên quan đến nét ổn định; rối loạn ám ảnh cưỡng bức là triệu chứng gây khó chịu.",
+"c": 3
+},
+{
+"n": 153,
+"s": "Nhóm “hành vi kịch tính” gồm:",
+"o": [
+"Hoang tưởng, không hứng thú, kì dị",
+"Né tránh, phụ thuộc, ám ảnh cưỡng bức",
+"Chống đối xã hội, ranh giới, phân ly, ái kỷ",
+"Trầm cảm, lo âu, hưng cảm"
+],
+"a": 2,
+"e": "Bốn rối loạn của nhóm kịch tính theo sách.",
+"c": 3
+},
+{
+"n": 154,
+"s": "Người thường xuyên nói dối, lừa đảo, vi phạm pháp luật, hung hăng và không ân hận trước mất mát của người khác có thể mắc:",
+"o": [
+"Rối loạn nhân cách hoang tưởng",
+"Rối loạn nhân cách chống đối xã hội",
+"Rối loạn nhân cách né tránh",
+"Rối loạn nhân cách ái kỷ"
+],
+"a": 1,
+"e": "Dấu hiệu sớm là rối loạn hành vi thời thơ ấu; chẩn đoán cần 3 biểu hiện trở lên.",
+"c": 3
+},
+{
+"n": 155,
+"s": "Khoảng bao nhiêu phần trăm người mắc rối loạn nhân cách ranh giới có ý nghĩ tự sát?",
+"o": [
+"4–9%",
+"24%",
+"5,6%",
+"70%"
+],
+"a": 3,
+"e": "5,6% người Mỹ mắc ranh giới; 70% có ý nghĩ tự sát; 4–9% đã tự sát.",
+"c": 3
+},
+{
+"n": 156,
+"s": "Cảm xúc thay đổi đột ngột, luôn thấy trống rỗng, cố gắng điên cuồng để không bị bỏ rơi, quan hệ “tuyệt vời hoặc tồi tệ”. Đây là:",
+"o": [
+"Rối loạn nhân cách ranh giới",
+"Rối loạn nhân cách phân ly",
+"Rối loạn nhân cách phụ thuộc",
+"Rối loạn nhân cách kì dị"
+],
+"a": 0,
+"e": "Ranh giới cần 5 biểu hiện trở lên và phải phân biệt với tâm thần phân liệt.",
+"c": 3
+},
+{
+"n": 157,
+"s": "Rối loạn nhân cách ranh giới khác tâm thần phân liệt ở chỗ:",
+"o": [
+"Không bao giờ có ý nghĩ tự sát",
+"Chỉ gặp ở trẻ em",
+"Có ảo giác kéo dài",
+"Không có biểu hiện loạn thần đủ dài, không rối loạn tư duy"
+],
+"a": 3,
+"e": "Đây là lưu ý chẩn đoán phân biệt trong sách.",
+"c": 3
+},
+{
+"n": 158,
+"s": "Người thể hiện cảm xúc cường điệu, kịch tính để thu hút chú ý, quyến rũ, hay than phiền bệnh cơ thể, nói nhiều nhưng không có nội dung. Theo giáo trình đây là:",
+"o": [
+"Rối loạn nhân cách phân ly",
+"Rối loạn nhân cách ái kỷ",
+"Rối loạn nhân cách né tránh",
+"Rối loạn nhân cách hoang tưởng"
+],
+"a": 0,
+"e": "Sách gọi loại này là “phân ly” (mã 301.50, F60.4), thuộc nhóm kịch tính.",
+"c": 3
+},
+{
+"n": 159,
+"s": "Người tự cho mình vĩ đại, đòi mọi người ngưỡng mộ, thiếu đồng cảm, khó chấp nhận phê phán, ngạo mạn. Đây là:",
+"o": [
+"Rối loạn nhân cách phụ thuộc",
+"Rối loạn nhân cách phân ly",
+"Rối loạn nhân cách chống đối xã hội",
+"Rối loạn nhân cách ái kỷ"
+],
+"a": 3,
+"e": "Ái kỷ (301.81, F60.81) còn hay mơ tưởng quyền lực, vinh quang, ghen tị với người khác.",
+"c": 3
+},
+{
+"n": 160,
+"s": "Theo giáo trình, rối loạn nhân cách thường được chẩn đoán:",
+"o": [
+"Muộn, khoảng sau 18 tuổi, dù triệu chứng có thể xuất hiện từ ấu thơ",
+"Chỉ sau 40 tuổi",
+"Chỉ ở tuổi già",
+"Ngay từ khi sinh"
+],
+"a": 0,
+"e": "Vì vậy sách nhấn mạnh cần phát hiện và can thiệp sớm.",
+"c": 3
+},
+{
+"n": 161,
+"s": "Theo giáo trình, đánh giá nhân cách chỉ nên thực hiện nhằm mục đích:",
+"o": [
+"Xếp loại học sinh",
+"Tuyển dụng và sa thải",
+"Nghiên cứu và can thiệp tâm lý",
+"Giải trí"
+],
+"a": 2,
+"e": "Đây là mục tiêu thái độ được nêu ở đầu chương 5.",
+"c": 4
+},
+{
+"n": 162,
+"s": "“Dùng thang đo được chuẩn hóa để thu thập thông tin nhằm phục vụ mục tiêu đánh giá” là khái niệm:",
+"o": [
+"Đo lường",
+"Chẩn đoán",
+"Đánh giá",
+"Trị liệu"
+],
+"a": 0,
+"e": "Đo lường cung cấp nguyên liệu cho đánh giá; chẩn đoán xác định bản chất và nguyên nhân.",
+"c": 4
+},
+{
+"n": 163,
+"s": "Theo nguyên tắc về mục đích, khi chưa xác định được mục đích thì:",
+"o": [
+"Chỉ cần quan sát",
+"Vẫn đánh giá để tìm mục đích",
+"Dùng MMPI cho chắc",
+"Không tiến hành đánh giá nhân cách"
+],
+"a": 3,
+"e": "Vì kết quả đánh giá có thể ảnh hưởng đến chính người được đánh giá; đây là thể hiện quy tắc “tôn trọng thân chủ”.",
+"c": 4
+},
+{
+"n": 164,
+"s": "Mục đích nào KHÔNG được giáo trình liệt kê trong các mục đích đánh giá thông thường?",
+"o": [
+"Đánh giá để xếp hạng thi đua",
+"Đánh giá lượng giá sau tham vấn, trị liệu",
+"Đánh giá sàng lọc",
+"Đánh giá chẩn đoán"
+],
+"a": 0,
+"e": "Bốn mục đích: sàng lọc; chẩn đoán; định hướng tham vấn; lượng giá sau tham vấn, trị liệu.",
+"c": 4
+},
+{
+"n": 165,
+"s": "Theo nguyên tắc diễn giải kết quả, loại điểm cần được diễn giải vì có độ tin cậy là:",
+"o": [
+"Điểm thô",
+"Số câu bỏ trống",
+"Điểm tham chiếu (điểm chuẩn)",
+"Điểm cột C"
+],
+"a": 2,
+"e": "Điểm thô chỉ là kết quả đọc được; phải chuyển sang điểm tham chiếu mới tin cậy và diễn giải.",
+"c": 4
+},
+{
+"n": 166,
+"s": "Nội dung nào thuộc nguyên tắc đạo đức trong đánh giá nhân cách?",
+"o": [
+"Bảo mật, tôn trọng thân chủ, tránh quy gán vấn đề",
+"Công bố kết quả cho mọi người",
+"Đánh giá không cần mục đích",
+"Tự ý chọn công cụ chưa chuẩn hóa"
+],
+"a": 0,
+"e": "Người đánh giá tuân thủ đạo đức nghề tham vấn, trị liệu tâm lý.",
+"c": 4
+},
+{
+"n": 167,
+"s": "Nguồn thông tin được giáo trình coi là quan trọng và đáng tin cậy nhất, là “xương sống” của đánh giá là:",
+"o": [
+"Thông tin từ quan sát",
+"Thông tin tự khai báo của cá nhân",
+"Hồ sơ cá nhân",
+"Thang đo"
+],
+"a": 1,
+"e": "Trừ trường hợp loạn thần, người đánh giá vẫn tôn trọng, tin vào thông tin thân chủ cung cấp.",
+"c": 4
+},
+{
+"n": 168,
+"s": "Theo giáo trình, phương pháp đảm bảo tính khách quan nhất trong nghiên cứu là:",
+"o": [
+"Phỏng vấn",
+"Phiếu điều tra",
+"Quan sát",
+"Tự khai báo"
+],
+"a": 2,
+"e": "Quan sát cho thông tin chân thực trong tình huống thực tế, không khoa trương.",
+"c": 4
+},
+{
+"n": 169,
+"s": "Các kỹ thuật khai thác nguồn thông tin tự khai báo gồm:",
+"o": [
+"Quan sát, ghi hình, ghi âm",
+"Đo sinh lý, chụp não, xét nghiệm",
+"Phỏng vấn, trắc nghiệm, phiếu điều tra",
+"Đọc hồ sơ, đọc thư, đọc nhật ký"
+],
+"a": 2,
+"e": "Ba kỹ thuật này được sách nêu ở mục tự khai báo.",
+"c": 4
+},
+{
+"n": 170,
+"s": "Nguồn thông tin giúp thu thập thông tin theo chiều dài phát triển của khách thể (từ thai nghén, sinh nở đến học tập, thành tích) là:",
+"o": [
+"Hồ sơ cá nhân",
+"Thang đo",
+"Quan sát",
+"Sản phẩm hoạt động"
+],
+"a": 0,
+"e": "Hồ sơ dùng để đối chiếu với thông tin tự khai báo.",
+"c": 4
+},
+{
+"n": 171,
+"s": "Quan sát hoạt động của cá nhân (thời gian, thao tác, sự linh hoạt, thái độ, kết quả) chính là kỹ thuật:",
+"o": [
+"Phân tích hành vi chức năng",
+"Phóng chiếu",
+"Liên tưởng từ",
+"Phân tích giấc mơ"
+],
+"a": 0,
+"e": "Đây là nội dung mục nguồn thông tin từ hoạt động và sản phẩm hoạt động.",
+"c": 4
+},
+{
+"n": 172,
+"s": "Trắc nghiệm nào sau đây là trắc nghiệm phóng chiếu?",
+"o": [
+"EPI của Eysenck",
+"TAT",
+"MMPI",
+"NEO-PI-R"
+],
+"a": 1,
+"e": "Sách nêu trắc nghiệm phóng chiếu: TAT, CAT, chú lợn chân đen. Các phương án khác là trắc nghiệm khách quan dạng bảng hỏi.",
+"c": 4
+},
+{
+"n": 173,
+"s": "Theo giáo trình, trắc nghiệm hiện được chú ý nhiều hơn khi đánh giá nhân cách là:",
+"o": [
+"NEO-PI-R",
+"16PF",
+"TAT",
+"MMPI"
+],
+"a": 0,
+"e": "Câu này lấy từ cuối mục nguồn thông tin từ thang đo.",
+"c": 4
+},
+{
+"n": 174,
+"s": "Năm 1947, Eysenck xác định hai yếu tố nhân cách dựa trên nghiên cứu:",
+"o": [
+"810 người khỏe mạnh",
+"700 quân nhân bị suy nhược thần kinh",
+"300 bức thư",
+"800 bệnh nhân tâm thần"
+],
+"a": 1,
+"e": "Ông rút ra hai yếu tố từ 39 biến số: tính thần kinh và hướng nội – hướng ngoại.",
+"c": 4
+},
+{
+"n": 175,
+"s": "Bảng kiểm nhân cách EPI của Eysenck gồm:",
+"o": [
+"57 câu: 24 câu hướng nội – ngoại, 24 câu ổn định thần kinh, 9 câu kiểm tra độ tin cậy",
+"568 câu",
+"187 câu",
+"60 câu: mỗi mặt 12 câu"
+],
+"a": 0,
+"e": "187 là 16PF bản A/B; 568 là MMPI; 60 câu là NEO-PI-R VN.",
+"c": 4
+},
+{
+"n": 176,
+"s": "Trong EPI, cột C có ý nghĩa gì và ngưỡng chấp nhận là bao nhiêu?",
+"o": [
+"Đo trí tuệ; điểm ≥ 4",
+"Đo hướng ngoại; điểm ≥ 12",
+"Kiểm tra độ tin cậy; điểm ≤ 4 là chấp nhận được",
+"Đo tính ổn định; điểm ≤ 12"
+],
+"a": 2,
+"e": "Cột A đo hướng nội/ngoại, cột B đo ổn định cảm xúc, cột C kiểm tra độ tin cậy.",
+"c": 4
+},
+{
+"n": 177,
+"s": "Trong EPI, cột A đo:",
+"o": [
+"Tính ổn định cảm xúc",
+"Tính tâm thần",
+"Độ tin cậy",
+"Tính hướng nội hay hướng ngoại"
+],
+"a": 3,
+"e": "Nhớ thứ tự A – B – C: hướng nội/ngoại – ổn định – tin cậy.",
+"c": 4
+},
+{
+"n": 178,
+"s": "Eysenck giả thuyết kiểu thần kinh mạnh và yếu của Pavlov gần với:",
+"o": [
+"Kiểu hướng ngoại và hướng nội",
+"Kiểu ổn định và không ổn định",
+"Tâm thần và không tâm thần",
+"Cái tôi mạnh và yếu"
+],
+"a": 0,
+"e": "Thần kinh mạnh ~ hướng ngoại; thần kinh yếu ~ hướng nội.",
+"c": 4
+},
+{
+"n": 179,
+"s": "Theo Eysenck, người hướng nội có đặc điểm sinh lý:",
+"o": [
+"Mạch nhanh hơn, ngưỡng thính giác thấp hơn, hình thành phản xạ có điều kiện nhanh hơn",
+"Trí tuệ thấp hơn",
+"Khó thành lập phản xạ có điều kiện",
+"Mạch chậm, ngưỡng cảm giác cao"
+],
+"a": 0,
+"e": "Các đặc điểm ở phương án sai là của người hướng ngoại.",
+"c": 4
+},
+{
+"n": 180,
+"s": "Mỗi trục trong biểu đồ EPI được chia thành bao nhiêu điểm?",
+"o": [
+"57 điểm",
+"24 điểm",
+"10 điểm",
+"100 điểm"
+],
+"a": 1,
+"e": "Trục hướng nội – hướng ngoại và trục ổn định – không ổn định đều chia 24 điểm, mốc giữa là 12.",
+"c": 4
+},
+{
+"n": 181,
+"s": "Người có điểm EPI rơi vào góc hướng ngoại và ổn định có các đặc điểm:",
+"o": [
+"Nóng nảy, dễ kích động",
+"Ưu tư, bi quan, kín đáo",
+"Thụ động, điềm đạm, dè dặt",
+"Hăng hái, thích nói chuyện, dễ tiếp xúc, có khuynh hướng lãnh đạo"
+],
+"a": 3,
+"e": "Góc này tương ứng khí chất hăng hái. Nóng nảy là hướng ngoại không ổn định; ưu tư là hướng nội không ổn định; thụ động, điềm đạm là hướng nội ổn định.",
+"c": 4
+},
+{
+"n": 182,
+"s": "Người có điểm EPI rơi vào góc hướng nội và không ổn định thường:",
+"o": [
+"Nóng nảy, dễ nổi khùng",
+"Ưu tư, lo âu, bi quan, kín đáo",
+"Hăng hái, lạc quan",
+"Bình thản, điềm đạm"
+],
+"a": 1,
+"e": "Góc này tương ứng khí chất ưu tư.",
+"c": 4
+},
+{
+"n": 183,
+"s": "Tốc độ trả lời khuyến nghị khi làm EPI và 16PF là:",
+"o": [
+"Khoảng 2–3 câu/phút",
+"10 câu/phút",
+"Không giới hạn",
+"1 câu/5 phút"
+],
+"a": 0,
+"e": "Cả hai trắc nghiệm đều khuyên dùng câu trả lời đầu tiên, tốc độ 2–3 câu mỗi phút.",
+"c": 4
+},
+{
+"n": 184,
+"s": "Trắc nghiệm 16PF của Cattell được soạn năm:",
+"o": [
+"1949",
+"1947",
+"1941",
+"1985"
+],
+"a": 0,
+"e": "1941 là MMPI; 1947 là nghiên cứu của Eysenck; 1985 là NEO.",
+"c": 4
+},
+{
+"n": 185,
+"s": "Phiên bản A và B của 16PF mỗi bản gồm bao nhiêu câu?",
+"o": [
+"57 câu",
+"240 câu",
+"187 câu",
+"105 câu"
+],
+"a": 2,
+"e": "Bản C rút gọn có 105 câu.",
+"c": 4
+},
+{
+"n": 186,
+"s": "Trong 16PF, mỗi câu hỏi có bao nhiêu phương án trả lời và điểm thô là bao nhiêu?",
+"o": [
+"4 phương án; điểm 1–4",
+"2 phương án; điểm 0 hoặc 1",
+"3 phương án; điểm thô 0, 1 hoặc 2",
+"5 phương án; điểm 0–4"
+],
+"a": 2,
+"e": "Hai phương án có/không là EPI; năm mức 0–4 là NEO-PI-R VN.",
+"c": 4
+},
+{
+"n": 187,
+"s": "Trong 16PF, nếu điểm chuẩn từ 6 đến 10 thì đọc:",
+"o": [
+"Các thuộc tính phía “+”",
+"Các thuộc tính phía “−”",
+"Chỉ đọc yếu tố B",
+"Kết quả không hợp lệ"
+],
+"a": 0,
+"e": "Điểm chuẩn 1–5 đọc phía “−”, 6–10 đọc phía “+”.",
+"c": 4
+},
+{
+"n": 188,
+"s": "Điểm chuẩn của 16PF được quy đổi dựa theo:",
+"o": [
+"Nghề nghiệp",
+"Tuổi và giới",
+"Học vấn",
+"Dân tộc"
+],
+"a": 1,
+"e": "Sách có các bảng quy đổi cho nam và nữ theo các nhóm tuổi 16–18, 19– 28, 29–70.",
+"c": 4
+},
+{
+"n": 189,
+"s": "Theo Cattell, yếu tố hướng nội/hướng ngoại cấp II là yếu tố thứ phát từ các yếu tố:",
+"o": [
+"Q1, Q2, Q3",
+"A, F, H",
+"L, M, N",
+"B, C, E"
+],
+"a": 1,
+"e": "Cattell thấy chỉ hai yếu tố cấp II tin cậy nhất là sự lo sợ và tính hướng ngoại.",
+"c": 4
+},
+{
+"n": 190,
+"s": "Trong 16PF, yếu tố B đo:",
+"o": [
+"Căng thẳng nội tâm",
+"Trí tuệ",
+"Tính nghi ngờ",
+"Siêu tôi"
+],
+"a": 1,
+"e": "B− trí tuệ thấp, B+ trí tuệ cao.",
+"c": 4
+},
+{
+"n": 191,
+"s": "Trong 16PF, yếu tố Q4 đo:",
+"o": [
+"Khả năng tự kiểm soát",
+"Mức độ căng thẳng nội tâm",
+"Tính độc lập",
+"Tính bảo thủ – cấp tiến"
+],
+"a": 1,
+"e": "Q1 bảo thủ – cấp tiến; Q2 phụ thuộc – độc lập; Q3 tự kiểm soát; Q4 căng thẳng nội tâm.",
+"c": 4
+},
+{
+"n": 192,
+"s": "Trong 16PF, “L+” biểu thị:",
+"o": [
+"Hay nghi ngờ",
+"Can đảm",
+"Mơ mộng",
+"Cả tin"
+],
+"a": 0,
+"e": "L− cả tin, L+ hay nghi ngờ.",
+"c": 4
+},
+{
+"n": 193,
+"s": "MMPI do ai xây dựng và năm nào?",
+"o": [
+"Eysenck, năm 1947",
+"Costa và McCrae, năm 1985",
+"S.R. Hathaway và J.C. McKinley, năm 1941",
+"Morgan và Murray, năm 1935"
+],
+"a": 2,
+"e": "Hathaway là tiến sĩ tâm lý học, McKinley là tiến sĩ y học, ở ĐH Minnesota.",
+"c": 4
+},
+{
+"n": 194,
+"s": "Mẫu xây dựng MMPI gồm:",
+"o": [
+"800 bệnh nhân tâm thần đối chiếu với 810 người khỏe mạnh",
+"300 phụ nữ",
+"700 quân nhân",
+"Sinh viên ĐHQGHN"
+],
+"a": 0,
+"e": "810 người khỏe tuổi 16–55, gồm 470 nam và 340 nữ.",
+"c": 4
+},
+{
+"n": 195,
+"s": "MMPI được dịch sang tiếng Việt năm 1989 bởi:",
+"o": [
+"Ngô Công Hoàn",
+"TS Trần Văn Công, từ bản tiếng Anh",
+"Nguyễn Xuân Thức",
+"BS Trần Di Ái, từ bản tiếng Pháp"
+],
+"a": 3,
+"e": "Trần Văn Công thích ứng NEO-PI-R VN; Ngô Công Hoàn là tác giả phiếu tính cởi mở.",
+"c": 4
+},
+{
+"n": 196,
+"s": "MMPI gồm bao nhiêu câu?",
+"o": [
+"57 câu",
+"187 câu",
+"568 câu, trong đó 16 câu nhắc lại",
+"240 câu"
+],
+"a": 2,
+"e": "Người làm chọn: đồng ý, không đồng ý hoặc không rõ.",
+"c": 4
+},
+{
+"n": 197,
+"s": "Điểm chuẩn T của MMPI có:",
+"o": [
+"Trung bình 5, thang 10",
+"Trung bình 100, độ lệch chuẩn 15",
+"Trung bình 0, độ lệch chuẩn 1",
+"Trung bình 50, độ lệch chuẩn 10"
+],
+"a": 3,
+"e": "Từ đó: bình thường 40–60; ranh giới 30–40 và 60–70; bệnh lý trên 70 hoặc dưới 30.",
+"c": 4
+},
+{
+"n": 198,
+"s": "Trong MMPI, điểm T được xem là có biểu hiện bệnh lý khi:",
+"o": [
+"Trên 70 hoặc dưới 30",
+"Từ 60 đến 70",
+"Từ 40 đến 60",
+"Bằng 50"
+],
+"a": 0,
+"e": "40–60 là bình thường; 30–40 và 60–70 là trạng thái ranh giới.",
+"c": 4
+},
+{
+"n": 199,
+"s": "MMPI có thể dùng cho người:",
+"o": [
+"Chỉ người trên 40 tuổi",
+"Từ 17 tuổi, tâm thần bình thường",
+"Từ 16 tuổi, học vấn từ lớp 8 trở lên",
+"Từ 6 tuổi"
+],
+"a": 2,
+"e": "“Từ 17 tuổi, tâm thần bình thường” là điều kiện của NEO-PI-R.",
+"c": 4
+},
+{
+"n": 200,
+"s": "Thang L của MMPI có bao nhiêu câu và đo gì?",
+"o": [
+"46 câu; đo hưng cảm",
+"15 câu; đo sự chân thật (xu hướng mô tả bản thân hoàn hảo)",
+"60 câu; đo trầm cảm",
+"48 câu; đo suy nhược tâm thần"
+],
+"a": 1,
+"e": "Ví dụ trả lời “không” với câu “Đôi khi tôi cũng nổi nóng” làm tăng điểm L.",
+"c": 4
+},
+{
+"n": 201,
+"s": "Theo giáo trình, người tinh tế về tâm lý, học vấn cao, tầng lớp trên thường có điểm thang L:",
+"o": [
+"Trên 100",
+"Rất cao",
+"Bằng thang F",
+"Thấp"
+],
+"a": 3,
+"e": "Người chất phác dễ có L cao; người tinh tế lại có thể tăng K mà L không cao.",
+"c": 4
+},
+{
+"n": 202,
+"s": "Trong MMPI, F > 100 có nghĩa là:",
+"o": [
+"Thiết đồ nhân cách không hiệu lực",
+"Hoàn toàn bình thường",
+"Che giấu bệnh",
+"Hướng nội xã hội"
+],
+"a": 0,
+"e": "Có thể do trả lời qua loa hoặc bệnh lý nặng, đặc biệt là hoang tưởng.",
+"c": 4
+},
+{
+"n": 203,
+"s": "Chỉ số F − K ≥ +11 gợi ý:",
+"o": [
+"Che giấu khó khăn",
+"Kết quả hoàn toàn tin cậy",
+"Phòng vệ rất cao",
+"Nguy cơ giả bệnh (hoặc kêu gọi giúp đỡ)"
+],
+"a": 3,
+"e": "F − K ≤ −11 là che giấu, tạo hình ảnh tốt; ≤ −20 là phòng vệ rất cao.",
+"c": 4
+},
+{
+"n": 204,
+"s": "Chỉ số F − K ≤ −11 cho thấy khách thể:",
+"o": [
+"Đang giả bệnh",
+"Trả lời ngẫu nhiên",
+"Che giấu, giảm thiểu khó khăn, cố tạo hình ảnh tốt về bản thân",
+"Có trí tuệ thấp"
+],
+"a": 2,
+"e": "F là khai nhiều triệu chứng, K là tỏ ra ổn; F trừ K âm nhiều là đang “giả khỏe”.",
+"c": 4
+},
+{
+"n": 205,
+"s": "Thang (?) trong MMPI thực chất là:",
+"o": [
+"Số câu khách thể không trả lời",
+"Thang đo lo âu",
+"Thang đo nam tính",
+"Thang đo trí tuệ"
+],
+"a": 0,
+"e": "Nó không phải thang được thiết kế; tăng cao có thể do đọc kém, lưỡng lự, phòng vệ hoặc trầm cảm nặng.",
+"c": 4
+},
+{
+"n": 206,
+"s": "Thang lâm sàng số 2 của MMPI là:",
+"o": [
+"Hs – Nghi bệnh",
+"Pd – Biến đổi nhân cách",
+"D – Trầm cảm",
+"Hy – Rối loạn phân ly"
+],
+"a": 2,
+"e": "Thứ tự: 1 Hs, 2 D, 3 Hy, 4 Pd, 5 Mf, 6 Pa, 7 Pt, 8 Sc, 9 Ma, 10 Si.",
+"c": 4
+},
+{
+"n": 207,
+"s": "Thang D (trầm cảm) tăng cao kèm các thang nào thì tăng nguy cơ tự sát?",
+"o": [
+"Pd, Pt, Sc và/hoặc Ma",
+"L, F, K",
+"Hs, Hy",
+"Mf, Si"
+],
+"a": 0,
+"e": "Sách lưu ý chưa có “thiết đồ tự sát”, nhưng mọi giả thiết về tự sát phải được thăm khám kỹ.",
+"c": 4
+},
+{
+"n": 208,
+"s": "Thang D và thang Pt trong MMPI còn được gọi là:",
+"o": [
+"Các thang hiệu lực",
+"Các thang distress (chỉ số lo âu, đau khổ, bất toại)",
+"Các thang giả bệnh",
+"Các thang bổ trợ"
+],
+"a": 1,
+"e": "D và Pt tăng vừa thì khách thể thường đáp ứng tốt liệu pháp tâm lý vì có động lực thay đổi.",
+"c": 4
+},
+{
+"n": 209,
+"s": "Với thang Hy (rối loạn phân ly) của MMPI, nhận định nào đúng?",
+"o": [
+"Thang không liên quan phàn nàn cơ thể",
+"Nam thường cao hơn nữ",
+"Thang gồm 15 câu",
+"Nữ thường có điểm cao hơn nam"
+],
+"a": 3,
+"e": "Hy có 60 câu về phàn nàn cơ thể; người học vấn cao, tầng lớp trên cũng thường có điểm cao hơn.",
+"c": 4
+},
+{
+"n": 210,
+"s": "Ở lứa tuổi thanh thiếu niên, thang Pd của MMPI thường tăng cao hơn khoảng 4 điểm vì:",
+"o": [
+"Hoang tưởng",
+"Ý định muốn tự khẳng định bản thân",
+"Trí tuệ thấp",
+"Trầm cảm"
+],
+"a": 1,
+"e": "Pd đánh giá mức thích ứng xã hội.",
+"c": 4
+},
+{
+"n": 211,
+"s": "Thang Pa và thang Sc cùng tăng cao gợi ý:",
+"o": [
+"Nghi bệnh",
+"Tâm thần phân liệt thể paranoid",
+"Hưng cảm nhẹ",
+"Trầm cảm phản ứng"
+],
+"a": 1,
+"e": "Pa đo nhạy cảm liên nhân cách, tự cho mình đúng, nghi ngờ; Sc đo trạng thái tâm thần phân liệt.",
+"c": 4
+},
+{
+"n": 212,
+"s": "Thang Pt (suy nhược tâm thần) của MMPI gồm bao nhiêu câu?",
+"o": [
+"60 câu",
+"46 câu",
+"15 câu",
+"48 câu"
+],
+"a": 3,
+"e": "D và Hy 60 câu, Ma 46 câu, L 15 câu.",
+"c": 4
+},
+{
+"n": 213,
+"s": "Khi phân tích MMPI, cần chú ý trước hết đến hai thang:",
+"o": [
+"Mf và Si",
+"Pa và Sc",
+"L và F",
+"D và Pt"
+],
+"a": 0,
+"e": "Mf và Si không phải thang lâm sàng theo nghĩa hẹp nhưng tô đậm, bổ sung cho các thang khác.",
+"c": 4
+},
+{
+"n": 214,
+"s": "Thang Si (hướng nội xã hội) của MMPI được phát triển từ câu trả lời của:",
+"o": [
+"Trẻ em",
+"Sinh viên",
+"Bệnh nhân tâm thần",
+"Quân nhân"
+],
+"a": 1,
+"e": "Điểm Si cao chỉ báo người rụt rè, e ngại, ít kỹ năng xã hội.",
+"c": 4
+},
+{
+"n": 215,
+"s": "Trắc nghiệm NEO ra đời năm 1985 là của:",
+"o": [
+"R.B. Cattell",
+"Morgan và Murray",
+"Hathaway và McKinley",
+"Paul T. Costa và Robert R. McCrae"
+],
+"a": 3,
+"e": "Năm 1985 mới có khía cạnh của N, E, O; đến 1989 mới đầy đủ A và C.",
+"c": 4
+},
+{
+"n": 216,
+"s": "Bản đầy đủ của NEO-PI-R có bao nhiêu câu?",
+"o": [
+"568 câu",
+"240 câu",
+"187 câu",
+"60 câu"
+],
+"a": 1,
+"e": "Bản ngắn NEO-FFI có 60 câu, chỉ đo 5 lĩnh vực.",
+"c": 4
+},
+{
+"n": 217,
+"s": "Mỗi thang đo của NEO-PI-R có:",
+"o": [
+"60 câu",
+"24 câu, 4 tiểu thang",
+"12 câu",
+"48 câu, chia đều 6 tiểu thang, mỗi tiểu thang 8 câu"
+],
+"a": 3,
+"e": "Năm thang × 48 câu = 240 câu.",
+"c": 4
+},
+{
+"n": 218,
+"s": "NEO-PI-R thích hợp cho người:",
+"o": [
+"Từ 16 tuổi, học vấn lớp 8",
+"Chỉ bệnh nhân tâm thần",
+"Từ 17 tuổi trở lên, trạng thái tâm thần bình thường",
+"Mọi lứa tuổi"
+],
+"a": 2,
+"e": "Điều kiện 16 tuổi, lớp 8 là của MMPI.",
+"c": 4
+},
+{
+"n": 219,
+"s": "Thang đo thứ nhất trong NEO-PI-R là:",
+"o": [
+"Cởi mở (O)",
+"Nhiễu tâm (N)",
+"Tận tâm (C)",
+"Hướng ngoại (E)"
+],
+"a": 1,
+"e": "N gồm lo âu, thù nghịch, hung tính, trầm cảm, khó kiểm soát xung tính, dễ bị tổn thương.",
+"c": 4
+},
+{
+"n": 220,
+"s": "Tiểu thang “quảng giao”, “tự khẳng định”, “tìm kiếm sự phấn khích” thuộc mặt:",
+"o": [
+"Hướng ngoại (E)",
+"Nhiễu tâm (N)",
+"Tận tâm (C)",
+"Dễ chấp nhận (A)"
+],
+"a": 0,
+"e": "E gồm cởi mở thân thiện, quảng giao, tự khẳng định, tích cực hoạt động, tìm kiếm sự phấn khích, xúc cảm tích cực.",
+"c": 4
+},
+{
+"n": 221,
+"s": "Tiểu thang “niềm tin, vị tha, phục tùng, khiêm tốn, nhân hậu” thuộc mặt:",
+"o": [
+"Cởi mở (O)",
+"Dễ chấp nhận (A)",
+"Tận tâm (C)",
+"Hướng ngoại (E)"
+],
+"a": 1,
+"e": "A còn có tiểu thang thẳng thắn, chân tình.",
+"c": 4
+},
+{
+"n": 222,
+"s": "Tiểu thang “ngăn nắp, trách nhiệm, nỗ lực thành đạt, kỷ luật tự giác” thuộc mặt:",
+"o": [
+"Dễ chấp nhận (A)",
+"Tận tâm (C)",
+"Cởi mở (O)",
+"Nhiễu tâm (N)"
+],
+"a": 1,
+"e": "C còn có tiểu thang năng lực và thận trọng.",
+"c": 4
+},
+{
+"n": 223,
+"s": "NEO-PI-R VN (60 câu) được thích ứng bởi:",
+"o": [
+"Lê Khanh",
+"TS. Trần Văn Công và cộng sự, ĐH Giáo dục – ĐHQGHN",
+"Ngô Công Hoàn",
+"BS Trần Di Ái"
+],
+"a": 1,
+"e": "Bản VN là bản rút gọn, đã qua kiểm định, phù hợp sử dụng ở Việt Nam.",
+"c": 4
+},
+{
+"n": 224,
+"s": "Trong NEO-PI-R VN, mỗi câu có thang trả lời:",
+"o": [
+"Từ 1 đến 10",
+"Có/Không",
+"5 mức từ 0 (hoàn toàn sai) đến 4 (hoàn toàn đúng)",
+"3 phương án"
+],
+"a": 2,
+"e": "Câu nghịch được đảo điểm: 0 thành 4, 1 thành 3, 2 giữ nguyên, 3 thành 1, 4 thành 0.",
+"c": 4
+},
+{
+"n": 225,
+"s": "Trong NEO-PI-R VN, câu số 1, 6, 11, 16… được cộng vào mặt:",
+"o": [
+"Dễ chấp nhận (A)",
+"Tận tâm (C)",
+"Hướng ngoại (E)",
+"Cởi mở (O)"
+],
+"a": 1,
+"e": "Thứ tự C – A – O – N – E: câu 1 thuộc C, 2 thuộc A, 3 thuộc O, 4 thuộc N, 5 thuộc E, rồi lặp lại.",
+"c": 4
+},
+{
+"n": 226,
+"s": "Trong NEO-PI-R VN, câu số 4, 9, 14, 19… được cộng vào mặt:",
+"o": [
+"Cởi mở (O)",
+"Tận tâm (C)",
+"Hướng ngoại (E)",
+"Nhiễu tâm (N)"
+],
+"a": 3,
+"e": "Mỗi mặt có 12 câu, cách nhau 5 câu.",
+"c": 4
+},
+{
+"n": 227,
+"s": "Mức điểm thấp – trung bình – cao của từng mặt trong NEO-PI-R VN được xác định theo:",
+"o": [
+"Bảng chuẩn riêng cho nam và nữ",
+"Tuổi",
+"Nghề nghiệp",
+"Học vấn"
+],
+"a": 0,
+"e": "Sau đó lấy mặt có điểm cao nhất để tư vấn kết quả.",
+"c": 4
+},
+{
+"n": 228,
+"s": "Trắc nghiệm TAT khởi đầu năm 1935 trong bài báo của:",
+"o": [
+"Rapaport",
+"Costa và McCrae",
+"Christina Morgan và Henry Murray",
+"Hathaway và McKinley"
+],
+"a": 2,
+"e": "TAT được hoàn thiện năm 1938 và 1943. Rapaport (1946) đưa ra các hội chứng lâm sàng khi phân tích TAT.",
+"c": 4
+},
+{
+"n": 229,
+"s": "Cơ sở chính của trắc nghiệm TAT là:",
+"o": [
+"Tính điểm T theo thang lâm sàng",
+"Đếm số câu trả lời có/không",
+"Đo phản xạ sinh lý",
+"Huyễn tưởng vô thức của chủ thể được làm sáng tỏ qua nội dung câu chuyện kể theo tranh"
+],
+"a": 3,
+"e": "Nguyên lý: câu chuyện được mô tả trong tranh chính là của chủ thể trong hư cấu.",
+"c": 4
+},
+{
+"n": 230,
+"s": "So với phân tâm cần hàng tháng, TAT chỉ cần:",
+"o": [
+"Một năm theo dõi",
+"Hai buổi, tổng khoảng 2–3 giờ",
+"Một tuần liên tục",
+"Một buổi 15 phút"
+],
+"a": 1,
+"e": "Vì vậy TAT được coi là công cụ đắc lực trên cả lâm sàng và nghiên cứu.",
+"c": 4
+},
+{
+"n": 231,
+"s": "Khi dùng cả 20 tranh TAT thì:",
+"o": [
+"Không cần ghi thời gian",
+"Làm trong 1 buổi 20 phút",
+"Chỉ dùng cho trẻ em",
+"Phải tiến hành trong hai buổi khác nhau"
+],
+"a": 3,
+"e": "Có thể chỉ dùng 10 tranh đầu hoặc nhóm tranh theo chủ đề tùy mục đích.",
+"c": 4
+},
+{
+"n": 232,
+"s": "Trong TAT, mỗi bức tranh người làm được kể trong khoảng:",
+"o": [
+"5 phút",
+"15 phút",
+"1 giờ",
+"30 giây"
+],
+"a": 0,
+"e": "Lời hướng dẫn nói “5 phút là rất dài” để khuyến khích tưởng tượng sinh động.",
+"c": 4
+},
+{
+"n": 233,
+"s": "Trong TAT, khoảng thời gian từ lúc người bệnh bắt đầu quan sát tranh cho đến khi trả lời gọi là:",
+"o": [
+"Thời gian kể",
+"Thời gian tiềm tàng",
+"Thời gian nghỉ",
+"Thời gian phản ứng"
+],
+"a": 1,
+"e": "Thời gian phản ứng là thời gian kể cho mỗi bức tranh.",
+"c": 4
+},
+{
+"n": 234,
+"s": "Trong TAT, tranh số 16 là:",
+"o": [
+"Tranh gợi hung tính",
+"Tranh gợi tình dục",
+"Tranh gia đình",
+"Tranh trắng (không có hình)"
+],
+"a": 3,
+"e": "Tranh 16 nằm trong nhóm gợi cảm nhận cuộc sống, tự đánh giá bản thân.",
+"c": 4
+},
+{
+"n": 235,
+"s": "Cơ chế phòng vệ nào được giáo trình nêu là thể hiện đặc biệt trong câu chuyện TAT?",
+"o": [
+"Đồng nhất hóa, cô lập hóa, ngược biến hóa, hợp lý hóa",
+"Cô đặc và chuyển di",
+"Thăng hoa và bù trừ",
+"Củng cố dương tính và âm tính"
+],
+"a": 0,
+"e": "Ngoài phóng chiếu, các cơ chế này thể hiện rõ qua cách chủ thể kể chuyện.",
+"c": 4
+},
+{
+"n": 236,
+"s": "Theo Rapaport, trong TAT, “dao động cảm xúc” trước hết là chỉ báo của:",
+"o": [
+"Rối loạn phân ly",
+"Trầm cảm",
+"Hưng cảm",
+"Tâm thần phân liệt"
+],
+"a": 0,
+"e": "Dao động cảm xúc cũng có thể gặp ở ám ảnh sợ.",
+"c": 4
+},
+{
+"n": 237,
+"s": "Câu chuyện TAT rời rạc, chi tiết không logic, ngôn ngữ kỳ dị, tự tạo từ gợi ý:",
+"o": [
+"Trầm cảm",
+"Nhiễu tâm",
+"Paranoid",
+"Tâm thần phân liệt"
+],
+"a": 3,
+"e": "Trầm cảm thì nghèo suy nghĩ, chuyện buồn; paranoid thì nghi ngờ, xuyên tạc tranh; nhiễu tâm thì liệt kê vụn vặt, ba hoa.",
+"c": 4
+},
+{
+"n": 238,
+"s": "Theo giáo trình, nguyên lý của trắc nghiệm TAT là:",
+"o": [
+"Tranh càng rõ ràng càng chính xác",
+"Câu chuyện được mô tả trong tranh chính là câu chuyện của chủ thể trong hư cấu",
+"Người làm chọn 1 trong 3 đáp án có sẵn",
+"Câu trả lời đúng sai được cộng thành điểm T"
+],
+"a": 1,
+"e": "Người kể vô tình gán suy nghĩ, cảm xúc của mình cho nhân vật, đó là cơ chế phóng chiếu.",
+"c": 4
+},
+{
+"n": 239,
+"s": "Ban đầu, câu chuyện của chủ thể trong TAT được ví như:",
+"o": [
+"Bản đồ hệ thần kinh",
+"Tấm phim X-quang thể hiện những gì không tiếp cận được trên bình diện ý thức",
+"Bảng điểm học tập",
+"Tấm gương phản chiếu trí tuệ"
+],
+"a": 1,
+"e": "Hình ảnh này nhấn mạnh TAT “soi” được vào vô thức.",
+"c": 4
+},
+{
+"n": 240,
+"s": "Trong TAT, ký hiệu “GF” ở tranh 7GF cho biết tranh dành cho:",
+"o": [
+"Bé trai và đàn ông",
+"Mọi người",
+"Bé gái và phụ nữ",
+"Chỉ người già"
+],
+"a": 2,
+"e": "Quy ước của bộ TAT: B bé trai, G bé gái, M đàn ông, F phụ nữ.",
+"c": 4
+},
+{
+"n": 241,
+"s": "Tranh TAT số 1 (cậu bé gục đầu nhìn cây violon) gợi lên xung đột giữa:",
+"o": [
+"Sự bất lực (trầm cảm) và sự toàn năng (hoang tưởng tự đại)",
+"Hung hăng và âu yếm trong cặp đôi",
+"Sự tranh đua nữ giới",
+"Bố – mẹ – con gái"
+],
+"a": 0,
+"e": "Cậu bé chưa trưởng thành đối mặt với đồ vật của người lớn; tranh này thuộc nhóm gợi tự khẳng định.",
+"c": 4
+},
+{
+"n": 242,
+"s": "Tranh TAT số 2 (cảnh đồng ruộng, người đàn ông dắt ngựa, người phụ nữ dựa cây, cô gái cầm sách) gợi lên:",
+"o": [
+"Tam giác Oedipe bố – mẹ – con gái",
+"Khả năng ở một mình",
+"Quan hệ mẹ – con trai",
+"Vấn đề tiền sinh dục"
+],
+"a": 0,
+"e": "Xung đột nằm ở vị trí của cô gái trẻ so với cặp đôi.",
+"c": 4
+},
+{
+"n": 243,
+"s": "Tranh TAT 6BM (người đàn ông lo lắng, bà lớn tuổi nhìn hướng khác) phản chiếu quan hệ:",
+"o": [
+"Mẹ – con gái",
+"Bố – con trai",
+"Mẹ – con trai",
+"Vợ – chồng"
+],
+"a": 2,
+"e": "Xung đột xoay quanh sự ngăn cấm gần gũi Oedipe; 7BM là bố – con trai, 7GF là mẹ – con gái.",
+"c": 4
+},
+{
+"n": 244,
+"s": "Tranh TAT có khẩu súng ở lớp cảnh gần, gợi khung cảnh hung tính và vấn đề xâm phạm cơ thể, là tranh:",
+"o": [
+"12BG",
+"10",
+"8BM",
+"16"
+],
+"a": 2,
+"e": "8BM thuộc nhóm hung tính và tự khẳng định.",
+"c": 4
+},
+{
+"n": 245,
+"s": "Tranh TAT 13B (chú bé ngồi trước túp lều tồi tàn) phản chiếu:",
+"o": [
+"Tính dục và hung tính vợ chồng",
+"Khả năng ở một mình và sự bấp bênh của chỗ dựa từ người mẹ",
+"Tranh đua nữ giới",
+"Tam giác Oedipe"
+],
+"a": 1,
+"e": "Túp lều tồi tàn tượng trưng cho nương tựa từ mẹ không vững chắc.",
+"c": 4
+},
+{
+"n": 246,
+"s": "Nhóm tranh TAT gợi lo âu gồm:",
+"o": [
+"11; 18BM; 18GF; 19",
+"2; 7GF; 17GF",
+"13MF; 10; 9BM; 3BM",
+"1; 14; 8BM"
+],
+"a": 0,
+"e": "1, 14, 8BM gợi tự khẳng định; 2, 7GF, 17GF gợi nữ tính; 13MF, 10, 9BM, 3BM gợi vấn đề tình dục.",
+"c": 4
+},
+{
+"n": 247,
+"s": "Trong câu chuyện TAT, chủ thể ghét anh trai nhưng lại kể chuyện hai anh em rất yêu thương nhau. Đây là cơ chế:",
+"o": [
+"Cô lập hóa",
+"Ngược biến hóa",
+"Hợp lý hóa",
+"Đồng nhất hóa"
+],
+"a": 1,
+"e": "Ngược biến hóa tạo ra hướng ngược lại với căng thẳng bị kìm nén; sách dùng đúng ví dụ hung hãn với anh trai.",
+"c": 4
+},
+{
+"n": 248,
+"s": "Trong TAT, chủ thể tách mạnh nội dung khỏi tình cảm, kể nghèo nàn, sa vào chi tiết không phù hợp. Đây là cơ chế:",
+"o": [
+"Ngược biến hóa",
+"Đồng nhất hóa",
+"Cô lập hóa",
+"Thăng hoa"
+],
+"a": 2,
+"e": "Đồng nhất hóa là coi mình là nhân vật chính, trải nghiệm tưởng tượng của nhân vật như của chính mình.",
+"c": 4
+},
+{
+"n": 249,
+"s": "Khi làm TAT, chủ thể nghèo nàn suy nghĩ, gặng hỏi mãi mới nói vài từ, kể toàn chuyện buồn. Theo Rapaport đó là dấu hiệu:",
+"o": [
+"Trầm cảm",
+"Dao động cảm xúc",
+"Paranoid",
+"Tâm thần phân liệt"
+],
+"a": 0,
+"e": "Người trầm cảm còn phản đối việc phải xem những bức tranh buồn.",
+"c": 4
+},
+{
+"n": 250,
+"s": "Chủ thể làm TAT liệt kê vụn vặt chi tiết, phê phán “sao lọ hoa ở cuối bàn mà không ở giữa”, nói ba hoa về khoa học. Đây là dấu hiệu:",
+"o": [
+"Dao động cảm xúc",
+"Hung tính bị kìm nén",
+"Trầm cảm",
+"Nhiễu tâm (hoặc ám ảnh cưỡng bức)"
+],
+"a": 3,
+"e": "Rapaport mô tả nhiễu tâm và ám ảnh cưỡng bức có các dấu hiệu rất giống nhau: liệt kê vụn vặt, cô lập hóa, ba hoa, phê phán vụn vặt.",
+"c": 4
+},
+{
+"n": 251,
+"s": "Chủ thể nghi ngờ tranh TAT nhằm điều tra mình, xuyên tạc tranh mạnh, rút ra kết luận như “cánh cửa mở nghĩa là tôi đang tố cáo ai đó”. Đây là dấu hiệu:",
+"o": [
+"Trầm cảm",
+"Dao động cảm xúc",
+"Paranoid",
+"Nhiễu tâm"
+],
+"a": 2,
+"e": "Paranoid còn có thể phủ nhận hung tính, vẽ ra cảnh êm đềm ở chỗ người khác thấy hung hãn.",
+"c": 4
+},
+{
+"n": 252,
+"s": "Câu chuyện TAT kết thúc đẫm máu, giết hại thành viên gia đình, trẻ em với nội dung ác dâm là dấu hiệu của:",
+"o": [
+"Loạn thần và tiền loạn thần",
+"Trầm cảm nhẹ",
+"Nhân cách bình thường",
+"Rối loạn phân ly"
+],
+"a": 0,
+"e": "Nếu hung hãn xuất hiện nhưng không kết thúc thê thảm thì có thể là hung hãn nhiễu tâm bị kìm nén.",
+"c": 4
+}
+],
+"th": [
+{
+"t": "Chương 1. Những vấn đề chung của tâm lý học nhân cách",
+"b": [
+{
+"k": "h",
+"h": "1.1. Khái niệm Tâm lý học nhân cách",
+"s": 2
+},
+{
+"k": "li",
+"h": "Năm <b>1879</b>, <b>Wundt</b> lập phòng thực nghiệm tâm lý đầu tiên tại <b>Leipzig (Laixich), Đức</b>, khi đó Tâm lý học thành khoa học độc lập. Lúc này nhân cách <b>chưa</b> được quan tâm."
+},
+{
+"k": "li",
+"h": "Ở Mỹ, nhân cách được nghiên cứu từ <b>những năm 30 của thế kỷ XX</b>; đến <b>những năm 60</b> mới trở thành <b>hướng nghiên cứu chính</b> của Tâm lý học Mỹ."
+},
+{
+"k": "li",
+"h": "Câu hỏi lớn ban đầu: nhân cách có phải là tâm lý không? Hai hình ảnh: nhân cách là vòng tròn nhỏ nằm trong tâm lý, hoặc ngược lại tâm lý nằm trong nhân cách. Một nhóm ý kiến cho rằng hai cái có <b>quan hệ biện chứng</b>: thuộc tính tâm lý quy định nhân cách, nhân cách hình thành rồi lại chi phối toàn bộ đời sống tâm lý."
+},
+{
+"k": "li",
+"h": "Kết luận của sách: TLH nhân cách là <b>phân ngành muộn</b> của Tâm lý học, ra đời từ <b>giữa thế kỷ XX</b>."
+},
+{
+"k": "li",
+"h": "<b>Định nghĩa:</b> “Một phân ngành của Tâm lý học, nghiên cứu <b>cơ chế hình thành và phát triển nhân cách</b> con người trong những điều kiện, hoàn cảnh khác nhau”."
+},
+{
+"k": "li",
+"h": "Theo sách, tâm lý người là sự phản ánh hiện thực khách quan vào não người qua lăng kính chủ quan, mang <b>bản chất xã hội – lịch sử</b>."
+},
+{
+"k": "g",
+"h": "<b>Hiểu nhanh:</b> Nhớ ba mốc: 1879 Tâm lý học ra đời (chưa ai quan tâm nhân cách), thập niên 30 ở Mỹ bắt đầu nghiên cứu, thập niên 60 mới thành hướng chính. Vì vậy sách gọi TLH nhân cách là “phân ngành muộn”. Định nghĩa thì chỉ cần nhớ cụm “cơ chế hình thành và phát triển nhân cách”."
+},
+{
+"k": "h",
+"h": "1.2. Đối tượng nghiên cứu",
+"s": 2
+},
+{
+"k": "li",
+"h": "C. George: thực chất mới chỉ có các <b>lý thuyết về nhân cách</b>, chưa có cái gọi là Tâm lý học nhân cách."
+},
+{
+"k": "li",
+"h": "TLH nhân cách thu hút sự quan tâm sau khi có <b>lý thuyết nét của G. Allport</b>, đặc biệt là cuốn <b>“Mẫu hình và trưởng thành trong nhân cách”</b>; trong đó Allport <b>phân tích 50 định nghĩa</b> khác nhau về nhân cách."
+},
+{
+"k": "li",
+"h": "<b>Đối tượng: quan niệm về nhân cách, sự hình thành và phát triển nhân cách</b> con người. Khi nghiên cứu không tách rời quan điểm của các khoa học đi trước như Triết học, sinh lý học, nhân học."
+},
+{
+"k": "h",
+"h": "1.3. Nhiệm vụ nghiên cứu",
+"s": 2
+},
+{
+"k": "p",
+"h": "Chỉ ra <b>nguồn gốc, cơ chế hình thành và phát triển</b> nhân cách trong điều kiện xã hội – lịch sử cụ thể. Cụ thể giải quyết <b>5 vấn đề</b>:"
+},
+{
+"k": "n",
+"h": "1. Cơ chế hình thành, phát triển nhân cách;"
+},
+{
+"k": "n",
+"h": "2. Các thành tố trong cấu trúc nhân cách;"
+},
+{
+"k": "n",
+"h": "3. Các giai đoạn phát triển nhân cách;"
+},
+{
+"k": "n",
+"h": "4. Các yếu tố ảnh hưởng đến sự hình thành và phát triển nhân cách;"
+},
+{
+"k": "n",
+"h": "5. <b>Sự suy thoái nhân cách</b>."
+},
+{
+"k": "p",
+"h": "Giáo trình tiếp cận theo <b>Tâm lý học hoạt động</b>, lấy <b>chủ nghĩa Mác – Lênin</b> làm kim chỉ nam."
+},
+{
+"k": "note",
+"h": "<b>BẪY:</b> “Sự suy thoái nhân cách” nằm trong 5 nhiệm vụ. Còn “chữa bệnh tâm thần” hay “đo trí tuệ” thì không phải nhiệm vụ của môn."
+},
+{
+"k": "h",
+"h": "1.4. Phương pháp nghiên cứu",
+"s": 2
+},
+{
+"k": "h",
+"h": "1.4.1. Phương pháp luận (2 nguyên tắc):",
+"s": 2
+},
+{
+"k": "n",
+"h": "1. <b>Nghiên cứu nhân cách không tách rời hoạt động, giao tiếp.</b> Hoạt động, giao tiếp vừa là <b>con đường hình thành</b> nhân cách, vừa là <b>phương thức duy nhất để biểu hiện</b> nhân cách. Phải xem xét nhân cách trong mối liên hệ với các nhân cách khác, với chuẩn mực, văn hóa xã hội. Đây là <b>nguyên tắc cơ bản, chỉ đạo</b>."
+},
+{
+"k": "n",
+"h": "2. <b>Nghiên cứu nhân cách theo một tiến trình chứ không phải trong một thời điểm</b> (dựa trên duy vật biện chứng: vạn vật đều vận động)."
+},
+{
+"k": "h",
+"h": "1.4.2. Phương pháp cụ thể:",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Phương pháp</b>",
+"<b>Nội dung</b>",
+"<b>Ưu / nhược</b>"
+],
+[
+"<b>Nghiên cứu trường hợp</b>",
+"Xem xét <b>một trường hợp</b> cuộc đời nhân cách một cách tường tận <b>theo chiều dọc</b> của sự phát triển; thu dữ liệu từ nhiều nguồn: hoạt động và sản phẩm hoạt động, tài liệu, phỏng vấn khách thể và người liên quan, quan sát. Là phương pháp <b>chuyên sâu</b>, hiểu được nguyên nhân sâu xa, dự đoán được chiều hướng phát triển.",
+"<b>Ưu:</b> hợp với những đặc điểm <b>kỳ lạ, ít thấy, đặc thù</b> (rối loạn nhân cách, tự kỷ, ăn cắp, nói tục…). <b>Nhược:</b> tốn thời gian, công sức; đòi hỏi kinh nghiệm; thông tin chủ quan (cần kết hợp quan sát khách thể và hỏi chuyện gia đình); <b>không khái quát</b> cho nhiều người."
+],
+[
+"<b>Trắc nghiệm</b>",
+"Dùng <b>công cụ đã chuẩn hóa</b> để đo lường <b>khách quan</b> một nhân cách hoàn chỉnh qua mẫu trả lời bằng ngôn ngữ, phi ngôn ngữ, hành vi. Một trắc nghiệm gồm <b>4 phần</b>: văn bản trắc nghiệm; hướng dẫn quy trình; hướng dẫn đánh giá; bản chuẩn hóa. Ví dụ: Eysenck, 16PF Cattell, MMPI, NEO-PI-R, phóng chiếu (TAT, CAT).",
+"<b>Ưu:</b> chuẩn hóa trên mẫu lớn, độ tin cậy, độ hiệu lực cao; so sánh được giữa các nghiên cứu; ngắn gọn, đơn giản; định lượng được. <b>Nhược:</b> cứng nhắc; chỉ quan tâm kết quả định lượng, không chú trọng quá trình; không loại trừ được nhân tố ảnh hưởng; <b>khó soạn</b> một bộ trắc nghiệm chuẩn. Cần kết hợp phương pháp khác."
+]
+]
+},
+{
+"k": "g",
+"h": "<b>Hiểu nhanh:</b> Nghiên cứu trường hợp giống viết “tiểu sử chi tiết” của một người: rất sâu nhưng chỉ đúng cho người đó. Trắc nghiệm giống “cái thước chung” cho nhiều người: nhanh, so sánh được, nhưng cứng nhắc và bỏ qua quá trình. Đề hay hỏi ngược: “phương pháp nào không khái quát được kết quả?” thì đáp án là nghiên cứu trường hợp."
+},
+{
+"k": "h",
+"h": "1.5. Đánh giá nhân cách (nhắc lại kỹ ở chương 5)",
+"s": 2
+},
+{
+"k": "li",
+"h": "<b>Đánh giá</b> hiểu theo <b>nghĩa rộng bao gồm cả chẩn đoán</b>. Theo nghĩa hẹp, đánh giá chỉ là một khâu của chẩn đoán. <b>Chẩn đoán</b> là xác định bản chất và nguyên nhân của rối nhiễu. <b>Đo lường</b> là dùng thang đo chuẩn hóa để thu thập thông tin phục vụ đánh giá."
+},
+{
+"k": "li",
+"h": "<b>Đánh giá nhân cách</b>: dùng công cụ đo lường tâm lý để thu thập thông tin về mẫu nhận thức, cảm xúc, hành vi, xu hướng phát triển của một nhân cách nhằm <b>xác định, nhận biết và lượng giá</b> nhân cách đó."
+},
+{
+"k": "li",
+"h": "<b>5 nguyên tắc</b>: (1) về <b>mục đích</b> đánh giá; (2) về <b>lựa chọn và sử dụng công cụ</b>; (3) về <b>diễn giải và chuyển giao kết quả</b>; (4) về <b>chọn người thực hiện</b>; (5) <b>đảm bảo đạo đức</b>."
+},
+{
+"k": "li",
+"h": "<b>5 nguồn thông tin</b>: (1) <b>tự khai báo</b> của cá nhân; (2) <b>quan sát</b>; (3) <b>hồ sơ cá nhân</b>; (4) <b>hoạt động và sản phẩm hoạt động</b>; (5) <b>các thang đo</b>."
+}
+]
+},
+{
+"t": "Chương 2. Các lý thuyết về nhân cách",
+"b": [
+{
+"k": "p",
+"h": "Sách trình bày <b>5 trường phái</b>: Phân tâm học (Freud, Jung, Adler); Lý thuyết nét và kiểu (Allport, Cattell, Năm yếu tố, Eysenck); Hành vi (Watson, Skinner, Bandura); Nhân văn (Maslow, Rogers); Hoạt động (Vygotsky, Leonchiev)."
+},
+{
+"k": "h",
+"h": "2.1. PHÂN TÂM HỌC",
+"s": 2
+},
+{
+"k": "p",
+"h": "<b>2.1.1. Sigmund Freud (1856–1939)</b>, bác sĩ thần kinh người Áo. Tác phẩm: <b>“Những nghiên cứu về hysteria”</b> (1885) và <b>“Phân tích các giấc mơ”</b> (1899)."
+},
+{
+"k": "p",
+"h": "<b>a) Các tầng tâm lý: ý thức</b> (phần nổi, nhỏ) – <b>tiền ý thức</b> (có thể gọi lên ý thức) – <b>vô thức</b> (phần chìm, lớn nhất, chi phối hành vi). Vô thức biểu hiện qua giấc mơ, lỡ lời, quên, hành vi nhầm lẫn. Freud dùng thí nghiệm <b>thôi miên</b> (ra lệnh bò trên sàn; tỉnh dậy người đó tự bịa lý do) để chứng minh vô thức có thật và chi phối hành vi."
+},
+{
+"k": "p",
+"h": "<b>Giấc mơ</b> có <b>nội dung hiển hiện</b> (cái ta nhớ) và <b>nội dung ẩn tàng</b> (mong muốn bị dồn nén). Cơ chế biến đổi: <b>cô đặc, chuyển di, tượng trưng hóa, kịch hóa, chế biến lần hai</b>."
+},
+{
+"k": "p",
+"h": "<b>Hai bản năng (xung năng)</b>: <b>bản năng tính dục</b> (sống, libido) và <b>bản năng phá hủy</b> (chết)."
+},
+{
+"k": "h",
+"h": "b) Cấu trúc nhân cách (3 khối):",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Khối</b>",
+"<b>Nội dung theo sách</b>"
+],
+[
+"<b>Cái ấy (Id)</b>",
+"Phần bản năng, vô thức, là <b>nền tảng</b>; hoạt động theo <b>nguyên tắc thỏa mãn ngay lập tức</b> (khoái lạc)."
+],
+[
+"<b>Cái tôi (Ego)</b>",
+"Phần ý thức, theo <b>nguyên tắc thực tế</b>; Freud ví cái tôi <b>“vừa là ông chủ vừa là đầy tớ của cái ấy”</b>, điều hòa giữa cái ấy, cái siêu tôi và thực tế."
+],
+[
+"<b>Cái siêu tôi (Superego)</b>",
+"Chuẩn mực đạo đức, lương tâm; hình thành khoảng <b>3–6 tuổi</b> nhờ <b>đồng nhất hóa với cha mẹ</b>; hoạt động bằng <b>kiểm duyệt, chèn ép</b>."
+]
+]
+},
+{
+"k": "h",
+"h": "c) Các giai đoạn phát triển tâm lý – tính dục:",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Giai đoạn</b>",
+"<b>Tuổi</b>",
+"<b>Điểm cần nhớ</b>"
+],
+[
+"<b>Môi miệng</b>",
+"0–1",
+"Khoái cảm qua miệng; 5 hoạt động: <b>nuốt vào, giữ chặt, cắn, nhổ ra, đóng lại</b>; kết thúc khi <b>cai sữa</b>."
+],
+[
+"<b>Hậu môn</b>",
+"khoảng 1–3",
+"Khoái cảm khi giữ lại/thải ra; kết thúc khi hình thành <b>thói quen đi vệ sinh</b>; bị kẹt tạo “<b>đặc tính hậu môn</b>” (quá ngăn nắp, keo kiệt, bướng)."
+],
+[
+"<b>Dương vật</b>",
+"3–5",
+"Phức cảm <b>Oedipus</b> (trai) / <b>Electra</b> (gái)."
+],
+[
+"<b>Tiềm tàng</b>",
+"5–12",
+"Năng lượng tính dục lắng xuống, hướng vào học tập, bạn bè."
+],
+[
+"<b>Sinh dục</b>",
+"từ 12",
+"Tính dục trưởng thành, hướng tới người khác giới."
+]
+]
+},
+{
+"k": "p",
+"h": "<b>d) Cơ chế phòng vệ</b> (Freud đưa ra từ <b>1926</b>, con gái <b>Anna Freud</b> phát triển): <b>dồn nén</b> (đẩy ý nghĩ đau đớn vào vô thức), <b>phóng chiếu</b> (gán ý nghĩ của mình cho người khác), <b>né tránh</b>, <b>đền bù/bù trừ</b> (kém mặt này cố giỏi mặt khác), <b>viện lý / hợp lý hóa</b> (tìm lý do nghe hợp lý cho thất bại), <b>di chuyển</b> (trút cảm xúc sang đối tượng an toàn hơn), <b>thoái bộ / thoái lùi</b> (quay về hành vi trẻ con), <b>đồng nhất hóa</b>, <b>thăng hoa</b> (chuyển năng lượng bản năng thành hoạt động được xã hội chấp nhận, như nghệ thuật, thể thao), <b>huyễn tưởng</b>, <b>phủ định</b> (chối bỏ thực tế), <b>hình thành phản ứng</b> (thể hiện ngược với cảm xúc thật)."
+},
+{
+"k": "g",
+"h": "<b>Hiểu nhanh:</b> Hãy hình dung Id là đứa trẻ đòi kẹo ngay, Superego là ông bố nghiêm khắc, Ego là người trung gian tìm cách “có kẹo mà không bị phạt”. Về cơ chế phòng vệ, đề hay cho ví dụ rồi hỏi tên: bị sếp mắng về nhà quát con là <b>di chuyển</b>; trượt thi nói “đề ra sai” là <b>hợp lý hóa</b>; ghét ai đó nhưng lại đối xử ngọt ngào quá mức là <b>hình thành phản ứng</b>; người hung hăng trở thành võ sĩ là <b>thăng hoa</b>; người lớn gặp chuyện thì khóc lăn ra như trẻ là <b>thoái bộ</b>; nghĩ người khác ghét mình trong khi chính mình ghét họ là <b>phóng chiếu</b>."
+},
+{
+"k": "p",
+"h": "<b>e) Đánh giá:</b> Ưu: lần đầu chỉ ra vai trò của vô thức, của trải nghiệm thơ ấu, mở ra phương pháp trị liệu. Hạn chế: quá đề cao bản năng tính dục, <b>sinh vật hóa</b> con người, xem nhẹ yếu tố xã hội; khó kiểm chứng."
+},
+{
+"k": "p",
+"h": "<b>2.1.2. Carl Jung (1875–1961)</b>, người Thụy Sĩ, cộng tác với Freud từ <b>1907</b> rồi tách ra."
+},
+{
+"k": "li",
+"h": "<b>Libido</b> theo Jung là <b>năng lượng sống nói chung</b>, không chỉ là năng lượng tính dục như Freud."
+},
+{
+"k": "li",
+"h": "<b>Cấu trúc nhân cách 3 phần</b>: <b>cái tôi</b> (ý thức), <b>vô thức cá nhân</b> (phức cảm, kinh nghiệm bị lãng quên), <b>vô thức tập thể</b> (di sản chung của loài người, chứa các <b>nguyên mẫu</b> như persona, anima/animus, bóng tối, cái tự thân)."
+},
+{
+"k": "li",
+"h": "<b>8 kiểu nhân cách</b> = 2 thái độ (<b>hướng ngoại / hướng nội</b>) × 4 chức năng (<b>tư duy, tình cảm, trực giác, cảm giác</b>)."
+},
+{
+"k": "li",
+"h": "<b>2 giai đoạn phát triển</b>: từ nhỏ đến trước trưởng thành; từ trưởng thành đến già. Bước ngoặt ở <b>35–40 tuổi</b> (khủng hoảng giữa đời, “khủng hoảng bản sắc”), con người chuyển từ hướng ra ngoài sang hướng vào nội tâm, ý nghĩa cuộc sống."
+},
+{
+"k": "li",
+"h": "Phương pháp: <b>trắc nghiệm liên tưởng từ</b>."
+},
+{
+"k": "note",
+"h": "<b>BẪY:</b> “Vô thức tập thể” và “nguyên mẫu” là của <b>Jung</b>, không phải Freud. Libido là “năng lượng sống chung” là quan điểm của Jung."
+},
+{
+"k": "p",
+"h": "<b>2.1.3. Alfred Adler (1870–1937)</b>, người Áo, làm việc với Freud <b>9 năm</b>, năm <b>1920</b> lập hội <b>Tâm lý học Cá nhân</b>."
+},
+{
+"k": "li",
+"h": "Nhấn mạnh nguồn gốc <b>xã hội</b> chứ không phải sinh vật; con người hướng tới <b>mục đích tương lai</b>."
+},
+{
+"k": "li",
+"h": "Động lực cơ bản: <b>khát vọng vươn tới sự ưu việt / tự khẳng định</b> (bẩm sinh)."
+},
+{
+"k": "li",
+"h": "<b>Mặc cảm tự ti</b> là động lực cho tính tích cực. <b>3 nguyên nhân</b>: <b>khiếm khuyết cơ thể</b> (thua kém cơ thể), <b>được nuông chiều</b>, <b>bị thờ ơ, bỏ rơi</b>. Cố vượt qua quá mức thành “<b>siêu đẳng bù trừ</b>” (mặc cảm tự tôn)."
+},
+{
+"k": "li",
+"h": "<b>Thứ tự sinh: con đầu</b> bị “truất ngôi” khi em ra đời, dễ thành độc đoán, bảo thủ (theo Adler, nhiều tội phạm, người loạn thần là con đầu); <b>con thứ hai</b> ganh đua, lạc quan, luôn cố vượt anh chị; <b>con út</b> dễ thành công nhất nhưng cũng dễ phụ thuộc vì được nuông chiều; <b>con một</b> trưởng thành sớm, thích làm trung tâm."
+},
+{
+"k": "g",
+"h": "<b>Hiểu nhanh:</b> Ba ông phân tâm học khác nhau ở “động lực gốc”: Freud là bản năng tính dục và phá hủy; Jung là năng lượng sống chung và vô thức tập thể; Adler là cảm giác tự ti và khát vọng vươn lên ưu việt. Thấy “thứ tự sinh”, “mặc cảm tự ti”, “bù trừ” thì chọn Adler."
+},
+{
+"k": "h",
+"h": "2.2. LÝ THUYẾT NÉT VÀ KIỂU NHÂN CÁCH",
+"s": 2
+},
+{
+"k": "h",
+"h": "2.2.1. Gordon Allport (1897–1967)",
+"s": 2
+},
+{
+"k": "li",
+"h": "<b>Định nghĩa:</b> nhân cách là <b>“tổ chức động của những hệ thống tâm – thể trong cá nhân, quy định những hành vi và suy nghĩ đặc thù”</b> của người đó."
+},
+{
+"k": "li",
+"h": "Nhân cách người trưởng thành <b>không bị quyết định bởi thời thơ ấu</b> (khác Freud). Di truyền chỉ cung cấp <b>nguyên liệu thô</b>."
+},
+{
+"k": "li",
+"h": "Coi trọng phương pháp <b>nghiên cứu trường hợp</b> (nghiên cứu cá thể)."
+},
+{
+"k": "li",
+"h": "Nêu <b>5 dấu hiệu của nhân cách lành mạnh</b> (trưởng thành)."
+},
+{
+"k": "li",
+"h": "Phân biệt <b>nét chung</b> (nhiều người cùng có, so sánh được) và <b>nét cá nhân</b> (riêng của từng người)."
+},
+{
+"k": "li",
+"h": "<b>7 giai đoạn phát triển cái tôi</b>: (1) cảm nhận <b>cơ thể</b> 0–1; (2) <b>tự xác định</b> (bản sắc) 1–2; (3) <b>tự đánh giá</b> (lòng tự trọng) 2–3; (4) <b>mở rộng</b> cái tôi 3–4; (5) <b>hình ảnh cái tôi</b> 4–6; (6) cái tôi như người <b>điều khiển</b> lý trí 6–12; (7) <b>nỗ lực</b> (phấn đấu của bản thân) sau 12."
+},
+{
+"k": "li",
+"h": "Cuốn <b>“Khuôn mẫu và sự trưởng thành trong nhân cách”</b> (1961) nêu <b>11 phương pháp</b>, 3 phương pháp chính: phân tích <b>tài liệu cá nhân</b> (nghiên cứu <b>300 bức thư</b> của một phụ nữ), <b>nghiên cứu giá trị</b> (<b>7 giá trị</b>), <b>phân tích hành vi</b>."
+},
+{
+"k": "note",
+"h": "<b>BẪY:</b> Giáo trình không trình bày “nét chủ yếu / nét trung tâm / nét thứ yếu” của Allport. Đề theo sách sẽ hỏi “nét chung – nét cá nhân”, “tổ chức động của hệ thống tâm – thể”, 7 giai đoạn cái tôi."
+},
+{
+"k": "p",
+"h": "<b>2.2.2. Raymond Cattell (1905–1998)</b> lập viện nghiên cứu năm <b>1949</b>."
+},
+{
+"k": "li",
+"h": "Ba loại nét: <b>nét bề mặt</b> (biểu hiện bên ngoài, quan sát được), <b>nét ngầm / nét gốc</b> (ẩn bên dưới, là nguồn gốc của nhiều nét bề mặt), <b>nét bệnh lý</b>."
+},
+{
+"k": "li",
+"h": "Thu được <b>hơn 4.500</b> nét bề mặt. Ví dụ: nét ngầm “<b>thiện chí</b>” nằm dưới các nét bề mặt quảng giao, vị tha, hài hước."
+},
+{
+"k": "li",
+"h": "Bằng <b>phân tích nhân tố</b>, xác định <b>35 nét cấp I = 23 nét bình thường + 12 nét bệnh lý</b>. Công cụ nổi tiếng: <b>16PF</b>."
+},
+{
+"k": "li",
+"h": "Bảng hỏi cho trẻ: <b>PSPQ (4–6 tuổi), ESPQ (6–8), CPQ (8–12), HSPQ (12–18)</b>; ngoài ra có <b>CAQ</b> (bảng hỏi phân tích lâm sàng)."
+},
+{
+"k": "p",
+"h": "<b>2.2.3. Lý thuyết năm yếu tố</b> (sách ghi McCrae &amp; Costa, 1996). Năm yếu tố: <b>tính thần kinh (nhiễu tâm), hướng ngoại, mở đối với hiểu biết (cởi mở), dễ chịu (dễ chấp nhận), ý thức (tận tâm)</b>. Đo bằng <b>NEO-PI-R</b> (chương 5)."
+},
+{
+"k": "h",
+"h": "2.2.4. Hans Eysenck",
+"s": 2
+},
+{
+"k": "li",
+"h": "<b>3 kiểu (chiều) nhân cách</b>: <b>hướng ngoại – hướng nội (E)</b>; <b>tính thần kinh (N)</b>; <b>tính tâm thần (P)</b>."
+},
+{
+"k": "li",
+"h": "Người hướng ngoại có mức <b>kích thích vỏ não thấp</b> hơn, <b>ngưỡng cảm giác cao</b> hơn nên tìm kiếm kích thích bên ngoài; người hướng nội ngược lại."
+},
+{
+"k": "li",
+"h": "N và P cao <b>không có nghĩa là bệnh lý</b>, chỉ là xu hướng."
+},
+{
+"k": "li",
+"h": "<b>4 cấp độ cấu trúc</b> (từ thấp lên cao): <b>hành vi chuyên biệt → thói quen → nét → kiểu</b>."
+},
+{
+"k": "g",
+"h": "<b>Hiểu nhanh:</b> Allport đi theo “từng cá nhân riêng biệt”, Cattell đi theo “thống kê, phân tích nhân tố” ra 16 yếu tố, Eysenck rút gọn lại còn vài chiều lớn (E, N, P). Thứ tự 4 cấp của Eysenck: làm một việc cụ thể (hành vi), lặp lại thành thói quen, nhiều thói quen gom thành nét, nhiều nét gom thành kiểu."
+},
+{
+"k": "h",
+"h": "2.3. TÂM LÝ HỌC HÀNH VI",
+"s": 2
+},
+{
+"k": "p",
+"h": "<b>2.3.1. J.B. Watson</b>: dựa trên học thuyết phản xạ có điều kiện của <b>Pavlov</b>, công thức <b>S – R</b> (kích thích – phản ứng). Nhân cách là tổng hệ thống hành vi, do môi trường quyết định. Câu nổi tiếng: cho ông <b>“một tá trẻ khỏe mạnh”</b>, ông có thể biến bất kỳ đứa nào thành bác sĩ, luật sư hay kẻ trộm."
+},
+{
+"k": "p",
+"h": "<b>2.3.2. B.F. Skinner (1904–1990)</b>, tác phẩm <b>“Khoa học và hành vi con người”</b> (1953)."
+},
+{
+"k": "li",
+"h": "Nhân cách là <b>tổ hợp các hành vi tạo tác (operant)</b>; phân biệt điều kiện hóa <b>cổ điển</b> (Pavlov) và điều kiện hóa <b>tạo tác</b>. Mô hình <b>A – B – C</b> (tiền đề – hành vi – hệ quả)."
+},
+{
+"k": "li",
+"h": "<b>Củng cố dương tính</b>: thêm cái dễ chịu để tăng hành vi. <b>Củng cố âm tính</b>: bớt đi cái khó chịu để <b>tăng</b> hành vi. <b>Trừng phạt</b>: làm <b>giảm</b> hành vi."
+},
+{
+"k": "li",
+"h": "Kỹ thuật kiểm soát hành vi: <b>tránh kích thích</b>, <b>tự quản lý sự thỏa mãn</b>…"
+},
+{
+"k": "li",
+"h": "Đánh giá nhân cách: <b>quan sát trực tiếp</b> (từ 2 người quan sát trở lên), <b>báo cáo hành vi</b>, <b>đo sinh lý</b>."
+},
+{
+"k": "note",
+"h": "<b>BẪY:</b> Củng cố âm tính <b>không phải</b> trừng phạt. Ví dụ: thắt dây an toàn thì tiếng “bíp” khó chịu tắt, nên lần sau bạn thắt dây nhanh hơn. Đó là củng cố âm tính vì hành vi <b>tăng</b> lên."
+},
+{
+"k": "p",
+"h": "<b>2.3.3. Albert Bandura</b> (sinh 1925, chủ tịch APA năm 1974): học tập xã hội – nhận thức."
+},
+{
+"k": "li",
+"h": "Công thức <b>S – O – R</b> (có yếu tố chủ thể, nhận thức ở giữa). Thí nghiệm <b>búp bê Bobo</b>."
+},
+{
+"k": "li",
+"h": "Nhân cách là tập hợp các cấu trúc nhận thức, là <b>“hành vi tập nhiễm”</b>."
+},
+{
+"k": "li",
+"h": "<b>Quyết định luận tương hỗ (bộ ba)</b>: <b>môi trường – hành vi – cá nhân</b> tác động qua lại."
+},
+{
+"k": "li",
+"h": "<b>Học tập qua quan sát</b> gồm 4 giai đoạn: <b>chú ý → ghi nhớ → tái tạo → khích lệ, thúc đẩy (động cơ)</b>. Yếu tố ảnh hưởng: đặc điểm của <b>mẫu</b>, đặc điểm của <b>người quan sát</b>, <b>giá trị của sự củng cố</b>."
+},
+{
+"k": "g",
+"h": "<b>Hiểu nhanh:</b> Watson: chỉ có kích thích và phản ứng (S–R), con người như “tờ giấy trắng”. Skinner: hành vi được giữ lại hay mất đi tùy vào hệ quả (thưởng, phạt). Bandura: không cần tự mình bị thưởng phạt, chỉ cần <b>nhìn người khác làm</b> là học được (trẻ xem người lớn đánh búp bê Bobo rồi bắt chước), và có thêm chữ O (con người, nhận thức) ở giữa."
+},
+{
+"k": "h",
+"h": "2.4. TÂM LÝ HỌC NHÂN VĂN",
+"s": 2
+},
+{
+"k": "p",
+"h": "<b>2.4.1. Abraham Maslow (1908–1970)</b>: tháp nhu cầu, từ thấp lên cao:"
+},
+{
+"k": "n",
+"h": "1. <b>Sinh lý</b> (ăn, uống, ngủ…);"
+},
+{
+"k": "n",
+"h": "2. <b>An toàn</b> (nếu không được đáp ứng, con người dễ <b>lo âu</b>);"
+},
+{
+"k": "n",
+"h": "3. <b>Chấp nhận và yêu thương</b> (thuộc về);"
+},
+{
+"k": "n",
+"h": "4. <b>Tôn trọng</b>, có 2 mức: được <b>người khác tôn trọng</b> (thấp) và <b>tự trọng</b> (cao);"
+},
+{
+"k": "n",
+"h": "5. <b>Tự thể hiện (tự hiện thực hóa)</b>."
+},
+{
+"k": "p",
+"h": "Phân biệt <b>nhu cầu thiếu hụt</b> (4 bậc dưới) và <b>nhu cầu phát triển</b> (tự thể hiện). Ngoài ra có <b>nhu cầu tâm căn</b> (bệnh lý, không giúp phát triển)."
+},
+{
+"k": "p",
+"h": "<b>2.4.2. Carl Rogers</b> (sinh 1902), tác phẩm <b>“Trị liệu thân chủ trọng tâm”</b> (1951)."
+},
+{
+"k": "li",
+"h": "<b>Kinh nghiệm cơ thể</b> (trải nghiệm toàn bộ của cá nhân), <b>cái tôi – quan niệm</b> (hình ảnh về bản thân), <b>cái tôi lý tưởng</b> (mình muốn trở thành)."
+},
+{
+"k": "li",
+"h": "<b>Khuynh hướng hiện thực hóa</b>: động lực bẩm sinh hướng tới phát triển."
+},
+{
+"k": "li",
+"h": "<b>Tương thích</b>: cái tôi khớp với kinh nghiệm thì lành mạnh. <b>Không tương thích</b> sinh ra <b>tổn thương, lo âu</b>, phát triển bất thường."
+},
+{
+"k": "li",
+"h": "<b>Điều kiện giá trị</b>: trẻ chỉ được yêu thương khi làm theo ý người lớn nên dần bóp méo kinh nghiệm của mình. Ngược lại là <b>quan tâm tích cực vô điều kiện</b>."
+},
+{
+"k": "li",
+"h": "Con người <b>hoạt động đầy đủ chức năng</b> có <b>6 đặc điểm</b> (cởi mở với trải nghiệm, sống trọn từng khoảnh khắc, tin vào bản thân, tự do, sáng tạo…)."
+},
+{
+"k": "g",
+"h": "<b>Hiểu nhanh:</b> Maslow: bụng đói thì chưa nghĩ đến chuyện được tôn trọng; phải lấp đủ các bậc dưới (thiếu hụt) mới vươn lên tự thể hiện (phát triển). Rogers: nếu “mình nghĩ mình là ai” khác xa với “mình thật sự trải nghiệm gì” thì sinh lo âu. Một đứa trẻ chỉ được khen khi đạt điểm 10 sẽ học cách chối bỏ cảm xúc thật, đó là “điều kiện giá trị”."
+},
+{
+"k": "h",
+"h": "2.5. TÂM LÝ HỌC HOẠT ĐỘNG",
+"s": 2
+},
+{
+"k": "p",
+"h": "<b>2.5.1. L.X. Vygotsky (1896–1934)</b>, người đặt nền móng cho Tâm lý học hoạt động."
+},
+{
+"k": "li",
+"h": "Thuyết <b>văn hóa – lịch sử</b>: sự phát triển văn hóa là sự hình thành các <b>chức năng tâm lý cấp cao</b> (trí nhớ, chú ý, tư duy có chủ định)."
+},
+{
+"k": "li",
+"h": "Con người dùng <b>công cụ tâm lý</b> (ký hiệu, ngôn ngữ) để làm chủ hành vi của chính mình."
+},
+{
+"k": "li",
+"h": "Nhân cách là <b>“cái tổng hợp tâm lý cao nhất”</b>, là <b>“thái độ văn hóa đối với thế giới bên ngoài, với người khác và với bản thân”</b>."
+},
+{
+"k": "h",
+"h": "2.5.2. A.N. Leonchiev (1907–1979)",
+"s": 2
+},
+{
+"k": "li",
+"h": "Phân biệt <b>cá thể</b> (cái sinh học, có từ khi sinh) với <b>nhân cách</b> (một <b>cấu tạo tâm lý mới</b>, hình thành từ các <b>quan hệ xã hội</b> trong hoạt động)."
+},
+{
+"k": "li",
+"h": "<b>Động cơ nằm ngoài chủ thể, ở trong đối tượng</b> của hoạt động. Phân biệt <b>động cơ tạo ý</b> (cho hoạt động ý nghĩa cá nhân) và <b>động cơ thúc đẩy</b> (chỉ kích thích thêm)."
+},
+{
+"k": "li",
+"h": "Thứ bậc động cơ hình thành ở tuổi <b>0–3</b>; tự ý thức phát triển mạnh nhất ở tuổi <b>12–15</b>."
+},
+{
+"k": "li",
+"h": "<b>3 thông số</b> cơ bản của nhân cách: (1) <b>độ rộng</b> các mối quan hệ với thế giới; (2) <b>mức độ thứ bậc</b> của các hoạt động, động cơ (<b>quan trọng nhất</b>); (3) <b>cấu trúc chung</b>."
+},
+{
+"k": "li",
+"h": "Cấu trúc nhân cách theo Leonchiev: một cấu tạo tâm lý <b>tương đối bền vững của các động cơ tạo ý được sắp xếp thứ bậc</b>."
+},
+{
+"k": "g",
+"h": "<b>Hiểu nhanh:</b> Ví dụ của động cơ tạo ý và động cơ thúc đẩy: sinh viên học vì muốn thành nhà tâm lý giỏi (động cơ tạo ý, cho việc học ý nghĩa) và còn học vì muốn được học bổng (động cơ thúc đẩy, chỉ thêm “lực đẩy”). Leonchiev cho rằng thứ tự ưu tiên của các động cơ trong mỗi người chính là “xương sống” của nhân cách."
+}
+]
+},
+{
+"t": "Chương 3. Nhân cách và sự hình thành, phát triển nhân cách",
+"b": [
+{
+"k": "h",
+"h": "3.1. Khái niệm nhân cách",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Tác giả / trường phái</b>",
+"<b>Quan niệm</b>"
+],
+[
+"Phân tâm học",
+"Nhân cách do bản năng, vô thức chi phối (cái ấy – cái tôi – cái siêu tôi)."
+],
+[
+"Hành vi",
+"Nhân cách là tổng các hành vi, do môi trường (kích thích) tạo ra."
+],
+[
+"Nhân văn",
+"Nhân cách là con người tự hiện thực hóa, hướng tới phát triển."
+],
+[
+"<b>Kendra Cherry</b>",
+"Nhân cách là <b>cấu trúc bên trong</b> của mỗi cá nhân, gồm nhận thức, thái độ xã hội và các mẫu hành vi; tồn tại khá nhất quán suốt đời nên giúp <b>dự đoán</b> cách một người suy nghĩ, phản ứng."
+],
+[
+"<b>Hồ Chí Minh</b>",
+"Nhân cách là con người <b>đầy đủ Đức và Tài</b>."
+],
+[
+"<b>Phạm Minh Hạc</b>",
+"Nhân cách là <b>hệ thống các thái độ</b> của mỗi người, thể hiện ở mức độ phù hợp giữa thang giá trị của người ấy với thang giá trị của cộng đồng, xã hội. <b>“Độ phù hợp càng cao nhân cách càng lớn”</b>."
+],
+[
+"<b>Nguyễn Quang Uẩn</b>",
+"Tổ hợp những đặc điểm, thuộc tính tâm lý của cá nhân, biểu hiện <b>bản sắc và giá trị xã hội</b> của con người."
+],
+[
+"<b>Nguyễn Ngọc Bích</b>",
+"Nhân cách là <b>hệ thống những phẩm giá xã hội</b> của cá nhân, thể hiện phẩm chất bên trong và các mối quan hệ của cá nhân với người khác, tập thể, công việc."
+],
+[
+"<b>Nguyễn Xuân Thức</b> (sách <b>chọn định nghĩa này</b>)",
+"Nhân cách là <b>“tổ hợp các đặc điểm, thuộc tính tâm lý của cá nhân, quy định hành vi xã hội và giá trị xã hội của cá nhân đó”</b>."
+]
+]
+},
+{
+"k": "li",
+"h": "Chuỗi khái niệm: <b>con người sinh học → cá nhân → chủ thể → cá tính</b>. Cá nhân là một thành viên cụ thể của xã hội; chủ thể là người hoạt động có ý thức; cá tính là cái độc đáo, không lặp lại."
+},
+{
+"k": "li",
+"h": "Con người <b>sinh ra chưa có nhân cách</b>; khi chết đi nhân cách không còn, chỉ còn lại <b>giá trị</b> của nhân cách đó."
+},
+{
+"k": "note",
+"h": "<b>BẪY:</b> Nếu đề hỏi “định nghĩa được giáo trình lựa chọn” thì chọn câu có cụm “<b>quy định hành vi xã hội và giá trị xã hội</b>” (Nguyễn Xuân Thức), không chọn “bản sắc và giá trị xã hội” (Nguyễn Quang Uẩn)."
+},
+{
+"k": "h",
+"h": "3.2. Đặc điểm của nhân cách (4 đặc điểm)",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Đặc điểm</b>",
+"<b>Nội dung theo sách</b>"
+],
+[
+"<b>Tính ổn định</b>",
+"Thuộc tính tâm lý hình thành lâu dài nên <b>khó thay đổi, khó mất đi</b>; giúp <b>dự đoán trước</b> hành vi. Nhưng nhân cách <b>không bất biến</b>, nên giáo dục lại được. Người hiền lành cả đời bỗng phạm tội cuối đời <b>không phủ nhận</b> tính ổn định, vì đó là hậu quả của dồn nén âm ỉ bên trong."
+],
+[
+"<b>Tính thống nhất</b>",
+"Các thuộc tính hợp thành một khối; thống nhất giữa bản chất bên trong với biểu hiện bên ngoài; giữa quá khứ, hiện tại, tương lai; giữa <b>3 cấp độ</b>: <b>nhân cách cá nhân</b> (quan hệ bên trong một người, vươn tới mục tiêu tự đặt ra), <b>liên nhân cách</b> (các nhân cách ảnh hưởng lẫn nhau, hợp tác vì mục tiêu chung), <b>siêu nhân cách</b>. Đến khoảng <b>18 tuổi</b> nhân cách chưa ổn định, thống nhất tương đối."
+],
+[
+"<b>Tính tích cực</b>",
+"Thể hiện <b>xu hướng vươn lên, hoàn thiện</b>. Nhân cách không tự nhiên sinh ra, không di truyền; được hình thành do <b>tính tích cực hoạt động và giao lưu</b> của cá nhân. Nhân cách vừa là sản phẩm vừa là chủ thể của hoạt động."
+],
+[
+"<b>Tính giao lưu</b>",
+"Nhân cách chỉ hình thành, tồn tại trong giao lưu với người khác. Ví dụ <b>trẻ bị bỏ rơi lớn lên cùng thú</b> không có nhân cách; máy móc không có nhân cách."
+]
+]
+},
+{
+"k": "g",
+"h": "<b>Hiểu nhanh:</b> Mẹo nhớ 4 đặc điểm là “Ổn – Thống – Tích – Giao”. Đề hay cho tình huống: “dựa vào tính cách của bạn A có thể đoán A sẽ phản ứng thế nào” là tính ổn định; “cậu bé sống với bầy sói không nói được, không có nhân cách người” là tính giao lưu; “con người luôn muốn hoàn thiện bản thân, tự cải tạo mình” là tính tích cực."
+},
+{
+"k": "h",
+"h": "3.3. Cấu trúc của nhân cách",
+"s": 2
+},
+{
+"k": "li",
+"h": "<b>Leonchiev:</b> cấu trúc nhân cách là <b>cấu tạo tâm lý tương đối bền vững của những động cơ tạo ý được sắp xếp thứ bậc</b>."
+},
+{
+"k": "li",
+"h": "Giáo trình <b>đồng ý với Lê Khanh</b>: cấu trúc gồm <b>4 thành tố</b>:"
+},
+{
+"k": "n",
+"h": "1. <b>Xu hướng</b>: các xung lực tâm lý định hướng thái độ và tính tích cực; gồm <b>nhu cầu, hứng thú, thế giới quan, niềm tin, lý tưởng</b>."
+},
+{
+"k": "n",
+"h": "2. <b>Năng lực</b>: hệ thống thuộc tính phù hợp với yêu cầu hoạt động, đảm bảo thành công; giúp <b>hiện thực hóa xu hướng</b>, nên <b>bộc lộ sau xu hướng</b>."
+},
+{
+"k": "n",
+"h": "3. <b>Phong cách</b>: hợp thành bởi <b>tính cách và khí chất</b>; thể hiện tính ổn định; giúp <b>dự đoán</b> nhân cách."
+},
+{
+"k": "n",
+"h": "4. <b>Cái tôi</b>: phần <b>tự ý thức</b>, có vai trò <b>điều khiển</b> các thuộc tính, tự kiểm tra, sửa chữa hành vi."
+},
+{
+"k": "li",
+"h": "Sách đi sâu <b>3 mặt cơ bản</b>: <b>nhu cầu; động cơ; cái tôi – tự ý thức</b>."
+},
+{
+"k": "p",
+"h": "<b>Nhu cầu</b> xuất phát từ trạng thái <b>thiếu thốn</b> của cơ thể. Theo Tâm lý học hoạt động, <b>hoạt động là nguồn gốc</b> của nhu cầu. Theo <b>Rubinstein</b>, nhu cầu phát triển qua các bậc: <b>ý hướng → ý muốn → ý định</b>."
+},
+{
+"k": "p",
+"h": "<b>Động cơ:</b> theo Leonchiev, động cơ là <b>đối tượng</b> đáp ứng nhu cầu (nằm ngoài chủ thể). Động cơ có 3 thành phần <b>nhận thức, xúc cảm, ý chí</b>. Phân biệt: <b>nhu cầu là nguồn gốc</b> của tính tích cực, <b>động cơ là mục đích</b> của hoạt động (ví dụ cái bánh: đói là nhu cầu, cái bánh là động cơ)."
+},
+{
+"k": "p",
+"h": "<b>Cái tôi – tự ý thức</b>: sự nhận thức, đánh giá và điều khiển bản thân."
+},
+{
+"k": "note",
+"h": "<b>BẪY:</b> Phong cách = tính cách + khí chất (không phải năng lực). Thành tố “điều khiển” là <b>cái tôi</b>. Thành tố “định hướng” là <b>xu hướng</b>."
+},
+{
+"k": "h",
+"h": "3.4. Sự hình thành và phát triển nhân cách",
+"s": 2
+},
+{
+"k": "p",
+"h": "<b>3.4.1. Cơ chế: lĩnh hội kinh nghiệm văn hóa – xã hội – lịch sử</b> thông qua <b>hoạt động</b> (và giao tiếp) của chính cá nhân. Ví dụ tiếng khóc của trẻ: ban đầu là phản xạ sinh học, dần dần thành phương tiện giao tiếp mang ý nghĩa xã hội."
+},
+{
+"k": "h",
+"h": "3.4.2. Tiêu chí:",
+"s": 2
+},
+{
+"k": "li",
+"h": "<b>Hình thành</b>: xuất hiện <b>ý thức bản ngã (cái tôi)</b>, khoảng <b>2–3 tuổi</b>. Ý thức và tự ý thức hình thành qua <b>hành động với đồ vật, vui chơi, tương tác</b>."
+},
+{
+"k": "li",
+"h": "<b>Phát triển</b>: đến tuổi <b>vị thành niên (15–16)</b>, cá nhân làm chủ được <b>tự nhiên, xã hội và bản thân</b>."
+},
+{
+"k": "p",
+"h": "<b>3.4.3. Các giai đoạn</b> (chia theo sự hình thành, phát triển của <b>ý thức và tự ý thức</b>):"
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Giai đoạn</b>",
+"<b>Tuổi</b>",
+"<b>Đặc điểm</b>"
+],
+[
+"<b>Hình thành</b>",
+"<b>1–3</b> (cuối mục sách ghi 2–3)",
+"Khoảng 1 tuổi trẻ gán tên gọi vào mình; 2 tuổi nhận ra mình trong gương, ảnh; 3 tuổi cái “tôi” hình thành. Dấu hiệu nổi bật: <b>khủng hoảng tuổi lên ba</b> (bướng bỉnh, muốn độc lập). Nguyên nhân rối loạn nhân cách bắt nguồn từ đây; <b>giáo dục gia đình</b> đặc biệt quan trọng."
+],
+[
+"<b>Phát triển</b>",
+"<b>4–18</b>",
+"Chịu tác động của môi trường, giáo dục (gia đình, nhà trường), tính tích cực hoạt động. Lệch lạc cuối giai đoạn nếu không hỗ trợ sẽ suy thoái rất nhanh."
+],
+[
+"<b>Ổn định</b>",
+"<b>19–40</b>",
+"Bản sắc cái tôi rõ nét, chấp nhận bản thân; các bước ngoặt (lập gia đình, sinh con) vẫn tiếp nối đặc trưng cũ."
+],
+[
+"<b>Cải tổ</b>",
+"<b>sau 40</b>",
+"Đỉnh cao cuộc đời; khủng hoảng mới, muốn cái tôi mới; cuối giai đoạn nhìn lại cuộc đời: hài lòng thì cái tôi trọn vẹn, không thì thất vọng."
+]
+]
+},
+{
+"k": "h",
+"h": "3.4.4. Các yếu tố ảnh hưởng:",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Yếu tố</b>",
+"<b>Vai trò (theo sách)</b>",
+"<b>Nội dung</b>"
+],
+[
+"<b>Sinh học (di truyền)</b>",
+"<b>Tiền đề</b>",
+"Tạo cơ sở vật chất (4 kiểu thần kinh, đặc điểm cơ thể); không quyết định nhân cách."
+],
+[
+"<b>Môi trường</b>",
+"Điều kiện, nguồn gốc",
+"Môi trường tự nhiên và xã hội; nhấn mạnh <b>gia đình</b>."
+],
+[
+"<b>Hoạt động</b>",
+"<b>Quyết định</b> trực tiếp",
+"Nhân cách hình thành và bộc lộ qua hoạt động; <b>hoạt động chủ đạo</b> mỗi lứa tuổi tạo ra cấu tạo tâm lý mới; quan trọng là <b>tự hoạt động</b>."
+],
+[
+"<b>Giao tiếp</b>",
+"Sách cũng gọi là <b>yếu tố quyết định</b>",
+"Lĩnh hội chuẩn mực; <b>ngôn ngữ là hệ thống tín hiệu thứ hai</b>; ví dụ trẻ sống với thú."
+],
+[
+"<b>Giáo dục</b>",
+"<b>Chủ đạo</b>",
+"Định hướng; <b>đẩy nhanh</b> sự phát triển (vùng phát triển gần); khơi gợi tiềm năng; <b>bù đắp khuyết tật</b>; <b>giáo dục lại</b>. Đề cao <b>giáo dục gia đình</b> và <b>tự giáo dục</b>; giáo dục <b>định hướng giá trị</b> trước, rồi giáo dục <b>kỹ năng sống</b>."
+]
+]
+},
+{
+"k": "p",
+"h": "<b>Kỹ năng sống</b> theo sách: <b>“khả năng chuyển dịch kiến thức, thái độ, giá trị thành hành động thực tế tích cực”</b>."
+},
+{
+"k": "g",
+"h": "<b>Hiểu nhanh:</b> Bộ “vai trò” cần thuộc lòng: di truyền là <b>tiền đề</b>, giáo dục là <b>chủ đạo</b>, hoạt động (và giao tiếp) là <b>quyết định</b>. Nếu đề cho ví dụ “một đứa trẻ khuyết tật được dạy chữ nổi để đọc” thì đó là vai trò <b>bù đắp</b> của giáo dục; “trẻ hư được cải tạo” là <b>giáo dục lại</b>; “dạy trước một bước, kéo trẻ đi lên” là <b>đẩy nhanh</b> sự phát triển (vùng phát triển gần của Vygotsky)."
+}
+]
+},
+{
+"t": "Chương 4. Rối loạn nhân cách",
+"b": [
+{
+"k": "h",
+"h": "4.1. Khái quát chung",
+"s": 2
+},
+{
+"k": "p",
+"h": "Nhân cách phát triển theo <b>2 hướng</b>: <b>tích cực</b> (phù hợp giá trị xã hội) và <b>bệnh lý</b> (không phù hợp)."
+},
+{
+"k": "p",
+"h": "<b>Nhân cách bình thường</b> đi theo chuẩn mực xã hội, được đánh giá qua <b>5 tiêu chí</b>: <b>tính sẵn sàng trải nghiệm; sự tận tâm; tính hướng ngoại; tính dễ hợp; nhiễu tâm</b>."
+},
+{
+"k": "li",
+"h": "Không sẵn sàng trải nghiệm thì không hoạt động, nhân cách không hình thành."
+},
+{
+"k": "li",
+"h": "Hoạt động không có mục đích, hời hợt, thiếu tận tâm là dấu hiệu bất thường."
+},
+{
+"k": "li",
+"h": "Không giao tiếp, không hướng ngoại thì thiếu thông tin đối chiếu, phân tích phiến diện."
+},
+{
+"k": "li",
+"h": "<b>Tính dễ hợp</b> về bản chất là <b>tính linh hoạt, dễ thích nghi</b>."
+},
+{
+"k": "li",
+"h": "Nhân cách bình thường là nhân cách <b>có nhiễu tâm, nhận thức được và có nhu cầu giải quyết</b>; không nhận ra, <b>phủ nhận</b> vấn đề của mình là dấu hiệu bệnh lý."
+},
+{
+"k": "p",
+"h": "<b>Tiêu chí chẩn đoán theo DSM-5</b> (Hiệp hội Tâm thần Hoa Kỳ):"
+},
+{
+"k": "li",
+"h": "Mẫu hình hành vi, trải nghiệm bên trong <b>bền vững</b>, sai lệch so với chuẩn mực văn hóa;"
+},
+{
+"k": "li",
+"h": "<b>Không linh hoạt</b>, <b>lan tỏa</b> khắp các tình huống cá nhân và xã hội;"
+},
+{
+"k": "li",
+"h": "Gây <b>đau khổ</b> hoặc <b>suy giảm chức năng</b> đáng kể;"
+},
+{
+"k": "li",
+"h": "<b>Ổn định, lâu dài</b>, khởi đầu <b>trước khi trưởng thành</b>;"
+},
+{
+"k": "li",
+"h": "Không phải do dùng thuốc."
+},
+{
+"k": "p",
+"h": "<b>Khó khăn khi chẩn đoán</b>: khó dự đoán chắc chắn; bất đồng quan điểm (ví dụ <b>ICD-10 không trình bày rối loạn nhân cách ranh giới, dạng phân lập</b>); rối loạn mang tính tuyệt đối (có hoặc không) trong khi nét nhân cách khó đánh giá tuyệt đối; nhiều triệu chứng trùng với rối loạn khác."
+},
+{
+"k": "p",
+"h": "<b>Định nghĩa của sách:</b> Rối loạn nhân cách là <b>các đặc điểm nhân cách không linh hoạt, kém thích nghi một cách lâu bền và gây ra sự yếu kém chức năng hoặc làm cá nhân đau khổ</b>. Người rối loạn nhân cách cho rằng suy nghĩ của họ là bình thường nên thường <b>đổ lỗi cho người khác</b>."
+},
+{
+"k": "h",
+"h": "4.2. Mô hình nguyên nhân (3 mô hình)",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Mô hình</b>",
+"<b>Nội dung</b>"
+],
+[
+"<b>Sinh lý</b>",
+"Rối loạn dẫn truyền thần kinh: sợi trục phóng quá nhiều/quá ít chất dẫn truyền; sợi nhánh quá nhạy/quá kém nhạy; chất dẫn truyền đọng ở synapse quá ít/quá lâu. Các chất: <b>Acetylcholine</b> (phổ biến nhất; cơ, chú ý, trí nhớ; thấp liên quan <b>Alzheimer</b>); <b>Dopamine</b> (kiểm soát cơ, ảo giác; tăng liên quan <b>tâm thần phân liệt</b>); <b>Endorphins</b> (ngăn chặn đau); <b>GABA</b> (ức chế sự lan rộng chất dẫn truyền xấu, nhất là dopamine); <b>Norepinephrine</b> (điều chỉnh tâm trạng, tăng tỉnh táo; liên quan rối loạn tâm trạng, ăn uống); <b>Serotonin</b> (chống lại norepinephrine, ức chế hoạt động, gây ngủ; liên quan lo âu, tâm trạng, ăn uống). Ngoài ra: cấu tạo não (bán cầu phải: không gian, thị giác, cảm xúc; bán cầu trái: ngôn ngữ; <b>thalamus</b>: “trạm tiếp sức”; <b>hypothalamus</b>: điều chỉnh xung năng cơ thể; <b>hệ limbic</b>: cảm xúc, động cơ) và kiểu thần kinh (ví dụ người bốc đồng dễ lạm dụng chất)."
+],
+[
+"<b>Môi trường sống</b>",
+"Theo <b>Marsha Linehan</b> (người thừa nhận mình từng bị rối loạn nhân cách): môi trường sống không lành mạnh là <b>nguyên nhân cơ bản nhất</b>. Gồm: <b>gia đình mất hiệu lực</b> (không tôn trọng ý kiến, cái tôi của trẻ; cha mẹ giáo dục không thống nhất, như mẹ phạt “khoảng lặng” thì bố lại dỗ dành); <b>quan hệ gắn bó không lành mạnh</b> (cha mẹ nghiện, đi tù, bỏ bê nên trẻ thiếu an toàn, thiếu hình mẫu); <b>bị lạm dụng thể chất, tình dục</b> thời thơ ấu."
+],
+[
+"<b>Nhận thức</b>",
+"Tình huống → <b>suy nghĩ tự động</b> → cảm xúc, hành vi. Gốc rễ của cảm xúc, hành vi rối loạn là <b>suy nghĩ tự động lệch chuẩn</b>, bắt nguồn từ <b>niềm tin</b> hình thành từ trải nghiệm thơ ấu (ví dụ đứa trẻ làm vỡ cốc nước bị bố mắng, dần tin mình “vụng về”, chỉ nhìn mặt tiêu cực). Niềm tin điển hình: <b>thế giới thù địch, lạnh lẽo</b>; “ta phải hại người khác trước khi họ hại ta”."
+]
+]
+},
+{
+"k": "g",
+"h": "<b>Hiểu nhanh:</b> Ba mô hình trả lời ba câu hỏi: “não và chất hóa học có trục trặc không?” (sinh lý), “lớn lên trong gia đình thế nào?” (môi trường, Linehan), “người đó nghĩ gì về thế giới?” (nhận thức, suy nghĩ tự động). Thấy tên Marsha Linehan là chọn mô hình môi trường sống. Thấy “suy nghĩ tự động” là chọn mô hình nhận thức."
+},
+{
+"k": "h",
+"h": "4.3. Phân loại (theo DSM-5, 3 nhóm)",
+"s": 2
+},
+{
+"k": "p",
+"h": "Hai bộ tiêu chí chính thống: <b>ICD-10</b> (Tổ chức Y tế thế giới, WHO) và <b>DSM-5</b> (Hiệp hội Tâm thần Mỹ). Giáo trình phân loại theo <b>DSM-5</b>."
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Nhóm</b>",
+"<b>Loại</b>",
+"<b>Đặc trưng và tiêu chí</b>"
+],
+[
+"<b>Kỳ quặc, dị thường</b>",
+"Hoang tưởng (đặc trưng, phổ biến nhất của nhóm; ở Mỹ <b>4,4%</b>); không hứng thú; kì dị",
+"<b>Hoang tưởng</b>: đa nghi vô cớ, khó tin người, đố kỵ dai dẳng; lời khen cũng bị cho là chê; nghi vợ/chồng ngoại tình. Cảm xúc chính: <b>lo lắng, nghi ngờ, tức giận</b>. Chẩn đoán: <b>ít nhất 4</b> triệu chứng. Cần chú ý <b>yếu tố văn hóa</b>."
+],
+[
+"<b>Lo âu, sợ hãi</b>",
+"<b>Né tránh</b> (301.82, F60.6)",
+"Tỉ lệ <b>2,4%</b> dân số; <b>10%</b> bệnh nhân tâm thần ngoại trú. Ức chế trong quan hệ, tự đánh giá thấp, nhạy cảm với phán xét; <b>rất muốn được yêu thích nhưng sợ bị từ chối</b> nên né tránh. Là <b>phổ tiếp diễn với ám sợ xã hội</b>. Chẩn đoán: <b>tối thiểu 4</b> biểu hiện; xuất hiện đầu tuổi trưởng thành."
+],
+[
+"",
+"<b>Phụ thuộc</b> (301.6, F60.7)",
+"Quá trông cậy người khác, không tự chịu trách nhiệm. Hai giả định: “Tôi không có năng lực nên không ứng phó được”; “Tôi cần ai đó chăm sóc tôi”. Khó ra quyết định, khó phản đối vì sợ mất hỗ trợ, nhanh chóng tìm quan hệ mới. Chẩn đoán: <b>5 triệu chứng trở lên</b>."
+],
+[
+"",
+"<b>Ám ảnh cưỡng bức</b> (301.4, F60.5)",
+"Cầu toàn, quá chú ý chi tiết, cứng nhắc, muốn kiểm soát; quá chú tâm công việc, bỏ giải trí; <b>không hào phóng về tiền</b>; không vứt đồ hết giá trị. Chẩn đoán: <b>4 trở lên</b>. Phân biệt với rối loạn ám ảnh cưỡng bức: <b>rối loạn nhân cách</b> thực hiện nghi thức <b>tự nguyện, vui vẻ</b>; <b>rối loạn ám ảnh cưỡng bức</b> thì <b>buộc phải</b> làm nghi thức để giảm lo âu và thấy khó chịu."
+],
+[
+"<b>Kịch tính</b>",
+"<b>Chống đối xã hội</b>",
+"Bỏ qua chuẩn mực, luật pháp; dối trá, hung hăng, vô trách nhiệm, <b>thiếu mặc cảm tội lỗi</b>; dấu hiệu sớm là rối loạn hành vi thời thơ ấu. Chẩn đoán: <b>3 trở lên</b>."
+],
+[
+"",
+"<b>Ranh giới</b> (301.83, F60.3)",
+"Khoảng <b>5,6%</b> người Mỹ; <b>70%</b> có ý nghĩ tự sát, <b>4– 9%</b> đã tự sát. Cảm xúc thay đổi đột ngột, xung động cao, cảm giác <b>trống rỗng</b>, sợ bị bỏ rơi, quan hệ “tuyệt vời hoặc tồi tệ”. Chẩn đoán: <b>5 trở lên</b>. Phân biệt với tâm thần phân liệt (không có loạn thần đủ dài, không rối loạn tư duy)."
+],
+[
+"",
+"<b>Phân ly</b> (301.50, F60.4)",
+"Cảm xúc cường điệu, kịch tính để <b>tìm sự chú ý</b>; nhiệt tình, hấp dẫn bề ngoài nhưng giả tạo; khiêu khích, quyến rũ; than phiền bệnh cơ thể; nói nhiều nhưng không có nội dung; cho rằng bạn bè thân với mình hơn thực tế."
+],
+[
+"",
+"<b>Ái kỷ</b> (301.81, F60.81)",
+"Phóng đại tầm quan trọng bản thân, cho mình vĩ đại, đòi được ngưỡng mộ, <b>thiếu thấu cảm</b>, khó chấp nhận phê phán, mơ tưởng quyền lực, vinh quang, hay ghen tị, ngạo mạn."
+]
+]
+},
+{
+"k": "p",
+"h": "Kết luận của chương: rối loạn nhân cách được chẩn đoán muộn, <b>khoảng sau 18 tuổi</b>, kéo dài suốt đời, nhưng triệu chứng có thể xuất hiện từ ấu thơ, vị thành niên; cần <b>phát hiện và can thiệp sớm</b>."
+},
+{
+"k": "g",
+"h": "<b>Hiểu nhanh:</b> Đề hay cho mô tả rồi hỏi tên rối loạn. “Rất muốn có bạn nhưng sợ bị chê nên không dám tham gia” là <b>né tránh</b>. “Việc gì cũng phải hỏi người khác, chia tay là tìm ngay người mới để dựa” là <b>phụ thuộc</b>. “Nghi đồng nghiệp chơi xấu, nghi vợ ngoại tình dù không có bằng chứng” là <b>hoang tưởng</b>. “Cảm xúc lên xuống thất thường, thấy trống rỗng, sợ bị bỏ rơi, tự làm hại mình” là <b>ranh giới</b>. “Luôn muốn là trung tâm, khoa trương, quyến rũ để được chú ý” là <b>phân ly</b> (kịch tính). “Tự cho mình vĩ đại, đòi được ngưỡng mộ, không đồng cảm” là <b>ái kỷ</b>. “Lừa đảo, vi phạm pháp luật mà không ân hận” là <b>chống đối xã hội</b>. “Cầu toàn, keo kiệt, cứng nhắc theo quy tắc” là <b>ám ảnh cưỡng bức</b>."
+},
+{
+"k": "note",
+"h": "<b>BẪY về số triệu chứng tối thiểu:</b> hoang tưởng ≥ 4; né tránh ≥ 4; ám ảnh cưỡng bức ≥ 4; phụ thuộc ≥ 5; ranh giới ≥ 5; chống đối xã hội ≥ 3."
+}
+]
+},
+{
+"t": "Chương 5. Đánh giá nhân cách",
+"b": [
+{
+"k": "p",
+"h": "Mục tiêu thái độ của chương: chỉ thực hiện đánh giá nhân cách nhằm mục đích <b>nghiên cứu và can thiệp tâm lý</b>."
+},
+{
+"k": "h",
+"h": "5.1. Khái niệm",
+"s": 2
+},
+{
+"k": "li",
+"h": "Có tác giả coi đánh giá là chẩn đoán, có tác giả coi đánh giá đồng nghĩa với đo lường. Sách hiểu đánh giá theo <b>nghĩa rộng, bao gồm cả chẩn đoán</b>."
+},
+{
+"k": "li",
+"h": "<b>Chẩn đoán</b>: xác định <b>bản chất và nguyên nhân</b> của rối nhiễu. <b>Đo lường</b>: dùng <b>thang đo chuẩn hóa</b> để thu thập thông tin phục vụ đánh giá."
+},
+{
+"k": "li",
+"h": "Đánh giá nhân cách dùng trong <b>lâm sàng</b> để hỗ trợ chẩn đoán và quyết định điều trị."
+},
+{
+"k": "h",
+"h": "5.2. Năm nguyên tắc",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Nguyên tắc</b>",
+"<b>Nội dung chính</b>"
+],
+[
+"1. <b>Mục đích</b>",
+"Phải xác định rõ mục đích trước; <b>chưa có mục đích thì không đánh giá</b>. Tuân thủ quy tắc “<b>tôn trọng thân chủ</b>”. Các mục đích: <b>sàng lọc; chẩn đoán; định hướng tham vấn; lượng giá sau tham vấn, trị liệu</b>."
+],
+[
+"2. <b>Lựa chọn, sử dụng công cụ</b>",
+"Công cụ nên <b>chuyên biệt</b>; được <b>chuẩn hóa</b> trên mẫu, có <b>độ tin cậy và hiệu lực</b> cao; thể hiện được các <b>biến gây nhiễu</b>."
+],
+[
+"3. <b>Diễn giải và chuyển giao kết quả</b>",
+"Chuyển <b>điểm thô</b> sang <b>điểm tham chiếu</b> (điểm thô chỉ là kết quả đọc được, điểm tham chiếu mới tin cậy và cần diễn giải); diễn giải theo tiêu chí từng công cụ; kết hợp nhiều nguồn; đặt vào <b>bối cảnh văn hóa</b>."
+],
+[
+"4. <b>Chọn người thực hiện</b>",
+"Được đào tạo cơ bản về Tâm lý học; được tập huấn công cụ; hiểu biết các công cụ; có kỹ năng xây dựng quan hệ; trang phục lịch sự, giọng nói rõ ràng."
+],
+[
+"5. <b>Đạo đức</b>",
+"<b>Bảo mật</b>; <b>tôn trọng</b> thân chủ; <b>tránh quy gán</b> vấn đề của thân chủ; tuân thủ đạo đức nghề tham vấn, trị liệu."
+]
+]
+},
+{
+"k": "h",
+"h": "5.3. Năm nguồn thông tin",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Nguồn</b>",
+"<b>Điểm cần nhớ</b>"
+],
+[
+"1. <b>Tự khai báo</b>",
+"Được coi là <b>quan trọng và đáng tin cậy nhất</b>, là “<b>xương sống</b>” của quá trình đánh giá. Khó khăn: chủ quan, phóng đại hoặc giảm nhẹ. Trừ trường hợp <b>loạn thần</b>, vẫn phải tôn trọng, tin vào thông tin thân chủ cung cấp. Kỹ thuật: <b>phỏng vấn, trắc nghiệm, phiếu điều tra</b>."
+],
+[
+"2. <b>Quan sát</b>",
+"Phương pháp đảm bảo <b>tính khách quan nhất</b>; thường kết hợp <b>phân tích hành vi chức năng</b>; có thể quan sát cả trong lúc phỏng vấn, làm trắc nghiệm."
+],
+[
+"3. <b>Hồ sơ cá nhân</b>",
+"Thông tin theo <b>chiều dài sự phát triển</b> (từ thai nghén, sinh nở, học tập, thành tích…); dùng để <b>đối chiếu</b> với lời tự khai."
+],
+[
+"4. <b>Hoạt động và sản phẩm hoạt động</b>",
+"Hoạt động là yếu tố quyết định nhân cách; quan sát thời gian, thao tác, sự linh hoạt, khó khăn, thái độ, kết quả. Đây chính là kỹ thuật <b>phân tích hành vi chức năng</b>."
+],
+[
+"5. <b>Thang đo</b>",
+"Trắc nghiệm đã chuẩn hóa. Hai loại: <b>phóng chiếu</b> (TAT, CAT, chú lợn chân đen) và <b>khách quan</b> (bảng hỏi: Eysenck, MMPI, Cattell, NEO-PI-R). Hiện nay <b>NEO-PI-R được chú ý nhiều hơn</b>."
+]
+]
+},
+{
+"k": "g",
+"h": "<b>Hiểu nhanh:</b> Hai câu hay bị đảo: “nguồn quan trọng, đáng tin nhất” là <b>tự khai báo</b>; “phương pháp khách quan nhất” là <b>quan sát</b>. Hồ sơ cá nhân là để “đối chiếu theo thời gian”. Nhớ phân loại trắc nghiệm: có tranh, kể chuyện là phóng chiếu; có bảng câu hỏi trả lời có/không là khách quan."
+},
+{
+"k": "h",
+"h": "5.4. Trắc nghiệm Eysenck (EPI)",
+"s": 2
+},
+{
+"k": "li",
+"h": "Năm <b>1947</b>, Eysenck (giáo sư người <b>Anh</b>) nghiên cứu <b>700 quân nhân suy nhược thần kinh</b>, từ <b>39 biến số</b> rút ra <b>2 yếu tố</b>: <b>tính thần kinh</b> (dễ bị kích thích) và <b>hướng nội – hướng ngoại</b>."
+},
+{
+"k": "li",
+"h": "<b>Hướng ngoại</b>: cởi mở, nhiều bạn, xung động, lạc quan, thích hành động, cảm xúc không được kiểm soát chặt. <b>Hướng nội</b>: điềm tĩnh, rụt rè, nội quan, thích kế hoạch, trật tự, kiểm soát chặt cảm xúc."
+},
+{
+"k": "li",
+"h": "Giả thuyết: kiểu thần kinh <b>mạnh – yếu của Pavlov</b> gần với <b>hướng ngoại – hướng nội</b>. Người <b>hướng nội</b>: mạch nhanh, ngưỡng thính giác thấp, hình thành phản xạ có điều kiện nhanh, trí tuệ cao hơn. Người <b>hướng ngoại</b>: mạch chậm, ngưỡng cảm giác cao, khó thành lập phản xạ có điều kiện."
+},
+{
+"k": "li",
+"h": "EPI có <b>57 câu</b> = <b>24 câu hướng nội – ngoại + 24 câu ổn định thần kinh + 9 câu kiểm tra độ tin cậy</b>. Trả lời “có” (+) / “không” (−); tốc độ <b>2–3 câu/phút</b>; dùng câu trả lời đầu tiên."
+},
+{
+"k": "li",
+"h": "Tính điểm: <b>cột A</b> = hướng nội/ngoại; <b>cột B</b> = ổn định/không ổn định cảm xúc; <b>cột C</b> = độ tin cậy (<b>≤ 4</b> điểm thì chấp nhận được)."
+},
+{
+"k": "li",
+"h": "Hai trục mỗi trục <b>24 điểm</b>, mốc giữa <b>12</b>; tọa độ rơi vào góc nào thì ra kiểu đó: <b>hướng ngoại + không ổn định</b> (nóng nảy, dễ kích động, lạc quan) ~ khí chất <b>nóng</b>; <b>hướng ngoại + ổn định</b> (hăng hái, thích nói chuyện, dễ tiếp xúc, lãnh đạo) ~ <b>hăng hái</b>; <b>hướng nội + ổn định</b> (bình thản, điềm đạm, thụ động, chín chắn) ~ <b>bình thản</b>; <b>hướng nội + không ổn định</b> (ưu tư, lo âu, bi quan, kín đáo) ~ <b>ưu tư</b>."
+},
+{
+"k": "g",
+"h": "<b>Hiểu nhanh:</b> Nhớ con số “57 = 24 + 24 + 9”. Cột C là “máy phát hiện nói dối”: điểm cột C cao quá 4 nghĩa là người làm trả lời không thật, kết quả không đáng tin. Bốn góc của Eysenck trùng với bốn khí chất cổ điển: nóng, hăng hái, bình thản, ưu tư."
+},
+{
+"k": "h",
+"h": "5.5. Trắc nghiệm Cattell 16PF",
+"s": 2
+},
+{
+"k": "li",
+"h": "Soạn năm <b>1949</b>, đo <b>16 yếu tố</b> (Cattell cho rằng nhân cách gồm 16, không phải 2 yếu tố như Eysenck), dựa trên <b>phân tích nhân tố</b>."
+},
+{
+"k": "li",
+"h": "Phiên bản <b>A, B</b>: mỗi bản <b>187 câu</b>; bản <b>C rút gọn 105 câu</b>. Mỗi câu chọn <b>1 trong 3</b> đáp án; điểm thô <b>0, 1 hoặc 2</b>; quy ra <b>điểm chuẩn thang 10 (sten)</b> theo <b>tuổi và giới</b>."
+},
+{
+"k": "li",
+"h": "Điểm chuẩn <b>1–5</b> đọc phía “<b>−</b>”; <b>6–10</b> đọc phía “<b>+</b>”."
+},
+{
+"k": "li",
+"h": "Yếu tố <b>cấp I (nguyên phát)</b> gộp thành yếu tố <b>cấp II (thứ phát)</b>; Cattell thấy chỉ 2 yếu tố cấp II tin cậy nhất: <b>sự lo sợ</b> (giống tính thần kinh của Eysenck) và <b>tính hướng ngoại</b>. Ví dụ hướng ngoại là yếu tố thứ phát từ <b>A, F, H</b>."
+},
+{
+"k": "li",
+"h": "Cách làm: tránh câu trả lời trung gian; <b>2–3 câu/phút</b>; làm cá nhân hoặc nhóm."
+},
+{
+"k": "t",
+"r": [
+[
+"<b>YT</b>",
+"<b>“−”</b>",
+"<b>“+”</b>",
+"<b>YT</b>",
+"<b>“−”</b>",
+"<b>“+”</b>"
+],
+[
+"A",
+"Hướng nội, kín đáo, lạnh nhạt",
+"Hướng ngoại, thân mật, cởi mở",
+"L",
+"Cả tin",
+"Hay nghi ngờ"
+],
+[
+"B",
+"Trí tuệ thấp",
+"Trí tuệ cao",
+"M",
+"Thực tế, bình dị",
+"Mơ mộng, lý tưởng hóa"
+],
+[
+"C",
+"Cái tôi yếu, cảm xúc không bền",
+"Cái tôi mạnh, cảm xúc bền vững",
+"N",
+"Ngây thơ, đơn giản, thẳng thắn",
+"Sắc sảo, láu lỉnh, lão luyện"
+],
+[
+"E",
+"Ngoan ngoãn, phục tùng",
+"Thích ưu thế, quyền lực",
+"O",
+"Tự tin, ôn hòa",
+"Cảm thấy tội lỗi, lo âu"
+],
+[
+"F",
+"Hay lo lắng",
+"Vô tư",
+"Q1",
+"Bảo thủ",
+"Cấp tiến"
+],
+[
+"G",
+"Siêu tôi thấp",
+"Siêu tôi cao, tính cách mạnh",
+"Q2",
+"Phụ thuộc nhóm",
+"Độc lập, tự chủ"
+],
+[
+"H",
+"Ngượng ngùng, nhút nhát",
+"Can đảm",
+"Q3",
+"Tự kiểm soát yếu",
+"Tự kiểm soát cao, có ý chí"
+],
+[
+"I",
+"Kém nhạy cảm",
+"Nhạy cảm",
+"Q4",
+"Căng thẳng nội tâm thấp",
+"Căng thẳng nội tâm cao"
+]
+]
+},
+{
+"k": "note",
+"h": "<b>BẪY:</b> 16PF không có yếu tố D, J, K, P (A, B, C, E, F, G, H, I, L, M, N, O, Q1, Q2, Q3, Q4). Yếu tố <b>B</b> đo <b>trí tuệ</b>; <b>Q4</b> đo <b>căng thẳng</b>; <b>L</b> đo <b>nghi ngờ</b>; <b>G</b> đo <b>siêu tôi</b>."
+},
+{
+"k": "h",
+"h": "5.6. Trắc nghiệm MMPI",
+"s": 2
+},
+{
+"k": "li",
+"h": "Thang nhân cách nhiều pha của <b>ĐH Minnesota</b>, do <b>S.R. Hathaway</b> (tiến sĩ tâm lý) và <b>J.C. McKinley</b> (tiến sĩ y học) xây dựng năm <b>1941</b>."
+},
+{
+"k": "li",
+"h": "Mẫu: <b>800 bệnh nhân tâm thần</b> đối chiếu <b>810 người khỏe</b> (16–55 tuổi; 470 nam, 340 nữ). Năm <b>1989</b>, BS <b>Trần Di Ái</b> (Viện Sức khỏe tâm thần) dịch từ <b>bản tiếng Pháp</b>. Bệnh viện hiện dùng chủ yếu <b>MMPI-2</b> (1989)."
+},
+{
+"k": "li",
+"h": "<b>568 câu</b>, trong đó <b>16 câu nhắc lại</b>. Chọn 1 trong 3: <b>đồng ý / không đồng ý / không rõ</b> (không khuyến khích “không rõ”). Khoảng <b>60 phút</b> thì nghỉ <b>10–15 phút</b>."
+},
+{
+"k": "li",
+"h": "<b>Điểm T</b>: trung bình <b>50</b>, độ lệch chuẩn <b>10</b>. Bình thường <b>40–60</b>; ranh giới <b>30–40</b> và <b>60–70</b>; bệnh lý <b>&gt; 70</b> hoặc <b>&lt; 30</b>."
+},
+{
+"k": "li",
+"h": "Dùng cho người từ <b>16 tuổi</b>, học vấn <b>từ lớp 8</b>. Theo Groth-Marnat (1990) vẫn hiệu quả với người dưới 13–14 tuổi."
+},
+{
+"k": "li",
+"h": "Tính điểm: tính điểm thô; <b>bổ sung điểm K</b> cho các thang theo chỉ dẫn; nối thành <b>2 đường gấp khúc</b>."
+},
+{
+"k": "p",
+"h": "<b>Ba thang hiệu lực</b> (cộng thêm thang <b>?</b>):"
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Thang</b>",
+"<b>Ý nghĩa</b>"
+],
+[
+"<b>?</b>",
+"Không phải thang thiết kế, chỉ là <b>số câu không trả lời</b>; là điều kiện cần để phân tích. Tăng cao do đọc kém, lưỡng lự, phòng vệ quá mức, trầm cảm nặng, ám ảnh cưỡng bức, paranoid."
+],
+[
+"<b>L</b> (sự chân thật, nói dối)",
+"<b>15 câu</b>. L cao: muốn mô tả mình hoàn hảo (ví dụ trả lời “không” cho câu “Đôi khi tôi cũng nổi nóng”), cứng nhắc; quá cao có thể do hoang tưởng hoặc nói dối của nhân cách chống đối xã hội. Người tinh tế, học vấn cao, tầng lớp trên thường có L <b>thấp</b>. L thấp: cởi mở, hợp tác."
+],
+[
+"<b>F</b> (sự tin cậy)",
+"Cách trả lời <b>khác thường</b>. F cao: chỉ số bệnh lý chung, phản ứng với biến cố lớn, hoặc <b>giả bệnh</b>. <b>F &gt; 100</b>: thiết đồ <b>không hiệu lực</b>. F 80–90: ý nghĩ kỳ dị; F 70–90: kêu gọi trợ giúp. F thấp: có thể “<b>giả bộ tốt</b>” (faking good)."
+],
+[
+"<b>K</b> (sự điều chỉnh)",
+"Đo mức “quá tốt” khi mô tả bản thân; gần L nhưng <b>tinh vi hơn</b>. Người trí tuệ, tinh tế có thể K cao (T 55–70) mà L không cao. K vừa: cái tôi mạnh, thích ứng tốt."
+],
+[
+"<b>F − K</b> (chỉ số giả bệnh)",
+"Hiệu số <b>điểm thô</b> F và K. <b>≥ +11</b>: nguy cơ mất hiệu lực do <b>giả bệnh</b> (hoặc kêu cứu). <b>≤ −11</b>: <b>che giấu</b>, tạo hình ảnh tốt. <b>≤ −20</b>: phòng vệ rất cao, có thể từ chối hợp tác."
+]
+]
+},
+{
+"k": "h",
+"h": "Mười thang lâm sàng:",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Số</b>",
+"<b>Ký hiệu – tên</b>",
+"<b>Điểm cần nhớ</b>"
+],
+[
+"1",
+"<b>Hs</b> – Nghi bệnh",
+"Phàn nàn nhiều triệu chứng cơ thể lan tỏa, đi khám nhiều nơi, nhằm thu hút chú ý."
+],
+[
+"2",
+"<b>D</b> – Trầm cảm",
+"<b>60 câu</b>. Thanh thiếu niên thấp hơn người lớn 5–10 điểm, người già cao hơn 5–10 điểm. D cao kèm <b>Pd, Pt, Sc, Ma</b> thì tăng <b>nguy cơ tự sát</b>. D và Pt gọi là các thang “<b>distress</b>”; D và Pt tăng vừa thì đáp ứng tốt liệu pháp tâm lý."
+],
+[
+"3",
+"<b>Hy</b> – Rối loạn phân ly (hysteria)",
+"<b>60 câu</b>, phàn nàn cơ thể (mất ngủ, buồn nôn, đau đầu…) nhưng từ chối trợ giúp; chuyển khó khăn lên cơ thể. <b>Nữ thường cao hơn nam</b>; học vấn cao cũng cao hơn."
+],
+[
+"4",
+"<b>Pd</b> – Biến đổi (rối loạn) nhân cách",
+"Đánh giá mức <b>thích ứng xã hội</b>; cao: rắc rối pháp luật, hôn nhân, không rút kinh nghiệm. Thanh thiếu niên thường cao hơn khoảng <b>4 điểm</b> (muốn tự khẳng định). Dưới 45: quá nghiêm khắc với bản thân."
+],
+[
+"5",
+"<b>Mf</b> – Nam tính / nữ tính",
+"Không phải thang lâm sàng theo nghĩa hẹp; hỗ trợ phân tích. Nam học vấn cao thường điểm cao, nữ học vấn cao thường điểm thấp."
+],
+[
+"6",
+"<b>Pa</b> – Paranoia",
+"Nhạy cảm liên nhân cách, tự cho mình đúng, nghi ngờ. <b>Pa + Sc cao</b>: nghĩ đến <b>tâm thần phân liệt thể paranoid</b>. Pa quá thấp cũng có thể là paranoid giấu bệnh."
+],
+[
+"7",
+"<b>Pt</b> – Suy nhược tâm thần",
+"<b>48 câu</b>; ám ảnh, cưỡng bức, sợ vô cớ, <b>lo âu</b>. Pt cao hơn Sc: còn đang giằng xé; Pt thấp hơn Sc: đã buông xuôi, mạn tính."
+],
+[
+"8",
+"<b>Sc</b> – Tâm thần phân liệt",
+"Cách ly xã hội, tư duy dị thường, huyễn tưởng. Thanh thiếu niên thường điểm cao hơn."
+],
+[
+"9",
+"<b>Ma</b> – Hưng cảm nhẹ",
+"<b>46 câu</b>; tăng năng lượng, kích thích, hoạt động không hiệu quả; xuất hiện theo chu kỳ. Ma quá thấp có thể là trầm cảm nặng."
+],
+[
+"10",
+"<b>Si</b> – Hướng nội xã hội",
+"Phát triển từ câu trả lời của <b>sinh viên</b>; cao là rụt rè, ít kỹ năng xã hội. Như Mf, Si bổ sung cho các thang khác; khi phân tích <b>trước hết chú ý Mf và Si</b>."
+]
+]
+},
+{
+"k": "g",
+"h": "<b>Hiểu nhanh:</b> MMPI là trắc nghiệm “lâm sàng”, dùng ở bệnh viện tâm thần, khác với Eysenck và NEO dùng cho người bình thường. Hãy nhớ quy tắc T-score như điểm thi chuẩn hóa: 50 là trung bình, lệch quá 20 điểm (trên 70, dưới 30) mới đáng lo. Về F − K: F là “khai bệnh nhiều”, K là “giấu bệnh, tỏ ra ổn”; F trừ K dương lớn (≥ +11) là đang “giả bệnh”, âm lớn (≤ −11) là đang “giả khỏe, che giấu”."
+},
+{
+"k": "note",
+"h": "<b>BẪY:</b> Số câu: D 60, Hy 60, Pt 48, Ma 46, L 15. Tổng 568 câu, 16 câu lặp. Hathaway là tiến sĩ tâm lý, McKinley là tiến sĩ y học. Bản Việt dịch từ tiếng <b>Pháp</b>, không phải tiếng Anh."
+},
+{
+"k": "h",
+"h": "5.7. Trắc nghiệm NEO-PI-R",
+"s": 2
+},
+{
+"k": "li",
+"h": "Tác giả <b>Paul T. Costa và Robert R. McCrae</b>. Năm <b>1985</b> có các khía cạnh của <b>N, E, O</b> (A và C mới có lĩnh vực chung); năm <b>1989</b> phát triển đầy đủ <b>A và C</b>. Nghiên cứu hơn 15 năm, dùng <b>phân tích yếu tố</b>."
+},
+{
+"k": "li",
+"h": "Bản đầy đủ <b>240 câu</b>; bản ngắn <b>NEO-FFI 60 câu</b> chỉ đo 5 lĩnh vực, không đo từng khía cạnh. Dùng cho người <b>từ 17 tuổi</b>, trạng thái tâm thần bình thường. Mỗi thang <b>48 câu</b>, chia đều <b>6 tiểu thang × 8 câu</b>."
+},
+{
+"k": "li",
+"h": "Năm mặt và tiểu thang:"
+},
+{
+"k": "li2",
+"h": "<b>N – Nhiễu tâm</b> (thang thứ nhất): lo âu; thù nghịch; hung tính; trầm cảm, tự ti, mặc cảm; khó kiểm soát xung tính; dễ bị tổn thương."
+},
+{
+"k": "li2",
+"h": "<b>E – Hướng ngoại</b>: cởi mở thân thiện; quảng giao; tự khẳng định; tích cực hoạt động; tìm kiếm sự phấn khích; xúc cảm tích cực."
+},
+{
+"k": "li2",
+"h": "<b>O – Cởi mở, ham hiểu biết</b>: tưởng tượng; thẩm mỹ; hiểu xúc cảm của mình; đa dạng hóa hoạt động; giàu ý tưởng; giá trị."
+},
+{
+"k": "li2",
+"h": "<b>A – Dễ thương, dễ chấp nhận</b>: niềm tin; thẳng thắn; vị tha; phục tùng; khiêm tốn; nhân hậu."
+},
+{
+"k": "li2",
+"h": "<b>C – Tận tâm</b>: năng lực; ngăn nắp; trách nhiệm; nỗ lực thành đạt; kỷ luật tự giác; thận trọng."
+},
+{
+"k": "li",
+"h": "Thích nghi ở nhiều nước châu Á vẫn tái hiện cấu trúc của Mỹ; dùng được cả trong lâm sàng (trục II rối loạn nhân cách, trục I rối loạn khí sắc, lo âu, lạm dụng chất theo DSM)."
+},
+{
+"k": "li",
+"h": "<b>NEO-PI-R VN</b>: bản rút gọn <b>60 câu</b> của <b>ĐH Giáo dục – ĐHQGHN</b>, do <b>TS. Trần Văn Công</b> và cộng sự thích ứng. Thang trả lời <b>0–4</b> (0 hoàn toàn sai … 4 hoàn toàn đúng); là bảng hỏi <b>tự thuật</b>."
+},
+{
+"k": "li",
+"h": "Tính điểm: (i) <b>đảo điểm</b> các câu nghịch (0=4, 1=3, 2=2, 3=1, 4=0), ví dụ câu 2, 3, 4, 7, 8, 9…; (ii) cộng theo mặt: <b>C</b> = câu 1, 6, 11…; <b>A</b> = 2, 7, 12…; <b>O</b> = 3, 8, 13…; <b>N</b> = 4, 9, 14…; <b>E</b> = 5, 10, 15… (cứ cách nhau 5 câu, mỗi mặt 12 câu); (iii) so với <b>bảng chuẩn theo giới tính</b> (thấp, trung bình, cao), lấy mặt cao nhất để tư vấn."
+},
+{
+"k": "g",
+"h": "<b>Hiểu nhanh:</b> Mẹo nhớ thứ tự câu trong NEO 60 câu: câu 1 thuộc C, câu 2 thuộc A, câu 3 thuộc O, câu 4 thuộc N, câu 5 thuộc E, rồi lặp lại. Đọc tắt là “C-A-O-N-E”. Ba con số dễ lẫn: 240 câu (bản đầy đủ), 60 câu (bản FFI và bản VN), 48 câu mỗi thang."
+},
+{
+"k": "h",
+"h": "5.8. Trắc nghiệm TAT (Thematic Apperception Test – trắc nghiệm tổng giác chủ <b>đề)</b>",
+"s": 2
+},
+{
+"k": "g",
+"h": "<b>Hiểu nhanh trước khi học chi tiết:</b> TAT là trò “nhìn tranh, kể chuyện”. Người làm được xem lần lượt các bức tranh vẽ cảnh mơ hồ (một cậu bé nhìn cây đàn, một người phụ nữ đứng ở cửa, một người đàn ông và một bà lớn tuổi…), rồi tự bịa ra một câu chuyện: chuyện gì đang xảy ra, nhân vật nghĩ gì, cảm thấy gì, trước đó đã xảy ra gì và kết cục ra sao. Vì bức tranh mơ hồ nên người kể sẽ “lấp chỗ trống” bằng chính nỗi lo, mong muốn, xung đột của mình mà không nhận ra. Ví dụ: cùng một bức tranh cậu bé nhìn cây đàn, một người kể “cậu bé chán nản vì bị bố mẹ ép học đàn”, người khác kể “cậu bé đang mơ trở thành nghệ sĩ lớn”. Câu chuyện khác nhau cho thấy hai con người khác nhau. Cơ chế “gán cái của mình cho nhân vật” này gọi là <b>phóng chiếu</b>, nên TAT thuộc nhóm <b>trắc nghiệm phóng chiếu</b> (cùng nhóm với CAT, chú lợn chân đen), khác với trắc nghiệm khách quan dạng bảng hỏi như EPI, 16PF, MMPI, NEO."
+},
+{
+"k": "h",
+"h": "a) Lịch sử và cơ sở lý thuyết",
+"s": 2
+},
+{
+"k": "li",
+"h": "Khởi đầu năm <b>1935</b> trong bài báo của <b>Christina Morgan và Henry Murray</b>; được hoàn thiện năm <b>1938</b> và <b>1943</b>. Đến năm <b>1950</b> đã có một số sách và <b>trên 1000 bài báo</b> về TAT. Nghiên cứu ban đầu tập trung vào thái độ xã hội, tội phạm học, nhân cách dị thường, tật chứng ngôn ngữ."
+},
+{
+"k": "li",
+"h": "<b>Cơ sở chính</b>: các <b>huyễn tưởng vô thức</b> của chủ thể có thể được làm sáng tỏ qua <b>phân tích nội dung câu chuyện</b>. Lúc đầu người ta ví câu chuyện như một <b>tấm phim X-quang</b>, cho thấy những gì không tiếp cận được trên bình diện ý thức."
+},
+{
+"k": "li",
+"h": "<b>Nguyên lý</b>: câu chuyện được mô tả trong tranh <b>chính là câu chuyện của chủ thể trong hư cấu</b>."
+},
+{
+"k": "li",
+"h": "<b>Ưu thế</b>: phân tâm cần <b>hàng tháng</b> mới hiểu được nhân cách, TAT chỉ cần <b>2 buổi, tổng 2–3 giờ</b>. Vì vậy TAT được coi là công cụ đắc lực cả trong <b>lâm sàng và nghiên cứu</b>."
+},
+{
+"k": "h",
+"h": "b) Cách tiến hành (theo sách)",
+"s": 2
+},
+{
+"k": "n",
+"h": "1. <b>Chọn số tranh</b> theo mục đích: chỉ dùng <b>10 tranh đầu</b>, hoặc một <b>nhóm tranh</b> theo chủ đề cần quan tâm. Nếu dùng <b>cả 20 tranh</b> thì phải làm <b>hai buổi khác nhau</b>."
+},
+{
+"k": "n",
+"h": "2. <b>Lần 1</b>, người hướng dẫn nói: đây là bài tập về <b>trí tưởng tượng</b>; với mỗi tranh hãy kể một câu chuyện: điều gì đang xảy ra, nhân vật làm gì, nghĩ gì, cảm thấy gì, điều gì đã xảy ra trước đó và sẽ diễn ra tiếp theo; mỗi tranh kể trong khoảng <b>5 phút</b> (“5 phút là rất dài”, nên tưởng tượng càng sinh động càng tốt)."
+},
+{
+"k": "n",
+"h": "3. Trong những tranh đầu có thể <b>nhắc</b> người bệnh kể thêm phần quá khứ, tương lai của câu chuyện, và hỏi vài câu thăm dò thái độ."
+},
+{
+"k": "n",
+"h": "4. <b>Lần 2</b> (hôm sau): khích lệ “Hôm qua anh/chị kể rất hay, hôm nay chắc còn kể hay hơn”, rồi đưa các tranh tiếp theo."
+},
+{
+"k": "h",
+"h": "Những gì phải ghi lại:",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Thông số</b>",
+"<b>Nghĩa</b>"
+],
+[
+"<b>Thời gian tiềm tàng</b>",
+"Từ lúc người bệnh <b>bắt đầu nhìn tranh</b> đến khi <b>bắt đầu trả lời</b> (bao lâu mới mở miệng)."
+],
+[
+"<b>Thời gian phản ứng</b>",
+"<b>Thời gian kể</b> cho mỗi bức tranh (kể bao lâu)."
+],
+[
+"Toàn bộ câu chuyện",
+"Ghi nguyên văn."
+],
+[
+"Nhận xét của người bệnh",
+"Lời phê phán, bình luận về trắc nghiệm, về tranh."
+],
+[
+"Nhận xét của người hướng dẫn",
+"Thái độ, hành vi khi làm: tích cực, hợp tác, vội vã hay thờ ơ."
+]
+]
+},
+{
+"k": "g",
+"h": "<b>Hiểu nhanh:</b> Thời gian tiềm tàng dài bất thường ở một bức tranh thường là dấu hiệu bức tranh đó “chạm” vào vấn đề nhạy cảm của người kể, khiến họ lúng túng. Mẹo nhớ: “tiềm tàng” là phần “ẩn” trước khi nói, “phản ứng” là phần nói ra."
+},
+{
+"k": "h",
+"h": "c) Ký hiệu tranh",
+"s": 2
+},
+{
+"k": "p",
+"h": "Bộ TAT có các tranh đánh số (1, 2, 3…) kèm chữ cái cho biết tranh dành cho ai. Theo quy ước chung của bộ TAT (sách dùng nhưng không giải thích): <b>B</b> = boy (bé trai), <b>G</b> = girl (bé gái), <b>M</b> = male (đàn ông), <b>F</b> = female (phụ nữ). Ví dụ <b>6BM</b> là tranh số 6 dành cho bé trai và đàn ông, <b>7GF</b> là tranh số 7 dành cho bé gái và phụ nữ, <b>13MF</b> dành cho cả đàn ông và phụ nữ. Tranh không có chữ (1, 2, 4, 5, 10, 11, 16, 19…) dùng cho tất cả mọi người."
+},
+{
+"k": "h",
+"h": "d) Nội dung biểu hiện (BH) và nội dung ngầm ẩn (NA) của từng tranh",
+"s": 2
+},
+{
+"k": "p",
+"h": "Mỗi tranh có <b>BH</b> (cái nhìn thấy trên tranh) và <b>NA</b> (vấn đề tâm lý mà tranh khơi gợi). Đọc NA để biết người kể đang “phản ứng” với vấn đề gì."
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Tranh</b>",
+"<b>BH – nhìn thấy gì</b>",
+"<b>NA – gợi lên vấn đề gì</b>"
+],
+[
+"<b>1</b>",
+"Cậu bé gục đầu giữa hai tay, nhìn cây <b>violon</b> trước mặt.",
+"Đứa trẻ <b>chưa trưởng thành</b> đối mặt với đồ vật của người lớn. Xung đột giữa <b>bất lực (trầm cảm)</b> và <b>toàn năng (hoang tưởng tự đại)</b>. Thuộc nhóm gợi <b>tự khẳng định</b>."
+],
+[
+"<b>2</b>",
+"Cảnh đồng ruộng: người đàn ông dắt ngựa, người phụ nữ dựa gốc cây, cô gái trẻ cầm sách ở lớp cảnh gần.",
+"Gợi <b>tam giác Oedipe: bố – mẹ – con gái</b>. Xung đột nằm ở vị trí của cô gái so với cặp đôi."
+],
+[
+"<b>3BM</b>",
+"Một người ngồi gục đầu xuống ghế băng (không rõ giới, tuổi).",
+"Trạng thái <b>trầm buồn</b> thể hiện qua cơ thể, liên quan <b>mất mát</b>. Thuộc nhóm gợi <b>ân hận</b> và <b>tự đánh giá bản thân</b>."
+],
+[
+"<b>4</b>",
+"Người phụ nữ bên cạnh người đàn ông đang quay đi.",
+"Quan hệ <b>cặp đôi</b>, xung đột giữa <b>hung hăng và âu yếm</b>. Thuộc nhóm <b>gắn bó</b>."
+],
+[
+"<b>5</b>",
+"Người phụ nữ trung niên nắm quả đấm cửa, nhìn vào một căn phòng.",
+"Hình ảnh nữ tính (người <b>mẹ</b>) <b>kiểm soát</b>; liên quan đến <b>siêu tôi</b>. Thuộc nhóm <b>gia đình</b>."
+],
+[
+"<b>6BM</b>",
+"Người đàn ông lo lắng, bà lớn tuổi nhìn hướng khác.",
+"Quan hệ <b>mẹ – con trai</b> trong hoàn cảnh khó khăn; sự <b>ngăn cấm gần gũi Oedipe</b> (khoảng cách giữa hai người)."
+],
+[
+"<b>6GF</b>",
+"Người phụ nữ trẻ ngồi, quay về phía người đàn ông cúi xuống bên cô.",
+"Quan hệ <b>tình dục khác giới</b>: ham muốn và phòng vệ chống lại ham muốn (kể cả cảm giác tội lỗi)."
+],
+[
+"<b>7BM</b>",
+"Khuôn mặt người đàn ông già quay về phía người đàn ông trẻ đang bĩu môi.",
+"Quan hệ <b>bố – con trai</b>; xung đột giữa <b>âu yếm và đối lập</b>."
+],
+[
+"<b>7GF</b>",
+"Người phụ nữ cầm sách cúi bên cô bé mơ màng đang bế em bé.",
+"Quan hệ <b>mẹ – con gái</b>: tranh đua và <b>đồng nhất hóa với mẹ</b>. Thuộc nhóm <b>nữ tính</b>."
+],
+[
+"<b>8BM</b>",
+"Người đàn ông nằm, hai người cúi xuống với dụng cụ; lớp cảnh gần có chàng trai quay lưng và <b>khẩu súng</b>.",
+"Khung cảnh <b>hung tính</b>, vấn đề <b>xâm phạm cơ thể</b> (“sự thiến” hoặc “sự phá hủy”). Thuộc nhóm <b>hung tính</b> và <b>tự khẳng định</b>."
+],
+[
+"<b>9GF</b>",
+"Một người phụ nữ sau gốc cây nhìn người phụ nữ khác đang chạy phía dưới.",
+"<b>Tranh đua nữ giới</b> trong bối cảnh kịch tính; giằng xé giữa chuẩn mực, cấm kỵ và ham muốn bên trong."
+],
+[
+"<b>10</b>",
+"Một cặp vợ chồng ôm hôn nhau (tương phản đen trắng).",
+"Biểu hiện <b>dục năng</b> của cặp vợ chồng. Thuộc nhóm <b>tình dục</b> và <b>ân hận</b>."
+],
+[
+"<b>11</b>",
+"Phong cảnh hỗn độn, sáng tối tương phản, có hình con rồng hoặc rắn.",
+"Sự phục hoạt của vấn đề <b>tiền sinh dục</b>, có thể thoái lùi. Thuộc nhóm gợi <b>lo âu</b>."
+],
+[
+"<b>12BG</b>",
+"Phong cảnh rừng bên dòng nước, có cái cây và chiếc thuyền nhỏ, ánh sáng nổi trội.",
+"<b>Xoa dịu</b> hơn tranh trước; giúp phân biệt thế giới bên trong và bên ngoài, gợi kinh nghiệm “hay”."
+],
+[
+"<b>13MF</b>",
+"Người phụ nữ ngủ, ngực để trần; người đàn ông lấy tay che mặt.",
+"<b>Tính dục và hung tính</b> của cặp vợ chồng. Thuộc nhóm <b>tình dục</b>."
+],
+[
+"<b>13B</b>",
+"Chú bé ngồi trên ngưỡng cửa túp lều tồi tàn (ngoài sáng, trong tối).",
+"<b>Khả năng ở một mình</b>; sự bấp bênh của chỗ dựa từ người <b>mẹ</b> (túp lều tồi tàn)."
+],
+[
+"<b>16</b>",
+"<b>Tờ giấy trắng</b>, không có hình.",
+"Cách chủ thể tự xây dựng các đối tượng quan trọng của mình và mối quan hệ với chúng; cho thấy sức nặng của cách <b>phòng vệ</b>. Thuộc nhóm <b>cảm nhận cuộc sống</b>."
+],
+[
+"<b>19</b>",
+"Hình “siêu thực”: ngôi nhà trong tuyết hoặc con tàu trong bão, có ma và sóng.",
+"Phục hoạt vấn đề <b>tiền sinh dục</b>; môi trường để phóng chiếu đồ vật tốt, xấu; dẫn tới thoái lùi. Thuộc nhóm <b>lo âu</b>."
+]
+]
+},
+{
+"k": "g",
+"h": "<b>Hiểu nhanh:</b> Không cần thuộc hết từng tranh. Hãy nhớ những tranh “đinh”: tranh <b>1</b> cậu bé và cây violon (tự khẳng định, bất lực hay toàn năng); tranh <b>2</b> tam giác bố – mẹ – con gái; tranh <b>6BM</b> mẹ – con trai; tranh <b>7BM</b> bố – con trai; tranh <b>7GF</b> mẹ – con gái; tranh <b>8BM</b> có khẩu súng (hung tính); tranh <b>13MF</b> tính dục và hung tính vợ chồng; tranh <b>16</b> trắng tinh (người kể tự “vẽ” ra thế giới của mình nên lộ rõ nhất). Thấy chữ “mẹ” thì nghĩ 5, 6BM, 7GF, 13B; thấy chữ “bố” thì nghĩ 2, 7BM."
+},
+{
+"k": "h",
+"h": "e) Các nhóm tranh theo chủ đề (sách liệt kê)",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Chủ đề được gợi lên</b>",
+"<b>Các tranh</b>"
+],
+[
+"Lo âu",
+"11; 18BM; 18GF; 19"
+],
+[
+"Hung tính",
+"8BM; 17BM; 18GF"
+],
+[
+"Vấn đề tình dục",
+"13MF; 10; 9BM; 3BM"
+],
+[
+"Tự khẳng định",
+"1; 14; 8BM"
+],
+[
+"Sự gắn bó",
+"4; 6GF; 9BM; 9GF; 12 (BG, M, F)"
+],
+[
+"Sự ân hận",
+"3BM; 3GF; 6BM; 10"
+],
+[
+"Quan hệ gia đình, bố/mẹ – con",
+"2; 5; 6BM; 7 (BM, GF); 12 (M, F)"
+],
+[
+"Nữ tính",
+"2; 7GF; 17GF"
+],
+[
+"Cảm nhận cuộc sống (tự đánh giá bản thân)",
+"20; 16; 8GF; 3BM; 3GF; 12BG"
+]
+]
+},
+{
+"k": "h",
+"h": "f) Cơ chế phòng vệ thường lộ ra trong câu chuyện TAT",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Cơ chế</b>",
+"<b>Nghĩa theo sách</b>",
+"<b>Ví dụ dễ hiểu</b>"
+],
+[
+"<b>Phóng chiếu</b>",
+"Cơ chế nền tảng của TAT: gán suy nghĩ, cảm xúc của mình cho nhân vật.",
+"Người đang thất vọng về gia đình kể nhân vật nào cũng bị gia đình bỏ rơi."
+],
+[
+"<b>Đồng nhất hóa</b>",
+"Chủ thể coi mình là nhân vật chính, trải nghiệm tưởng tượng của nhân vật như của chính mình.",
+"Kể chuyện cậu bé violon bằng giọng như kể chuyện đời mình."
+],
+[
+"<b>Cô lập hóa</b>",
+"Tách mạnh nội dung khỏi tình cảm: kể nghèo nàn, vô nghĩa, sa vào chi tiết không phù hợp.",
+"Kể cảnh tang lễ mà chỉ tả màu áo, số người, không nhắc cảm xúc."
+],
+[
+"<b>Ngược biến hóa</b>",
+"Tạo hướng ngược với căng thẳng bị kìm nén.",
+"Ghét anh trai nhưng kể chuyện hai anh em cực kỳ yêu thương nhau."
+],
+[
+"<b>Hợp lý hóa</b>",
+"Phân tích, lập luận có tính tư biện về tình cảm.",
+"Giải thích dài dòng vì sao nhân vật “đáng bị” như vậy."
+],
+[
+"<b>Hoạt động phòng vệ</b>",
+"Dồn ép căng thẳng, xúc động để đi đến thỏa hiệp.",
+"Câu chuyện căng thẳng bỗng kết thúc “mọi người vui vẻ” rất gượng."
+]
+]
+},
+{
+"k": "h",
+"h": "g) Phân tích kết quả: các hội chứng của Rapaport (1946)",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Hội chứng</b>",
+"<b>Dấu hiệu trong câu chuyện</b>"
+],
+[
+"<b>Dao động cảm xúc</b>",
+"Trước hết là chỉ báo <b>rối loạn phân ly</b> (cũng có thể ở ám ảnh sợ). Diễn thuyết quá nhiệt tình về cảm xúc; phê phán tranh, bùng nổ cảm xúc; <b>liệt kê</b> sắc thái thay vì kể chuyện; thu hẹp tranh tùy tiện; nhấn mạnh thái quá chi tiết tình cảm; <b>rối loạn thực vật</b> (tái mặt, đỏ mặt, vã mồ hôi, run, rơi nước mắt); <b>tắc nghẽn</b> (từ chối kể vì “không nghĩ ra cốt truyện”)."
+],
+[
+"<b>Trầm cảm</b>",
+"<b>Nghèo nàn suy nghĩ</b>, gặng hỏi mãi mới nói vài từ, kể dạng hỏi – đáp; <b>chuyện buồn</b>, phản đối việc cho xem tranh buồn; đôi khi xen tưởng tượng về khát vọng được đáp ứng, hạnh phúc và bất hạnh đan xen (trầm cảm nhiễu tâm); nhân vật bệnh tật, yếu ớt hoặc quá mạnh mẽ."
+],
+[
+"<b>Nhiễu tâm</b>",
+"<b>Liệt kê vụn vặt</b> (né tránh kể chuyện, gán ý nghĩa lớn cho chi tiết nhỏ); <b>cô lập hóa</b> các phần câu chuyện; <b>ba hoa</b> về khoa học, chính trị, dùng thuật ngữ chuyên môn; <b>ý thức phóng chiếu</b>; <b>phê phán vụn vặt</b> (“sao lọ hoa ở cuối bàn mà không ở giữa?”); lối nói cầu kỳ, quá chính xác."
+],
+[
+"<b>Hung tính bị kìm nén</b>",
+"Chuyện bình thường bất ngờ có hung hãn nhưng không kết thúc đẫm máu (nếu rất mạnh là hung hãn nhiễu tâm do kìm nén). Nếu chuyện <b>kết thúc đẫm máu</b>, giết người thân, trẻ em với nội dung ác dâm thì là dấu hiệu <b>loạn thần, tiền loạn thần</b>."
+],
+[
+"<b>Paranoid</b>",
+"Nghi ngờ, do thám, đuổi bắt không lý do; đạo đức thái quá; <b>xuyên tạc tranh</b> mạnh, tri giác méo mó; nói rằng tranh “nhằm điều tra” mình; rút kết luận, nhấn mạnh ý nghĩa (“cánh cửa mở nghĩa là tôi đang tố cáo ai đó”); hoặc <b>phủ nhận hung tính</b> (vẽ ra cảnh êm đềm ở chỗ người khác thấy hung hãn)."
+],
+[
+"<b>Tâm thần phân liệt</b>",
+"Đề tài thái quá (đồi trụy, hung hãn với cha mẹ); <b>phân tích biểu tượng</b> một chi tiết như thể giải thích cả tranh (cây cầu ở tranh 17GF là “ranh giới sống và chết”); thu mình; <b>chuyện rời rạc, phi logic</b> (tranh 1: cậu bé luyện tập, than đau dạ dày, mẹ muốn cậu thành nhạc sĩ…); tưởng tượng quái đản; nhiều từ vô nghĩa; <b>ngôn ngữ kỳ dị, tự tạo từ</b>."
+],
+[
+"<b>Ám ảnh cưỡng bức</b>",
+"Giống nhiễu tâm: liệt kê vụn vặt tỉ mỉ mà không đưa ra ý nghĩa (lặp lại nhiều lần); các phần không ghép thành câu chuyện, lưỡng lự không biết bắt đầu từ đâu; ba hoa; ý thức phóng chiếu; phê phán vụn vặt; nói cầu kỳ, quá chính xác."
+]
+]
+},
+{
+"k": "g",
+"h": "<b>Hiểu nhanh:</b> Cách nhận ra hội chứng giống như nghe một người kể chuyện rồi đoán tâm trạng. Kể ít, chậm, toàn chuyện buồn là <b>trầm cảm</b>. Kể lan man chi tiết vặt, bắt bẻ cái lọ hoa, nói như giảng bài là <b>nhiễu tâm / ám ảnh cưỡng bức</b>. Kể với cảm xúc lên xuống, đỏ mặt, run, có khi “không nghĩ ra gì” là <b>dao động cảm xúc (phân ly)</b>. Nghi ngờ tranh “cài bẫy” mình, bóp méo tranh là <b>paranoid</b>. Câu chuyện rời rạc, vô lý, dùng từ tự chế là <b>tâm thần phân liệt</b>. Chuyện kết thúc giết chóc đẫm máu người thân là dấu hiệu <b>loạn thần</b>."
+},
+{
+"k": "note",
+"h": "<b>BẪY:</b> TAT là của <b>Morgan và Murray</b> (1935), còn <b>Rapaport</b> (1946) là người đưa ra các hội chứng khi phân tích TAT. “Dao động cảm xúc” chỉ báo <b>rối loạn phân ly</b> chứ không phải trầm cảm. TAT thuộc nhóm <b>phóng chiếu</b>, không phải bảng hỏi khách quan."
+},
+{
+"k": "note",
+"h": "<b>THAM KHẢO (không phải nội dung chính của giáo trình): hai phiếu trắc nghiệm bạn gửi</b>"
+},
+{
+"k": "li",
+"h": "<b>Trắc nghiệm nhu cầu giao tiếp</b>: 32 câu trả lời “+” hoặc “−”, cộng điểm theo đáp"
+},
+{
+"k": "p",
+"h": "án, so bảng chuẩn riêng cho nam và nữ (thấp – trung bình – cao)."
+},
+{
+"k": "li",
+"h": "<b>Trắc nghiệm tính cởi mở của nhân cách</b> (Ngô Công Hoàn, 1997): 16 câu, mỗi"
+},
+{
+"k": "p",
+"h": "câu 2/1/0 điểm, tối đa 32 điểm; điểm càng cao càng cởi mở."
+},
+{
+"k": "p",
+"h": "<i>Hai phiếu này là trắc nghiệm khách quan dạng bảng hỏi (giống cách làm EPI, NEO). Chỉ cần biết như vậy, không cần học thuộc.</i>"
+}
+]
+}
+],
+"sum": [
+{
+"t": "Những ý chắc chắn cần nhớ",
+"b": [
+{
+"k": "n",
+"h": "1. TLH nhân cách là <b>phân ngành muộn</b>, ra đời <b>giữa thế kỷ XX</b>; ở Mỹ nghiên cứu từ thập niên <b>30</b>, thành hướng chính thập niên <b>60</b>. Wundt <b>1879</b>, Leipzig."
+},
+{
+"k": "n",
+"h": "2. Định nghĩa môn: nghiên cứu <b>cơ chế hình thành và phát triển nhân cách</b>. Đối tượng: quan niệm về nhân cách, sự hình thành và phát triển. Allport phân tích <b>50</b> định nghĩa."
+},
+{
+"k": "n",
+"h": "3. 5 nhiệm vụ có <b>sự suy thoái nhân cách</b>. Giáo trình tiếp cận <b>Tâm lý học hoạt động</b> (Mác – Lênin)."
+},
+{
+"k": "n",
+"h": "4. Phương pháp luận: nghiên cứu <b>qua hoạt động, giao tiếp</b> (nguyên tắc chỉ đạo) và <b>theo tiến trình</b>, không theo một thời điểm."
+},
+{
+"k": "n",
+"h": "5. Nghiên cứu trường hợp: sâu, theo chiều dọc, hợp với ca đặc biệt; <b>không khái quát được</b>. Trắc nghiệm: <b>4 phần</b> (văn bản, quy trình, đánh giá, chuẩn hóa); tin cậy cao nhưng cứng nhắc, khó soạn."
+},
+{
+"k": "n",
+"h": "6. Freud: vô thức lớn nhất; Id thỏa mãn ngay; Ego “vừa ông chủ vừa đầy tớ”; Superego 3–6 tuổi qua đồng nhất hóa cha mẹ. Giai đoạn: môi miệng 0–1 (cai sữa), hậu môn, dương vật 3–5 (Oedipus), tiềm tàng 5–12, sinh dục từ 12."
+},
+{
+"k": "n",
+"h": "7. Cơ chế phòng vệ: Freud 1926, Anna Freud phát triển. Di chuyển = trút giận sang đối tượng khác; thăng hoa = chuyển bản năng thành hoạt động được chấp nhận; hợp lý hóa = tìm lý do."
+},
+{
+"k": "n",
+"h": "8. Jung: libido = năng lượng sống chung; <b>vô thức tập thể, nguyên mẫu</b>; 8 kiểu; bước ngoặt <b>35–40</b>; liên tưởng từ."
+},
+{
+"k": "n",
+"h": "9. Adler: <b>Tâm lý học Cá nhân</b> (1920); khát vọng ưu việt; mặc cảm tự ti do <b>khiếm khuyết cơ thể, nuông chiều, thờ ơ</b>; thứ tự sinh."
+},
+{
+"k": "n",
+"h": "10. Allport: “<b>tổ chức động của hệ thống tâm – thể</b>”; nét chung – nét cá nhân; 7 giai"
+},
+{
+"k": "p",
+"h": "đoạn cái tôi; 300 bức thư; 7 giá trị."
+},
+{
+"k": "n",
+"h": "11. Cattell: nét bề mặt – nét ngầm – nét bệnh lý; &gt;4.500 nét bề mặt; <b>35 nét cấp I = 23 +</b>"
+},
+{
+"k": "p",
+"h": "<b>12</b>; HSPQ 12–18."
+},
+{
+"k": "n",
+"h": "12. Eysenck: E, N, P; hướng ngoại kích thích vỏ não thấp; 4 cấp: <b>hành vi → thói quen</b>"
+},
+{
+"k": "p",
+"h": "<b>→ nét → kiểu</b>."
+},
+{
+"k": "n",
+"h": "13. Watson S–R (Pavlov), “một tá trẻ”. Skinner (1953) hành vi tạo tác, A–B–C; củng cố"
+},
+{
+"k": "p",
+"h": "âm tính làm <b>tăng</b> hành vi. Bandura S–O–R, Bobo, bộ ba <b>môi trường – hành vi – cá nhân</b>, 4 bước <b>chú ý – ghi nhớ – tái tạo – khích lệ</b>."
+},
+{
+"k": "n",
+"h": "14. Maslow: sinh lý – an toàn – yêu thương – tôn trọng – tự thể hiện; thiếu hụt và phát"
+},
+{
+"k": "p",
+"h": "triển; thiếu an toàn sinh lo âu. Rogers (1951): không tương thích sinh lo âu; điều kiện giá trị."
+},
+{
+"k": "n",
+"h": "15. Vygotsky: chức năng tâm lý cấp cao, công cụ tâm lý, nhân cách là “<b>thái độ văn</b>"
+},
+{
+"k": "p",
+"h": "<b>hóa</b>”. Leonchiev: cá thể khác nhân cách; động cơ nằm <b>trong đối tượng</b>; động cơ tạo ý và thúc đẩy; thông số quan trọng nhất là <b>thứ bậc động cơ</b>."
+},
+{
+"k": "n",
+"h": "16. Định nghĩa sách chọn (Nguyễn Xuân Thức): “<b>quy định hành vi xã hội và giá trị</b>"
+},
+{
+"k": "p",
+"h": "<b>xã hội</b>”. Sinh ra chưa có nhân cách; chết chỉ còn giá trị."
+},
+{
+"k": "n",
+"h": "17. 4 đặc điểm: <b>ổn định, thống nhất, tích cực, giao lưu</b>. Thống nhất có 3 cấp độ: cá"
+},
+{
+"k": "p",
+"h": "nhân, liên nhân cách, siêu nhân cách. Đến ~18 tuổi chưa ổn định."
+},
+{
+"k": "n",
+"h": "18. Cấu trúc (Lê Khanh): <b>xu hướng, năng lực, phong cách (tính cách + khí chất), cái</b>"
+},
+{
+"k": "p",
+"h": "<b>tôi</b>. 3 mặt cơ bản: nhu cầu, động cơ, cái tôi – tự ý thức. Rubinstein: ý hướng → ý muốn → ý định."
+},
+{
+"k": "n",
+"h": "19. Cơ chế: lĩnh hội kinh nghiệm văn hóa – xã hội – lịch sử qua hoạt động. Tiêu chí"
+},
+{
+"k": "p",
+"h": "hình thành: ý thức bản ngã 2–3 tuổi; tiêu chí phát triển: 15–16 tuổi làm chủ tự nhiên, xã hội, bản thân."
+},
+{
+"k": "n",
+"h": "20. Giai đoạn: <b>hình thành 1–3 (khủng hoảng tuổi lên ba); phát triển 4–18; ổn định</b>"
+},
+{
+"k": "p",
+"h": "<b>19–40; cải tổ sau 40</b>."
+},
+{
+"k": "n",
+"h": "21. Vai trò: di truyền <b>tiền đề</b>; giáo dục <b>chủ đạo</b>; hoạt động (và giao tiếp) <b>quyết định</b>."
+},
+{
+"k": "n",
+"h": "22. Nhân cách bình thường: sẵn sàng trải nghiệm, tận tâm, hướng ngoại, dễ hợp (linh"
+},
+{
+"k": "p",
+"h": "hoạt), nhiễu tâm (nhận ra và muốn giải quyết)."
+},
+{
+"k": "n",
+"h": "23. Rối loạn nhân cách: <b>không linh hoạt, kém thích nghi lâu bền, gây suy giảm chức</b>"
+},
+{
+"k": "p",
+"h": "<b>năng hoặc đau khổ</b>; chẩn đoán muộn, sau ~18 tuổi."
+},
+{
+"k": "n",
+"h": "24. 3 mô hình nguyên nhân: sinh lý (chất dẫn truyền, não); môi trường (<b>Marsha</b>"
+},
+{
+"k": "p",
+"h": "<b>Linehan</b>); nhận thức (<b>suy nghĩ tự động</b>)."
+},
+{
+"k": "n",
+"h": "25. 3 nhóm (DSM-5): <b>kỳ quặc</b> (hoang tưởng 4,4%); <b>lo âu, sợ hãi</b> (né tránh 2,4%, phụ"
+},
+{
+"k": "p",
+"h": "thuộc, ám ảnh cưỡng bức); <b>kịch tính</b> (chống đối xã hội, ranh giới 5,6% và 70% có ý nghĩ tự sát, phân ly, ái kỷ)."
+},
+{
+"k": "n",
+"h": "26. Đánh giá theo nghĩa rộng gồm cả chẩn đoán. 5 nguyên tắc: mục đích, công cụ, diễn"
+},
+{
+"k": "p",
+"h": "giải, người thực hiện, đạo đức. 5 nguồn: tự khai báo (<b>đáng tin nhất</b>), quan sát (<b>khách quan nhất</b>), hồ sơ, hoạt động và sản phẩm, thang đo."
+},
+{
+"k": "n",
+"h": "27. EPI: 1947, <b>700 quân nhân</b>, 39 biến; <b>57 câu = 24 + 24 + 9</b>; cột C ≤ 4 thì tin cậy; trục"
+},
+{
+"k": "p",
+"h": "24 điểm."
+},
+{
+"k": "n",
+"h": "28. 16PF: 1949; A/B <b>187 câu</b>, C 105 câu; 3 phương án; sten 1–5 “−”, 6–10 “+”; hướng"
+},
+{
+"k": "p",
+"h": "ngoại cấp II từ A, F, H."
+},
+{
+"k": "n",
+"h": "29. MMPI: Hathaway &amp; McKinley <b>1941</b>; 800 bệnh nhân / 810 người khỏe; Trần Di Ái"
+},
+{
+"k": "p",
+"h": "1989 (bản Pháp); <b>568 câu, 16 câu lặp</b>; T = 50 ± 10; &gt;70 hoặc &lt;30 bệnh lý; từ 16 tuổi, lớp 8."
+},
+{
+"k": "n",
+"h": "30. MMPI: L (15 câu) chân thật; F &gt; 100 không hiệu lực; F − K ≥ +11 giả bệnh, ≤ −11"
+},
+{
+"k": "p",
+"h": "che giấu; D 60, Hy 60, Pt 48, Ma 46 câu; Pa + Sc là phân liệt paranoid; phân tích Mf và Si trước."
+},
+{
+"k": "n",
+"h": "31. NEO-PI-R: Costa &amp; McCrae 1985/1989; <b>240 câu</b>, FFI 60 câu; từ 17 tuổi; 48 câu/"
+},
+{
+"k": "p",
+"h": "thang, 6 tiểu thang × 8; bản VN 60 câu (Trần Văn Công), thang 0–4, thứ tự câu <b>C- A-O-N-E</b>, chuẩn theo giới."
+},
+{
+"k": "n",
+"h": "32. TAT: Morgan &amp; Murray <b>1935</b> (hoàn thiện 1938, 1943); phóng chiếu; 2 buổi 2–3 giờ;"
+},
+{
+"k": "p",
+"h": "20 tranh; 5 phút/tranh; thời gian tiềm tàng và thời gian phản ứng; tranh 16 trắng; Rapaport 1946."
+}
+]
+}
+],
+"exams": []
+}

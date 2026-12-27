@@ -1,0 +1,4561 @@
+{
+"ch": [
+"Chương 1. Giới thiệu chung về khoa học nhận thức",
+"Chương 2 (A). Hệ thần kinh, não bộ và giác quan",
+"Chương 2 (B). Phản xạ, ức chế phản xạ và các bệnh liên quan đến nhận thức",
+"Chương 3. Nhận thức và cơ sở tâm lý – xã hội của nhận thức",
+"Chương 4. Nhận thức và các khoa học khác",
+"Phụ lục. Một số lý thuyết tâm lý trong dạy học"
+],
+"q": [
+{
+"n": 1,
+"s": "Theo Thagard (1996), khoa học nhận thức là",
+"o": [
+"một nhánh của tâm lý học lâm sàng",
+"ngành nghiên cứu tâm linh và ý thức tôn giáo",
+"ngành nghiên cứu riêng về máy tính và thuật toán",
+"nghiên cứu liên ngành về tâm trí và trí thông minh"
+],
+"a": 3,
+"e": "Định nghĩa của Thagard: nghiên cứu liên ngành về tâm trí và trí thông minh.",
+"c": 0
+},
+{
+"n": 2,
+"s": "Ngành nào KHÔNG nằm trong các ngành cấu thành khoa học nhận thức theo định nghĩa của Thagard?",
+"o": [
+"Khoa học thần kinh",
+"Ngôn ngữ học",
+"Nhân chủng học",
+"Kinh tế học"
+],
+"a": 3,
+"e": "6 ngành: triết học, tâm lý học, trí tuệ nhân tạo, khoa học thần kinh, ngôn ngữ học, nhân chủng học.",
+"c": 0
+},
+{
+"n": 3,
+"s": "Khoa học nhận thức nghiên cứu chủ yếu về",
+"o": [
+"các hoạt động thể chất của con người",
+"các quá trình tâm lý như cảm giác, tri giác, trí nhớ, học tập, ngôn ngữ, ra quyết định",
+"các hành vi kinh tế của xã hội",
+"cấu tạo giải phẫu của cơ thể"
+],
+"a": 1,
+"e": "KHNT tìm hiểu các quá trình tâm lý và nhận thức và cách xử lý thông tin.",
+"c": 0
+},
+{
+"n": 4,
+"s": "Mục tiêu của khoa học nhận thức là",
+"o": [
+"xây dựng một hệ thống ngôn ngữ mới",
+"phát triển công nghệ lưu trữ dữ liệu",
+"khám phá cách bộ não và hệ thần kinh làm việc cùng nhau để tạo ra nhận thức và hành vi",
+"chỉ nghiên cứu các rối loạn tâm lý"
+],
+"a": 2,
+"e": "Đây là câu chữ gần nguyên văn giáo trình.",
+"c": 0
+},
+{
+"n": 5,
+"s": "Khoa học nhận thức có tính chất",
+"o": [
+"liên ngành, đa ngành",
+"đơn ngành, chỉ thuộc sinh lý học",
+"đa ngành nhưng chỉ nghiên cứu máy tính",
+"đơn ngành, chỉ thuộc tâm lý học"
+],
+"a": 0,
+"e": "Kết hợp phương pháp và lý thuyết của nhiều ngành.",
+"c": 0
+},
+{
+"n": 6,
+"s": "Triết học liên quan đến khoa học nhận thức chủ yếu ở việc",
+"o": [
+"phân tích cấu trúc ngữ pháp",
+"cung cấp các thuật toán học máy",
+"đo hoạt động điện của não",
+"cung cấp các câu hỏi nền tảng về bản chất của tri thức, tâm trí và ý thức"
+],
+"a": 3,
+"e": "Trọng tâm: nhận thức lý thuyết, ý thức, bản ngã, nhị nguyên tâm trí – cơ thể.",
+"c": 0
+},
+{
+"n": 7,
+"s": "Lĩnh vực trọng tâm khi khoa học nhận thức kết hợp với tâm lý học là",
+"o": [
+"tín ngưỡng và phong tục",
+"xử lý ngôn ngữ tự nhiên và dịch máy",
+"trí nhớ, chú ý, học tập và ra quyết định",
+"hình ảnh hoạt động của não bộ"
+],
+"a": 2,
+"e": "Tâm lý học thực nghiệm giúp phát triển mô hình nhận thức về trí nhớ, chú ý, học tập, ra quyết định.",
+"c": 0
+},
+{
+"n": 8,
+"s": "Khoa học máy tính đóng góp cho khoa học nhận thức chủ yếu bằng cách",
+"o": [
+"đưa ra câu hỏi về bản chất của ý thức",
+"cung cấp các mô hình và công cụ để mô phỏng các quá trình nhận thức",
+"nghiên cứu cấu trúc và chức năng của não bộ",
+"nghiên cứu tín ngưỡng và tập quán"
+],
+"a": 1,
+"e": "Lĩnh vực trọng tâm: AI, học máy, mô phỏng nhận thức, xử lý thông tin.",
+"c": 0
+},
+{
+"n": 9,
+"s": "Việc sử dụng các mô hình AI và học máy trong khoa học nhận thức nhằm",
+"o": [
+"mô phỏng quá trình nhận thức của con người để hiểu rõ hơn cách bộ não hoạt động và phát triển hệ thống thông minh",
+"tăng dung lượng bộ nhớ của não",
+"thay thế hoàn toàn nghiên cứu trên con người",
+"tạo ra các chương trình giải trí"
+],
+"a": 0,
+"e": "KHNT dùng mô hình AI và học máy để nghiên cứu và phát triển các hệ thống thông minh.",
+"c": 0
+},
+{
+"n": 10,
+"s": "Ngành nào nghiên cứu \"cấu trúc, ý nghĩa và quá trình sử dụng ngôn ngữ\"?",
+"o": [
+"Logic học",
+"Nhân học văn hóa",
+"Ngôn ngữ học",
+"Khoa học thông tin"
+],
+"a": 2,
+"e": "Trọng tâm: xử lý ngôn ngữ tự nhiên, học ngôn ngữ, ngôn ngữ học nhận thức.",
+"c": 0
+},
+{
+"n": 11,
+"s": "Nhân học văn hóa nghiên cứu",
+"o": [
+"các thuật toán tìm kiếm",
+"các tín ngưỡng, phong tục và tập quán xã hội",
+"cấu trúc của neuron",
+"quy luật của tư duy"
+],
+"a": 1,
+"e": "Giúp hiểu tương tác giữa văn hóa và nhận thức.",
+"c": 0
+},
+{
+"n": 12,
+"s": "Lĩnh vực trọng tâm khi khoa học nhận thức kết hợp với khoa học thần kinh là",
+"o": [
+"xây dựng hình ảnh hoạt động của não, nghiên cứu các vùng não liên quan đến nhận thức, công nghệ thần kinh",
+"bản ngã và nhị nguyên tâm trí – cơ thể",
+"trí nhớ, chú ý, ra quyết định",
+"phong tục, tín ngưỡng"
+],
+"a": 0,
+"e": "Theo giáo trình mục \"KHNT và khoa học thần kinh\".",
+"c": 0
+},
+{
+"n": 13,
+"s": "Ứng dụng của khoa học nhận thức trong thiết kế giao diện người dùng (UI/UX) gồm",
+"o": [
+"chẩn đoán bệnh Alzheimer",
+"dịch máy và chatbot",
+"điều trị trầm cảm",
+"trải nghiệm người dùng, thiết kế trực quan, tối ưu hóa quy trình"
+],
+"a": 3,
+"e": "Ba ứng dụng trong UI/UX theo giáo trình.",
+"c": 0
+},
+{
+"n": 14,
+"s": "\"Cogito, ergo sum\" (Tôi tư duy, vậy tôi tồn tại) và thuyết nhị nguyên tâm trí – cơ thể gắn với",
+"o": [
+"René Descartes",
+"Thomas Aquinas",
+"John Locke",
+"David Hume"
+],
+"a": 0,
+"e": "Thời kỳ Khai sáng – Cách mạng khoa học.",
+"c": 0
+},
+{
+"n": 15,
+"s": "Khái niệm \"tabula rasa\" (tâm trí như trang giấy trắng khi sinh ra) do ai nhấn mạnh?",
+"o": [
+"Noam Chomsky",
+"Wilhelm Wundt",
+"René Descartes",
+"John Locke"
+],
+"a": 3,
+"e": "Locke và Hume: tri thức đến từ kinh nghiệm và cảm giác.",
+"c": 0
+},
+{
+"n": 16,
+"s": "Ai thành lập phòng thí nghiệm tâm lý học đầu tiên (1879), khởi đầu cho tâm lý học thực nghiệm?",
+"o": [
+"Sigmund Freud",
+"Wilhelm Wundt",
+"William James",
+"Claude Shannon"
+],
+"a": 1,
+"e": "Wundt, 1879.",
+"c": 0
+},
+{
+"n": 17,
+"s": "Khái niệm \"dòng ý thức\" (ý thức dòng chảy) gắn với",
+"o": [
+"Wilhelm Wundt",
+"William James",
+"Jean Piaget",
+"Sigmund Freud"
+],
+"a": 1,
+"e": "James còn được giáo trình ghi là người khởi xướng phong trào tâm lý học thực nghiệm.",
+"c": 0
+},
+{
+"n": 18,
+"s": "Lý thuyết cho rằng nhiều hành vi của con người bị chi phối bởi những xung đột, mong muốn bị dồn nén trong vô thức là của",
+"o": [
+"Noam Chomsky",
+"William James",
+"John Locke",
+"Sigmund Freud"
+],
+"a": 3,
+"e": "Freud: lý thuyết về tiềm thức.",
+"c": 0
+},
+{
+"n": 19,
+"s": "Claude Shannon đóng góp gì cho khoa học nhận thức?",
+"o": [
+"Lý thuyết phát triển nhận thức",
+"Lý thuyết ngôn ngữ bẩm sinh",
+"Lý thuyết hành vi",
+"Lý thuyết thông tin"
+],
+"a": 3,
+"e": "Thập niên 1950, nền tảng cho việc hiểu quá trình xử lý thông tin.",
+"c": 0
+},
+{
+"n": 20,
+"s": "Sự kiện được xem là khởi đầu cho trí tuệ nhân tạo là",
+"o": [
+"giải Turing năm 2018",
+"giải Nobel của Pavlov năm 1904",
+"Hội nghị Dartmouth năm 1956",
+"việc thành lập phòng thí nghiệm của Wundt năm 1879"
+],
+"a": 2,
+"e": "Hội nghị Dartmouth 1956, nơi John McCarthy đưa ra thuật ngữ AI.",
+"c": 0
+},
+{
+"n": 21,
+"s": "Ai là người đầu tiên đưa ra cụm từ \"Trí tuệ nhân tạo\" (Artificial Intelligence)?",
+"o": [
+"Alan Turing",
+"John McCarthy",
+"Herbert Simon",
+"Marvin Minsky"
+],
+"a": 1,
+"e": "Theo bộ câu hỏi có sẵn (và lịch sử AI), McCarthy đặt tên tại hội nghị Dartmouth 1956.",
+"c": 0
+},
+{
+"n": 22,
+"s": "Noam Chomsky có đóng góp nào?",
+"o": [
+"Lập phòng thí nghiệm tâm lý học đầu tiên",
+"Đề xuất lý thuyết thông tin",
+"Phát hiện phản xạ có điều kiện",
+"Phê phán chủ nghĩa hành vi, cho rằng khả năng ngôn ngữ là bẩm sinh"
+],
+"a": 3,
+"e": "Chomsky đề xuất lý thuyết ngôn ngữ học nhận thức.",
+"c": 0
+},
+{
+"n": 23,
+"s": "Phương pháp thực nghiệm trong nghiên cứu nhận thức là",
+"o": [
+"chủ động gây ra hiện tượng nghiên cứu trong điều kiện khống chế để có thể lặp lại, tách bạch và đo đạc từng nhân tố",
+"phỏng vấn chuyên gia để lấy ý kiến",
+"xây dựng mô hình máy tính thay thế đối tượng",
+"quan sát hiện tượng tự nhiên mà không can thiệp"
+],
+"a": 0,
+"e": "Định nghĩa trong giáo trình.",
+"c": 0
+},
+{
+"n": 24,
+"s": "Theo J.H. Flavell, siêu nhận thức có ba thành phần chính là",
+"o": [
+"cảm giác, tri giác, biểu tượng",
+"khái niệm, phán đoán, suy luận",
+"mã hóa, lưu trữ, truy xuất",
+"xác định mục tiêu, lập kế hoạch; theo dõi, điều chỉnh; tự đánh giá"
+],
+"a": 3,
+"e": "Mô hình siêu nhận thức của Flavell trong mục phương pháp thực nghiệm.",
+"c": 0
+},
+{
+"n": 25,
+"s": "Mô hình (model) trong nghiên cứu có hai chức năng chung là",
+"o": [
+"quan sát và phỏng vấn",
+"lưu trữ và truy xuất dữ liệu",
+"đo lường và kiểm định giả thuyết",
+"tái tạo sự vật đang có hoặc đã tồn tại và phản ánh bằng dự báo, suy luận về sự vật sẽ xuất hiện"
+],
+"a": 3,
+"e": "Dù là mô hình vật chất hay lý thuyết đều có hai chức năng này.",
+"c": 0
+},
+{
+"n": 26,
+"s": "Nguyên tắc nào KHÔNG thuộc nguyên tắc mô hình hóa trong nghiên cứu nhận thức?",
+"o": [
+"Thu thập càng nhiều dữ liệu vào một mô hình càng tốt",
+"Mô hình cần đơn giản, hàm súc",
+"Sử dụng ẩn dụ, so sánh, tương tự",
+"Bắt đầu với thiết kế nhỏ nhất có thể"
+],
+"a": 0,
+"e": "Giáo trình nhấn mạnh: tránh ôm đồm và tránh mê man, say sưa với dữ liệu.",
+"c": 0
+},
+{
+"n": 27,
+"s": "Một mạng neuron nhân tạo cơ bản thường có cấu trúc gồm",
+"o": [
+"lớp đầu vào, lớp ẩn, lớp đầu ra",
+"cơ sở kiến thức, công cụ suy luận, giao diện",
+"thân tế bào, sợi nhánh, sợi trục",
+"bộ nhớ giác quan, ngắn hạn, dài hạn"
+],
+"a": 0,
+"e": "3 lớp của mạng neuron.",
+"c": 0
+},
+{
+"n": 28,
+"s": "Thành phần được coi là \"bộ não\" của hệ thống chuyên gia là",
+"o": [
+"công cụ suy luận (inference engine)",
+"kỹ sư tri thức",
+"giao diện người dùng",
+"cơ sở kiến thức"
+],
+"a": 0,
+"e": "Công cụ suy luận dùng quy tắc để suy ra kết luận mới.",
+"c": 0
+},
+{
+"n": 29,
+"s": "Phương pháp nghiên cứu định tính phù hợp để trả lời câu hỏi",
+"o": [
+"\"Thế nào\", \"Tại sao\", \"Cái gì\"",
+"chỉ \"Khi nào\"",
+"chỉ \"Ở đâu\"",
+"\"Bao nhiêu\", \"Mức độ nào\""
+],
+"a": 0,
+"e": "Định tính thăm dò, mô tả, giải thích.",
+"c": 0
+},
+{
+"n": 30,
+"s": "Nghiên cứu định lượng thường gắn với",
+"o": [
+"xây dựng giả thuyết từ trải nghiệm cá nhân",
+"kiểm định lý thuyết dựa vào phương pháp suy diễn, lượng hóa quan hệ giữa các biến",
+"ghi âm, ghi hình, nhật ký",
+"thăm dò ý kiến chuyên gia"
+],
+"a": 1,
+"e": "Định nghĩa trong giáo trình.",
+"c": 0
+},
+{
+"n": 31,
+"s": "Hệ thần kinh trung ương gồm",
+"o": [
+"não và tủy sống",
+"não và hạch thần kinh",
+"tủy sống và dây thần kinh ngoại biên",
+"não và dây thần kinh ngoại biên"
+],
+"a": 0,
+"e": "Hạch thần kinh và dây thần kinh thuộc hệ ngoại biên.",
+"c": 1
+},
+{
+"n": 32,
+"s": "Cấu trúc của hệ thần kinh người gồm",
+"o": [
+"não bộ và các giác quan",
+"các cơ quan nội tạng và dây thần kinh",
+"hệ thần kinh trung ương và hệ thần kinh ngoại biên",
+"hệ thần kinh trung ương và các giác quan"
+],
+"a": 2,
+"e": "Hai bộ phận lớn.",
+"c": 1
+},
+{
+"n": 33,
+"s": "Theo giáo trình, não gồm ba phần là",
+"o": [
+"đồi thị, vùng dưới đồi, tuyến yên",
+"chất xám, chất trắng, rễ thần kinh",
+"bán cầu đại não, tiểu não, thân não",
+"thùy trán, thùy đỉnh, thùy chẩm"
+],
+"a": 2,
+"e": "Chất xám, chất trắng, rễ thần kinh là cấu tạo của tủy sống.",
+"c": 1
+},
+{
+"n": 34,
+"s": "Bộ phận nào thuộc hệ thần kinh ngoại biên?",
+"o": [
+"Dây thần kinh tủy và hạch thần kinh",
+"Tủy sống",
+"Tiểu não",
+"Hành tủy"
+],
+"a": 0,
+"e": "Ngoại biên: dây thần kinh não, dây thần kinh tủy, hạch thần kinh.",
+"c": 1
+},
+{
+"n": 35,
+"s": "Chất xám chủ yếu bao gồm",
+"o": [
+"thân tế bào neuron, sợi nhánh và các synapse",
+"tế bào thần kinh đơn cực",
+"các hạch thần kinh",
+"các sợi trục có bao myelin"
+],
+"a": 0,
+"e": "Chất trắng mới là sợi trục có myelin.",
+"c": 1
+},
+{
+"n": 36,
+"s": "Chức năng của lớp vỏ chất xám là",
+"o": [
+"truyền tải tín hiệu giữa các vùng não",
+"xử lý thông tin nhận thức",
+"điều hòa nhịp tim và hô hấp",
+"điều khiển cơ xương một cách tự động"
+],
+"a": 1,
+"e": "Chất xám xử lý; chất trắng truyền tải.",
+"c": 1
+},
+{
+"n": 37,
+"s": "Chất trắng chủ yếu gồm",
+"o": [
+"các sợi trục (axon) được bao phủ bởi lớp myelin",
+"thân tế bào và sợi nhánh",
+"dịch não tủy",
+"tế bào đệm và synapse"
+],
+"a": 0,
+"e": "Myelin màu trắng làm nên tên gọi.",
+"c": 1
+},
+{
+"n": 38,
+"s": "Vai trò của lớp myelin là",
+"o": [
+"nuôi dưỡng thân tế bào",
+"tăng tốc độ truyền tín hiệu thần kinh",
+"nhận tín hiệu từ neuron khác",
+"tổng hợp chất trung gian hóa học"
+],
+"a": 1,
+"e": "Neuron có myelin dẫn truyền nhanh hơn neuron không myelin.",
+"c": 1
+},
+{
+"n": 39,
+"s": "Chất trắng hoạt động như \"đường cao tốc\" vì",
+"o": [
+"nó chứa nhiều thân neuron nhất",
+"nó truyền tải thông tin giữa các vùng chất xám và giữa vỏ não với các phần khác của hệ thần kinh",
+"nó là nơi ra quyết định",
+"nó điều khiển phản xạ không điều kiện"
+],
+"a": 1,
+"e": "Chất xám ra chỉ thị, chất trắng truyền tín hiệu.",
+"c": 1
+},
+{
+"n": 40,
+"s": "Cấu tạo cơ bản của một neuron gồm",
+"o": [
+"axon, soma và hành tủy",
+"thân tế bào (soma), sợi nhánh (dendrite), sợi trục (axon)",
+"neuron, synapse và sợi thần kinh",
+"dendrite, soma và tủy sống"
+],
+"a": 1,
+"e": "Ba phần của neuron.",
+"c": 1
+},
+{
+"n": 41,
+"s": "Bộ phận của neuron có vai trò nhận tín hiệu từ neuron khác hoặc từ môi trường là",
+"o": [
+"sợi trục (axon)",
+"cúc synapse",
+"sợi nhánh (dendrite)",
+"bao myelin"
+],
+"a": 2,
+"e": "Dendrite ngắn, phân nhánh, nhận tín hiệu.",
+"c": 1
+},
+{
+"n": 42,
+"s": "Neuron có một sợi trục và nhiều sợi nhánh xuất phát từ thân tế bào là neuron",
+"o": [
+"đa cực",
+"đơn cực",
+"hai cực",
+"không myelin"
+],
+"a": 0,
+"e": "Hai cực: 1 dendrite + 1 axon; đơn cực: 1 nhánh rồi chia đôi.",
+"c": 1
+},
+{
+"n": 43,
+"s": "Theo giáo trình, neuron được phân loại dựa trên",
+"o": [
+"cấu trúc và kích thước (tốc độ dẫn truyền)",
+"vị trí và tuổi thọ",
+"số lượng nhân trong tế bào",
+"màu sắc và vị trí"
+],
+"a": 0,
+"e": "Giáo trình chia theo cấu trúc (đơn, hai, đa cực) và theo kích thước, tốc độ dẫn truyền (có/không myelin). Bộ 100 câu cũng chọn \"cấu trúc và kích thước\".",
+"c": 1
+},
+{
+"n": 44,
+"s": "Synapse (khớp thần kinh) là",
+"o": [
+"diện tiếp xúc giữa tế bào thần kinh với tế bào thần kinh hoặc với tế bào khác như tế bào cơ, tế bào tuyến",
+"lớp bao bọc sợi trục",
+"vùng xử lý thông tin trong vỏ não",
+"vùng tiếp nhận tín hiệu từ cơ quan cảm giác"
+],
+"a": 0,
+"e": "Khái niệm trong giáo trình.",
+"c": 1
+},
+{
+"n": 45,
+"s": "Có mấy kiểu synapse theo giáo trình?",
+"o": [
+"3 (thần kinh – thần kinh, thần kinh – cơ, thần kinh – tuyến)",
+"2 (hóa học và điện)",
+"5",
+"4"
+],
+"a": 0,
+"e": "Theo vị trí tiếp xúc có 3 kiểu; theo cơ chế truyền có synapse hóa học và điện.",
+"c": 1
+},
+{
+"n": 46,
+"s": "Synapse hóa học hoạt động như thế nào?",
+"o": [
+"Truyền tín hiệu tức thì bằng dòng điện trực tiếp",
+"Dẫn truyền tín hiệu từ cơ thể thẳng lên não",
+"Truyền thông tin qua khe synapse bằng chất trung gian hóa học",
+"Kết nối trực tiếp các neuron không cần chất hóa học"
+],
+"a": 2,
+"e": "Chất trung gian hóa học chứa trong bóng synapse.",
+"c": 1
+},
+{
+"n": 47,
+"s": "Đặc điểm của synapse điện là",
+"o": [
+"chỉ có ở tủy sống",
+"truyền chậm, qua chất trung gian hóa học",
+"chỉ nối neuron với tế bào tuyến",
+"truyền nhanh, trực tiếp, không dùng chất truyền dẫn thần kinh"
+],
+"a": 3,
+"e": "Điện thế hoạt động truyền thẳng sang tế bào nhận.",
+"c": 1
+},
+{
+"n": 48,
+"s": "Thùy não điều khiển suy nghĩ, lập kế hoạch, ra quyết định và biểu đạt cảm xúc là",
+"o": [
+"thùy đỉnh",
+"thùy thái dương",
+"thùy trán",
+"thùy chẩm"
+],
+"a": 2,
+"e": "Thùy trán (frontal lobe).",
+"c": 1
+},
+{
+"n": 49,
+"s": "Thùy đỉnh chịu trách nhiệm chủ yếu về",
+"o": [
+"xử lý thông tin thị giác",
+"xử lý âm thanh và lưu trữ trí nhớ dài hạn",
+"xử lý cảm giác chạm, áp lực, nhiệt độ, đau và định hướng không gian",
+"điều hòa nhịp tim"
+],
+"a": 2,
+"e": "Thùy đỉnh (parietal lobe).",
+"c": 1
+},
+{
+"n": 50,
+"s": "Thùy não xử lý âm thanh, ngôn ngữ và lưu trữ trí nhớ dài hạn là",
+"o": [
+"thùy trán",
+"thùy đỉnh",
+"thùy chẩm",
+"thùy thái dương"
+],
+"a": 3,
+"e": "Thùy thái dương (temporal lobe).",
+"c": 1
+},
+{
+"n": 51,
+"s": "Trung khu thị giác nằm ở",
+"o": [
+"thùy chẩm",
+"thùy thái dương",
+"thùy đỉnh",
+"tiểu não"
+],
+"a": 0,
+"e": "Thùy chẩm (occipital lobe) nhận biết hình ảnh và màu sắc.",
+"c": 1
+},
+{
+"n": 52,
+"s": "Vùng não điều khiển sự cân bằng, phối hợp và điều chỉnh vận động là",
+"o": [
+"hành tủy",
+"đồi thị",
+"tiểu não",
+"thùy trán"
+],
+"a": 2,
+"e": "Tiểu não nằm phía sau đáy não.",
+"c": 1
+},
+{
+"n": 53,
+"s": "Vùng não chủ yếu điều khiển các chức năng cơ bản duy trì sự sống như hô hấp và nhịp tim là",
+"o": [
+"não giữa",
+"hành tủy",
+"đại não",
+"tiểu não"
+],
+"a": 1,
+"e": "Hành tủy thuộc thân não.",
+"c": 1
+},
+{
+"n": 54,
+"s": "Đồi thị (thalamus) có chức năng",
+"o": [
+"trạm chuyển tiếp thông tin cảm giác lên vỏ não, trừ khứu giác",
+"điều khiển vận động tinh",
+"xử lý thông tin thính giác ở đồi dưới",
+"điều hòa thân nhiệt, đói, khát"
+],
+"a": 0,
+"e": "Đồi thị thuộc não trung gian.",
+"c": 1
+},
+{
+"n": 55,
+"s": "Vùng dưới đồi (hypothalamus) điều hòa",
+"o": [
+"ngôn ngữ và trí nhớ dài hạn",
+"thị giác và màu sắc",
+"thân nhiệt, đói, khát, giấc ngủ, cảm xúc và hệ nội tiết qua tuyến yên",
+"thăng bằng và tư thế"
+],
+"a": 2,
+"e": "Vùng dưới đồi cũng liên quan hành vi thúc đẩy (tìm thức ăn, bạn tình, chạy trốn).",
+"c": 1
+},
+{
+"n": 56,
+"s": "Thân não gồm",
+"o": [
+"trung não (não giữa), cầu não và hành tủy",
+"thùy trán và thùy đỉnh",
+"tiểu não và hạch nền",
+"đồi thị và vùng dưới đồi"
+],
+"a": 0,
+"e": "Thân não điều khiển nhịp tim, hô hấp, huyết áp, tiêu hóa.",
+"c": 1
+},
+{
+"n": 57,
+"s": "Ở não giữa, đồi dưới và đồi trên lần lượt xử lý thông tin",
+"o": [
+"vị giác và khứu giác",
+"thính giác và thị giác",
+"thị giác và thính giác",
+"xúc giác và thăng bằng"
+],
+"a": 1,
+"e": "Đồi dưới: thính giác; đồi trên: thị giác.",
+"c": 1
+},
+{
+"n": 58,
+"s": "Vỏ não vận động sơ cấp có chức năng chính là",
+"o": [
+"tiếp nhận thông tin cảm giác đầu tiên",
+"điều hòa nhịp thở",
+"phản ứng với kích thích bên ngoài",
+"kiểm soát vận động tinh của các cơ"
+],
+"a": 3,
+"e": "Đây là điểm thoát cuối cùng cho neuron điều khiển vận động.",
+"c": 1
+},
+{
+"n": 59,
+"s": "Nơi đầu tiên trong hệ thần kinh trung ương tiếp nhận thông tin về một phương thức cảm giác cụ thể là",
+"o": [
+"vỏ não cảm giác sơ cấp",
+"vỏ não vận động sơ cấp",
+"vùng liên hợp",
+"tiểu não"
+],
+"a": 0,
+"e": "Sau đó thông tin chuyển tới vùng liên hợp cận kề.",
+"c": 1
+},
+{
+"n": 60,
+"s": "Hệ limbic theo truyền thống được cho là quan trọng đối với",
+"o": [
+"thị giác",
+"nhịp tim",
+"cảm xúc (và tham gia cả trí nhớ)",
+"vận động tinh"
+],
+"a": 2,
+"e": "Hạch nền thì liên quan kiểm soát chuyển động.",
+"c": 1
+},
+{
+"n": 61,
+"s": "Khi chạm tay vào vật nóng, tay rút lại ngay vì",
+"o": [
+"tiểu não nhận tín hiệu đầu tiên",
+"não ra lệnh trước rồi mới truyền xuống tủy sống",
+"cơ tay tự phản ứng không qua hệ thần kinh",
+"tủy sống xử lý tín hiệu và ra lệnh rút tay mà không cần chờ não"
+],
+"a": 3,
+"e": "Đồng thời tín hiệu vẫn truyền lên não để nhận biết cảm giác đau.",
+"c": 1
+},
+{
+"n": 62,
+"s": "Trong phản xạ rút tay khi chạm vật nóng, vai trò của não là",
+"o": [
+"chỉ điều hòa nhịp tim",
+"nhận biết cảm giác đau và ghi nhớ để tránh chạm lại lần sau",
+"không tham gia gì",
+"ra lệnh rút tay trước tiên"
+],
+"a": 1,
+"e": "Lệnh rút tay do tủy sống phát ra.",
+"c": 1
+},
+{
+"n": 63,
+"s": "Thứ tự đường truyền tín hiệu từ giác quan đến não bộ là",
+"o": [
+"tủy sống → thụ thể → não → neuron cảm giác",
+"thụ thể → não → tủy sống → cơ",
+"não → tủy sống → neuron cảm giác → thụ thể",
+"thụ thể cảm giác → neuron cảm giác → tủy sống → não"
+],
+"a": 3,
+"e": "Sau khi xử lý, não gửi lệnh xuống tủy sống rồi tới cơ.",
+"c": 1
+},
+{
+"n": 64,
+"s": "Bộ phận làm cầu nối truyền thông tin từ các giác quan đến não là",
+"o": [
+"vùng dưới đồi",
+"tiểu não",
+"hạch nền",
+"tủy sống (qua các neuron cảm giác)"
+],
+"a": 3,
+"e": "Tủy sống là tuyến đường chính để thông tin vào và ra khỏi hệ thần kinh.",
+"c": 1
+},
+{
+"n": 65,
+"s": "Nơi xử lý tín hiệu khi hệ thần kinh nhận tín hiệu từ môi trường là",
+"o": [
+"tế bào cơ",
+"trung khu thần kinh (não và tủy sống)",
+"dây thần kinh hướng tâm",
+"cơ quan thụ cảm"
+],
+"a": 1,
+"e": "Trung khu giải mã tín hiệu để quyết định phản ứng thích hợp.",
+"c": 1
+},
+{
+"n": 66,
+"s": "Hệ thần kinh trung ương và ngoại biên xử lý thông tin qua mấy giai đoạn?",
+"o": [
+"4 giai đoạn",
+"2 giai đoạn",
+"3 giai đoạn",
+"5 giai đoạn"
+],
+"a": 2,
+"e": "Tiếp nhận, truyền tín hiệu cảm giác → xử lý tại trung khu → thực hiện phản ứng.",
+"c": 1
+},
+{
+"n": 67,
+"s": "Hệ thần kinh tự động điều khiển",
+"o": [
+"chỉ hoạt động của vỏ não",
+"cơ trơn, cơ tim và các tuyến, gồm hệ giao cảm và đối giao cảm",
+"chỉ các giác quan",
+"cơ xương theo ý muốn"
+],
+"a": 1,
+"e": "Hệ vận động điều khiển cơ xương có ý thức.",
+"c": 1
+},
+{
+"n": 68,
+"s": "Cơ quan phân tích gồm mấy bộ phận?",
+"o": [
+"2 bộ phận",
+"4 bộ phận",
+"3 bộ phận",
+"5 bộ phận"
+],
+"a": 2,
+"e": "Nhận cảm, dẫn truyền, trung ương.",
+"c": 1
+},
+{
+"n": 69,
+"s": "Bộ phận trung ương của cơ quan phân tích nằm ở",
+"o": [
+"tiểu não",
+"vỏ não, mỗi cơ quan phân tích có một vùng tương ứng",
+"tủy sống",
+"hạch thần kinh"
+],
+"a": 1,
+"e": "Bộ phận dẫn truyền là dây thần kinh hướng tâm.",
+"c": 1
+},
+{
+"n": 70,
+"s": "Bộ phận nhận cảm của cơ quan phân tích thị giác là",
+"o": [
+"màng nhĩ",
+"ốc tai",
+"lưỡi",
+"cầu mắt"
+],
+"a": 3,
+"e": "Cầu mắt có đường kính trung bình 25 mm.",
+"c": 1
+},
+{
+"n": 71,
+"s": "Chức năng của tế bào nón là",
+"o": [
+"nhìn trong bóng tối",
+"thu nhận kích thích âm thanh",
+"thu nhận mùi vị",
+"nhìn ban ngày (ánh sáng mạnh) và nhìn màu sắc"
+],
+"a": 3,
+"e": "Tế bào que phụ trách nhìn lúc tối.",
+"c": 1
+},
+{
+"n": 72,
+"s": "Vì sao ảnh rơi vào điểm vàng được nhìn rõ nhất?",
+"o": [
+"Vì điểm vàng có nhiều tế bào que nhất",
+"Vì điểm vàng không có tế bào thụ cảm",
+"Vì tế bào nón tập trung chủ yếu ở điểm vàng, mỗi tế bào nón nối với một tế bào thần kinh thị giác",
+"Vì điểm vàng nằm gần thùy trán"
+],
+"a": 2,
+"e": "Điểm mù mới là nơi không có tế bào thụ cảm.",
+"c": 1
+},
+{
+"n": 73,
+"s": "Dây thần kinh thị giác là dây thần kinh não số",
+"o": [
+"II",
+"V",
+"VII",
+"IX"
+],
+"a": 0,
+"e": "Từ điểm mù đến thùy chẩm.",
+"c": 1
+},
+{
+"n": 74,
+"s": "Sự điều tiết của mắt là",
+"o": [
+"sự co giãn của đồng tử theo ánh sáng",
+"sự chuyển động của nhãn cầu",
+"khả năng thay đổi độ phồng của thủy tinh thể để ảnh rơi đúng võng mạc",
+"sự tiết nước mắt"
+],
+"a": 2,
+"e": "Giúp nhìn rõ vật ở xa hoặc gần.",
+"c": 1
+},
+{
+"n": 75,
+"s": "Các phần của tai trong bao gồm",
+"o": [
+"màng nhĩ và chuỗi xương tai",
+"tiền đình, ống bán khuyên và ốc tai",
+"vành tai và ống tai",
+"cầu mắt và võng mạc"
+],
+"a": 1,
+"e": "Tiền đình, ống bán khuyên: thăng bằng; ốc tai: âm thanh.",
+"c": 1
+},
+{
+"n": 76,
+"s": "Bộ phận tai có vai trò thu nhận thông tin về vị trí và chuyển động của cơ thể là",
+"o": [
+"vòi nhĩ",
+"tiền đình và các ống bán khuyên",
+"vành tai",
+"ốc tai"
+],
+"a": 1,
+"e": "Vì vậy cơ quan thính giác còn giúp duy trì thăng bằng.",
+"c": 1
+},
+{
+"n": 77,
+"s": "Vòi Eustache (vòi nhĩ) có vai trò",
+"o": [
+"giữ thăng bằng cơ thể",
+"hứng sóng âm",
+"thông tai giữa với hầu, cân bằng áp suất không khí",
+"thu nhận kích thích sóng âm"
+],
+"a": 2,
+"e": "Ở trẻ sơ sinh vòi ngắn, rộng, nằm ngang nên dễ viêm tai giữa.",
+"c": 1
+},
+{
+"n": 78,
+"s": "Bộ phận nhạy cảm khứu giác nằm ở",
+"o": [
+"màng nhầy của khoang mũi",
+"ống tai",
+"lưỡi",
+"võng mạc"
+],
+"a": 0,
+"e": "Tế bào thần kinh khứu giác nhận kích thích bằng hơi.",
+"c": 1
+},
+{
+"n": 79,
+"s": "Có mấy loại cơ quan thụ cảm xúc giác theo giáo trình?",
+"o": [
+"3 (tiếp xúc, nhiệt độ, đau)",
+"5",
+"2",
+"4"
+],
+"a": 0,
+"e": "Nhiều nhất ở môi, lưỡi, ngón tay.",
+"c": 1
+},
+{
+"n": 80,
+"s": "Thụ thể điện từ phát hiện",
+"o": [
+"nhiệt độ",
+"nồng độ chất hòa tan",
+"ánh sáng (năng lượng điện từ)",
+"âm thanh"
+],
+"a": 2,
+"e": "Âm thanh do thụ thể cơ học phát hiện.",
+"c": 1
+},
+{
+"n": 81,
+"s": "Thụ thể cảm giác bao gồm loại nào sau đây?",
+"o": [
+"Chỉ thụ thể cơ học",
+"Cả 3 loại: thụ thể nhiệt, thụ thể hóa học, thụ thể cơ học",
+"Chỉ thụ thể hóa học",
+"Chỉ thụ thể nhiệt"
+],
+"a": 1,
+"e": "Còn có thụ thể điện từ và thụ thể đau.",
+"c": 1
+},
+{
+"n": 82,
+"s": "Ví dụ nào là kích thích bên trong?",
+"o": [
+"Ánh sáng",
+"Mùi thức ăn",
+"Tiếng còi xe",
+"Huyết áp, độ pH, thân nhiệt"
+],
+"a": 3,
+"e": "Kích thích bên ngoài: đụng chạm, ánh sáng, mùi, vị, âm thanh.",
+"c": 1
+},
+{
+"n": 83,
+"s": "Lý thuyết tích hợp cảm giác cho rằng thông tin cảm giác được xử lý trước tiên ở",
+"o": [
+"vùng liên hợp",
+"vỏ não vận động",
+"hạch nền",
+"vùng thụ thể chính của mỗi phương thức cảm giác"
+],
+"a": 3,
+"e": "Sau đó mới chuyển tới vùng xử lý cao hơn và vùng liên kết.",
+"c": 1
+},
+{
+"n": 84,
+"s": "Các tế bào thực hiện phản ứng (tế bào hiệu ứng) khi trung khu thần kinh gửi tín hiệu đầu ra là",
+"o": [
+"tế bào thụ cảm",
+"tế bào cơ hoặc tế bào tuyến",
+"tế bào que và tế bào nón",
+"tế bào đệm"
+],
+"a": 1,
+"e": "Đầu ra vận động (motor output) đến effector cells.",
+"c": 1
+},
+{
+"n": 85,
+"s": "Chức năng của các giác quan trong hệ thần kinh là",
+"o": [
+"lưu trữ trí nhớ dài hạn",
+"phát hiện kích thích từ môi trường và truyền tín hiệu qua neuron cảm giác đến tủy sống và não",
+"ra lệnh cho cơ bắp co lại",
+"điều hòa nội tiết"
+],
+"a": 1,
+"e": "Giác quan là đầu vào của hệ thần kinh.",
+"c": 1
+},
+{
+"n": 86,
+"s": "Phản xạ là",
+"o": [
+"sự chuyển đổi tín hiệu hóa học thành tín hiệu điện",
+"hoạt động trả lời của các cơ quan đối với kích thích tác động vào thụ quan, thực hiện thông qua hệ thần kinh trung ương",
+"cơ chế vận động của cơ",
+"quá trình truyền tín hiệu trong cơ thể"
+],
+"a": 1,
+"e": "Định nghĩa trong giáo trình.",
+"c": 2
+},
+{
+"n": 87,
+"s": "Cung phản xạ là",
+"o": [
+"con đường mà hưng phấn đi qua khi thực hiện một phản xạ",
+"đường phản hồi thông tin về trung ương",
+"tập hợp các phản xạ có điều kiện",
+"vùng vỏ não điều khiển phản xạ"
+],
+"a": 0,
+"e": "Chuỗi neuron thực hiện một phản xạ.",
+"c": 2
+},
+{
+"n": 88,
+"s": "Cung phản xạ gồm mấy khâu?",
+"o": [
+"3 khâu",
+"6 khâu",
+"5 khâu",
+"4 khâu"
+],
+"a": 2,
+"e": "Tiếp nhận, dẫn vào, trung ương, dẫn ra, trả lời.",
+"c": 2
+},
+{
+"n": 89,
+"s": "Thứ tự đúng các khâu của cung phản xạ là",
+"o": [
+"tiếp nhận → dẫn vào → thần kinh trung ương → dẫn ra → trả lời",
+"trả lời → dẫn ra → trung ương → dẫn vào → tiếp nhận",
+"dẫn vào → tiếp nhận → trả lời → trung ương → dẫn ra",
+"tiếp nhận → trung ương → dẫn vào → dẫn ra → trả lời"
+],
+"a": 0,
+"e": "Đi từ cơ quan thụ cảm tới cơ hoặc tuyến.",
+"c": 2
+},
+{
+"n": 90,
+"s": "Khâu dẫn vào của cung phản xạ được cấu tạo bởi",
+"o": [
+"các cơ và tuyến",
+"các sợi thần kinh hướng tâm",
+"các sợi thần kinh li tâm",
+"các neuron trung gian ở vỏ não"
+],
+"a": 1,
+"e": "Dẫn xung từ cơ quan thụ cảm về trung ương.",
+"c": 2
+},
+{
+"n": 91,
+"s": "Khâu trả lời của cung phản xạ được cấu tạo bởi",
+"o": [
+"cơ quan thụ cảm",
+"các cơ hoặc các tuyến",
+"neuron trung gian",
+"sợi thần kinh li tâm"
+],
+"a": 1,
+"e": "Cơ trả lời bằng co cơ, tuyến trả lời bằng tiết dịch.",
+"c": 2
+},
+{
+"n": 92,
+"s": "Phản xạ gân bánh chè có sự tham gia của",
+"o": [
+"3 neuron",
+"2 neuron (hướng tâm và li tâm)",
+"5 neuron",
+"rất nhiều neuron ở vỏ não"
+],
+"a": 1,
+"e": "Ví dụ cung phản xạ đơn giản nhất trong giáo trình.",
+"c": 2
+},
+{
+"n": 93,
+"s": "Nếu một khâu của cung phản xạ bị gián đoạn thì",
+"o": [
+"phản xạ sẽ không xảy ra",
+"phản xạ vẫn xảy ra bình thường",
+"phản xạ xảy ra mạnh hơn",
+"phản xạ chuyển thành có điều kiện"
+],
+"a": 0,
+"e": "Tính nguyên vẹn của cung phản xạ (thí nghiệm trên ếch).",
+"c": 2
+},
+{
+"n": 94,
+"s": "So với cung phản xạ, vòng phản xạ",
+"o": [
+"có thêm đường phản hồi, xung thần kinh đi hai chiều, chậm hơn nhưng chính xác hơn",
+"xung thần kinh đi một chiều",
+"đơn giản hơn và nhanh hơn",
+"chỉ gồm 2 neuron"
+],
+"a": 0,
+"e": "Cung phản xạ: nhanh, một chiều, thường 3 neuron.",
+"c": 2
+},
+{
+"n": 95,
+"s": "I.P. Pavlov nhận giải Nobel Sinh lý và Y khoa năm",
+"o": [
+"1904",
+"1879",
+"1968",
+"1956"
+],
+"a": 0,
+"e": "Ông là nhà khoa học Nga đầu tiên đoạt Nobel.",
+"c": 2
+},
+{
+"n": 96,
+"s": "Trong thí nghiệm của Pavlov, sau khi phản xạ có điều kiện được hình thành thì",
+"o": [
+"chó chỉ tiết nước bọt khi có thức ăn",
+"chỉ cần tiếng chuông chó cũng tiết nước bọt",
+"chó tiết nước bọt với mọi âm thanh mãi mãi",
+"chó không còn phản ứng với thức ăn"
+],
+"a": 1,
+"e": "Chuông + thức ăn lặp lại nhiều lần → chuông thành kích thích có điều kiện.",
+"c": 2
+},
+{
+"n": 97,
+"s": "Theo Pavlov, cơ chế của phản xạ có điều kiện là",
+"o": [
+"di truyền một cung phản xạ mới",
+"hình thành synapse điện ở tủy sống",
+"tăng số lượng neuron ở tiểu não",
+"hình thành đường liên hệ thần kinh tạm thời giữa hai điểm trên vỏ não"
+],
+"a": 3,
+"e": "Lúc đầu Pavlov gọi là \"đường mòn\".",
+"c": 2
+},
+{
+"n": 98,
+"s": "Hưng phấn trong phản xạ có điều kiện đi một chiều theo quy luật",
+"o": [
+"\"bẫy hưng phấn\"",
+"\"cân bằng\" giữa đồng hóa và điều ứng",
+"\"tất cả hoặc không\"",
+"\"điểm ưu thế\": điểm hưng phấn mạnh thu hút điểm hưng phấn yếu"
+],
+"a": 3,
+"e": "\"Bẫy hưng phấn\" là quan điểm của Lorente de No.",
+"c": 2
+},
+{
+"n": 99,
+"s": "Ở giai đoạn lan tỏa của quá trình thành lập phản xạ có điều kiện",
+"o": [
+"phản xạ trở nên chính xác và bền vững",
+"phản xạ bị dập tắt hoàn toàn",
+"không có thay đổi gì trên điện não đồ",
+"các kích thích gần giống kích thích có điều kiện cũng gây ra phản ứng"
+],
+"a": 3,
+"e": "Ví dụ: gõ nhịp 80 hay 120 lần/phút cũng gây tiết nước bọt. Giai đoạn tập trung mới chính xác.",
+"c": 2
+},
+{
+"n": 100,
+"s": "Quan điểm cho rằng phản xạ có điều kiện hình thành nhờ một \"bẫy hưng phấn\" là của",
+"o": [
+"Eccles và McIntyre",
+"Lorente de No",
+"Badamkhan và Bogomolova",
+"I.P. Pavlov"
+],
+"a": 1,
+"e": "Badamkhan: liên hệ nội bào trong neuron của tổ chức lưới.",
+"c": 2
+},
+{
+"n": 101,
+"s": "Nguyên tắc thành lập phản xạ có điều kiện là",
+"o": [
+"loại bỏ kích thích không cần thiết",
+"chỉ sử dụng kích thích bên ngoài",
+"không phụ thuộc vào vỏ não",
+"kết hợp giữa kích thích có điều kiện và kích thích không điều kiện"
+],
+"a": 3,
+"e": "Kết hợp nhiều lần.",
+"c": 2
+},
+{
+"n": 102,
+"s": "Tác nhân kích thích có điều kiện phải đảm bảo yếu tố nào về thời điểm?",
+"o": [
+"Tác động trước hoặc đồng thời với kích thích không điều kiện",
+"Tác động sau kích thích không điều kiện",
+"Không cần quan tâm thời điểm",
+"Tác động cách kích thích không điều kiện vài giờ"
+],
+"a": 0,
+"e": "Cho ăn rồi mới bật đèn thì không thành lập được phản xạ.",
+"c": 2
+},
+{
+"n": 103,
+"s": "Kích thích có điều kiện phải \"vô quan\", nghĩa là",
+"o": [
+"đủ mạnh nhưng vẫn yếu hơn kích thích không điều kiện, không ảnh hưởng lớn tới đời sống",
+"phải gây đau",
+"mạnh hơn kích thích không điều kiện",
+"phải có ý nghĩa sinh học trực tiếp"
+],
+"a": 0,
+"e": "Ví dụ cô giáo nói đủ to, không dùng loa quá lớn.",
+"c": 2
+},
+{
+"n": 104,
+"s": "Vì sao rất khó thành lập phản xạ có điều kiện khi đang buồn ngủ, mệt mỏi hoặc thiếu oxy?",
+"o": [
+"Vì kích thích không điều kiện quá mạnh",
+"Vì tủy sống bị tổn thương",
+"Vì vỏ não không ở trạng thái nguyên vẹn về sinh lý",
+"Vì phản xạ không điều kiện bị mất"
+],
+"a": 2,
+"e": "Điều kiện thứ 5: vỏ não nguyên vẹn về cấu tạo và sinh lý.",
+"c": 2
+},
+{
+"n": 105,
+"s": "Phản xạ không điều kiện có đặc điểm",
+"o": [
+"bẩm sinh, di truyền, đặc trưng cho loài",
+"dễ mất nếu không củng cố",
+"chỉ tồn tại ở giai đoạn đầu đời",
+"chỉ xảy ra khi vỏ não hoàn thiện"
+],
+"a": 0,
+"e": "Ngoài ra: rất bền vững, cần kích thích thích ứng, trung khu dưới vỏ.",
+"c": 2
+},
+{
+"n": 106,
+"s": "Trung khu của phản xạ không điều kiện nằm ở",
+"o": [
+"các phần dưới vỏ não như tủy sống, hành tủy, não giữa, não trung gian",
+"vỏ não",
+"tiểu não",
+"dây thần kinh ngoại biên"
+],
+"a": 0,
+"e": "Trung khu phản xạ có điều kiện mới nằm ở vỏ não.",
+"c": 2
+},
+{
+"n": 107,
+"s": "Trung khu của phản xạ không điều kiện tiết nước bọt, hắt hơi và nôn nằm ở",
+"o": [
+"não giữa",
+"tủy sống",
+"vỏ não",
+"hành tủy"
+],
+"a": 3,
+"e": "Tiểu tiện, đại tiện: tủy sống; định hướng ánh sáng, âm thanh: não giữa.",
+"c": 2
+},
+{
+"n": 108,
+"s": "Phản xạ có điều kiện được điều khiển chủ yếu ở",
+"o": [
+"hành tủy",
+"đại não (vỏ não)",
+"tiểu não",
+"não giữa"
+],
+"a": 1,
+"e": "Trung khu ở phần cao nhất của hệ thần kinh.",
+"c": 2
+},
+{
+"n": 109,
+"s": "Đặc điểm nào là của phản xạ có điều kiện?",
+"o": [
+"Bẩm sinh và bền vững suốt đời",
+"Hình thành trong đời sống cá thể, không bền vững, có thể hình thành với kích thích bất kỳ",
+"Trung khu nằm ở tủy sống",
+"Chỉ xảy ra với kích thích thích ứng"
+],
+"a": 1,
+"e": "Và báo hiệu gián tiếp tác nhân kích thích.",
+"c": 2
+},
+{
+"n": 110,
+"s": "Phản xạ không điều kiện báo hiệu tác nhân kích thích một cách",
+"o": [
+"gián tiếp",
+"ngẫu nhiên",
+"trực tiếp",
+"chậm trễ"
+],
+"a": 2,
+"e": "PXCĐK mới báo hiệu gián tiếp (chuông báo hiệu xếp hàng).",
+"c": 2
+},
+{
+"n": 111,
+"s": "Ví dụ nào là phản xạ có điều kiện ở người?",
+"o": [
+"Rụt tay khi chạm vào vật nóng",
+"Trẻ sơ sinh mút khi đặt núm vú vào miệng",
+"Nheo mắt khi ánh đèn chói chiếu vào",
+"Tiết nước bọt khi ngửi mùi món ăn mình đã từng ăn"
+],
+"a": 3,
+"e": "Ba phương án còn lại là phản xạ không điều kiện.",
+"c": 2
+},
+{
+"n": 112,
+"s": "Ví dụ nào KHÔNG phải là phản xạ có điều kiện?",
+"o": [
+"Buồn nôn khi chỉ nhìn thấy loại thuốc từng làm mình nôn",
+"Học sinh xếp hàng khi nghe tiếng chuông",
+"Hắt hơi khi bụi bay vào mũi",
+"Dừng xe khi thấy đèn đỏ"
+],
+"a": 2,
+"e": "Hắt hơi là phản xạ không điều kiện (trung khu ở hành tủy).",
+"c": 2
+},
+{
+"n": 113,
+"s": "Mức độ bền vững của phản xạ có điều kiện KHÔNG phụ thuộc vào yếu tố nào?",
+"o": [
+"Tính chất của phản xạ",
+"Màu tóc của người học",
+"Trạng thái sinh lý và tâm lý",
+"Loại hình thần kinh và giai đoạn phát triển"
+],
+"a": 1,
+"e": "Ngoài ra bộ câu hỏi có sẵn nhấn mạnh tần suất kết hợp giữa kích thích có điều kiện và không điều kiện.",
+"c": 2
+},
+{
+"n": 114,
+"s": "Mức độ bền vững của phản xạ có điều kiện có thể bị tác động bởi",
+"o": [
+"màu sắc của kích thích",
+"tần suất kết hợp giữa kích thích có điều kiện và kích thích không điều kiện",
+"giới tính",
+"chiều cao cơ thể"
+],
+"a": 1,
+"e": "Đáp án theo bộ câu hỏi có sẵn; giáo trình còn nêu tính chất phản xạ, trạng thái sinh lý, tâm lý, loại hình thần kinh, tuổi.",
+"c": 2
+},
+{
+"n": 115,
+"s": "Người mù dần cảm nhận được luồng không khí dội lại để tránh chướng ngại vật là phản xạ có điều kiện với",
+"o": [
+"tác nhân kích thích thời gian",
+"tác nhân kích thích dưới ngưỡng",
+"thụ quan trong",
+"tác nhân kích thích dược lý"
+],
+"a": 1,
+"e": "Với người sáng mắt kích thích này dưới ngưỡng nên không gây phản ứng.",
+"c": 2
+},
+{
+"n": 116,
+"s": "Cứ đến giờ ăn quen thuộc là trẻ tiết nước bọt. Đây là phản xạ có điều kiện với",
+"o": [
+"tác nhân kích thích dấu vết",
+"tác nhân kích thích thời gian",
+"tác nhân kích thích dưới ngưỡng",
+"thụ quan trong"
+],
+"a": 1,
+"e": "Cơ sở sinh lý của nề nếp theo thời gian biểu.",
+"c": 2
+},
+{
+"n": 117,
+"s": "Trẻ nghe nhạc dạo thì chuẩn bị, hết nhạc dạo mới bắt đầu múa. Đây là phản xạ có điều kiện",
+"o": [
+"dược lý",
+"thời gian",
+"dấu vết",
+"cấp hai"
+],
+"a": 2,
+"e": "Thành lập với dấu vết của kích thích còn lưu trên não sau khi ngừng tác động.",
+"c": 2
+},
+{
+"n": 118,
+"s": "Cho người nghiện rượu uống thuốc gây buồn nôn mỗi khi uống rượu là ứng dụng phản xạ có điều kiện trong",
+"o": [
+"giáo dục mầm non",
+"y học",
+"thể thao",
+"thiết kế giao diện"
+],
+"a": 1,
+"e": "Liên kết rượu với cảm giác khó chịu để giảm ham muốn.",
+"c": 2
+},
+{
+"n": 119,
+"s": "Phản xạ có điều kiện được thành lập dựa trên một phản xạ có điều kiện cấp một gọi là",
+"o": [
+"phản xạ không điều kiện",
+"phản xạ có điều kiện cấp hai",
+"phản xạ dấu vết",
+"phản xạ dưới ngưỡng"
+],
+"a": 1,
+"e": "Cấp một dựa trên phản xạ không điều kiện.",
+"c": 2
+},
+{
+"n": 120,
+"s": "Phản xạ có điều kiện với thụ quan trong (ví dụ bơm hơi vào dạ dày chó)",
+"o": [
+"không thể thành lập",
+"dễ thành lập hơn thụ quan ngoài",
+"khó thành lập hơn so với thụ quan ngoài",
+"chỉ có ở người"
+],
+"a": 2,
+"e": "Thụ quan ngoài: tai, mắt, mũi, da, lưỡi.",
+"c": 2
+},
+{
+"n": 121,
+"s": "Nguyên lý cơ bản trong phản xạ có điều kiện của Pavlov là",
+"o": [
+"phản ứng dựa trên di truyền",
+"học tập qua quan sát xã hội",
+"tạo ra kích thích nhân tạo",
+"củng cố phản ứng thông qua kích thích lặp lại"
+],
+"a": 3,
+"e": "Không củng cố thì phản xạ mất dần.",
+"c": 2
+},
+{
+"n": 122,
+"s": "Ức chế là",
+"o": [
+"trạng thái nghỉ ngơi hoàn toàn của vỏ não",
+"quá trình thần kinh đối lập với hưng phấn, biểu hiện bằng làm mất hoặc giảm phản xạ",
+"quá trình hình thành phản xạ mới",
+"một loại phản xạ không điều kiện"
+],
+"a": 1,
+"e": "Ức chế là hoạt động tích cực, không phải nghỉ ngơi.",
+"c": 2
+},
+{
+"n": 123,
+"s": "Pavlov chia ức chế thành hai loại là",
+"o": [
+"ức chế ngoài và ức chế trong",
+"ức chế phân biệt và ức chế có điều kiện",
+"ức chế tắt dần và ức chế chậm",
+"ức chế ngoại lai và ức chế vượt hạn"
+],
+"a": 0,
+"e": "Dựa vào điều kiện sản sinh ức chế trong vỏ não.",
+"c": 2
+},
+{
+"n": 124,
+"s": "Đặc điểm của ức chế ngoài là",
+"o": [
+"nguyên nhân nằm ngoài cung phản xạ bị ức chế, có tính bẩm sinh, không cần luyện tập",
+"chỉ xuất hiện khi điều kiện hình thành PXCĐK bị phá vỡ",
+"nguyên nhân nằm ngay trong cung phản xạ, có tính tập nhiễm",
+"chỉ có ở vỏ não"
+],
+"a": 0,
+"e": "Ức chế ngoài đặc trưng cho mọi bộ phận của TKTW.",
+"c": 2
+},
+{
+"n": 125,
+"s": "Đặc điểm của ức chế trong là",
+"o": [
+"có tính bẩm sinh",
+"không liên quan đến vỏ não",
+"có tính tập nhiễm, nguyên nhân nằm ngay trong cung phản xạ, xuất hiện khi điều kiện hình thành PXCĐK bị phá vỡ",
+"do tác nhân mới lạ bên ngoài gây ra"
+],
+"a": 2,
+"e": "Đặc trưng cho hoạt động của vỏ não.",
+"c": 2
+},
+{
+"n": 126,
+"s": "Đang học, có người lạ bước vào lớp làm học sinh mất tập trung. Đây là",
+"o": [
+"ức chế phân biệt",
+"ức chế chậm",
+"ức chế ngoại lai (thuộc ức chế ngoài)",
+"ức chế tắt dần"
+],
+"a": 2,
+"e": "Ức chế ngoại lai là cơ sở sinh lý của sự sao nhãng chú ý.",
+"c": 2
+},
+{
+"n": 127,
+"s": "Ức chế xuất hiện khi kích thích vượt quá giới hạn về cường độ, thời gian hoặc tần số là",
+"o": [
+"ức chế tắt dần",
+"ức chế có điều kiện",
+"ức chế vượt hạn",
+"ức chế ngoại lai"
+],
+"a": 2,
+"e": "Cơ sở sinh lý của sự mệt mỏi; ví dụ ăn quá bữa thì hết ngon miệng.",
+"c": 2
+},
+{
+"n": 128,
+"s": "Tâm lý \"lợi thế sân nhà\" trong thi đấu được giải thích bằng",
+"o": [
+"ức chế ngoại lai do các tác nhân mới lạ ở sân khách",
+"ức chế tắt dần",
+"phản xạ không điều kiện",
+"ức chế phân biệt"
+],
+"a": 0,
+"e": "Địa điểm, cổ động viên lạ có tác dụng như cái \"phanh\".",
+"c": 2
+},
+{
+"n": 129,
+"s": "Phản xạ có điều kiện đã thành lập nhưng không được củng cố nên yếu dần rồi mất. Đây là",
+"o": [
+"ức chế tắt dần",
+"ức chế chậm",
+"ức chế vượt hạn",
+"ức chế ngoại lai"
+],
+"a": 0,
+"e": "Giúp quên phản xạ lỗi thời, tiết kiệm năng lượng.",
+"c": 2
+},
+{
+"n": 130,
+"s": "Thời điểm phản xạ có điều kiện bị ức chế (theo ức chế trong) là khi",
+"o": [
+"vừa mới sinh ra",
+"khi ngủ say",
+"điều kiện hình thành phản xạ có điều kiện bị phá vỡ (ví dụ không còn được củng cố)",
+"khi có kích thích không điều kiện mạnh"
+],
+"a": 2,
+"e": "Ví dụ trẻ không được nhắc rửa tay nữa thì phản xạ rửa tay mất dần.",
+"c": 2
+},
+{
+"n": 131,
+"s": "Loại ức chế là cơ sở sinh lý của tính kiên trì, bình tĩnh và sự kiềm chế là",
+"o": [
+"ức chế tắt dần",
+"ức chế chậm (trì hoãn)",
+"ức chế ngoại lai",
+"ức chế vượt hạn"
+],
+"a": 1,
+"e": "Giúp phản xạ xảy ra đúng lúc, đúng chỗ.",
+"c": 2
+},
+{
+"n": 132,
+"s": "Loại ức chế giúp cơ thể phân biệt các kích thích cùng loại gần giống nhau là",
+"o": [
+"ức chế có điều kiện",
+"ức chế ngoại lai",
+"ức chế chậm",
+"ức chế phân biệt"
+],
+"a": 3,
+"e": "Chỉ củng cố tiếng gõ 100 lần/phút, tiếng 80 hay 120 lần/phút sẽ mất phản xạ.",
+"c": 2
+},
+{
+"n": 133,
+"s": "Trong ức chế có điều kiện, nếu thời gian phối hợp giữa hai kích thích dài quá 10 giây thì",
+"o": [
+"ức chế xảy ra mạnh hơn",
+"tác nhân đó trở thành tác nhân dương tính của một phản xạ có điều kiện mới",
+"phản xạ không điều kiện bị mất",
+"vỏ não bị tổn thương"
+],
+"a": 1,
+"e": "Muốn thành lập ức chế có điều kiện, sự phối hợp phải rất ngắn, vài giây.",
+"c": 2
+},
+{
+"n": 134,
+"s": "Khi một quá trình ức chế làm giảm hoặc mất đi một quá trình ức chế khác thì gọi là",
+"o": [
+"ức chế vượt hạn",
+"ức chế ngoại lai",
+"cộng ức chế",
+"giải thoát ức chế (tan ức chế)"
+],
+"a": 3,
+"e": "Làm tăng ức chế khác thì gọi là cộng ức chế.",
+"c": 2
+},
+{
+"n": 135,
+"s": "Ức chế phản xạ có điều kiện giúp con người điều chỉnh hành vi vì",
+"o": [
+"làm tăng hưng phấn ở tất cả các vùng não",
+"làm vỏ não nghỉ ngơi hoàn toàn",
+"giúp phân biệt kích thích, loại bỏ kích thích không cần thiết, thay đổi phản ứng cho phù hợp môi trường",
+"làm mất mọi phản xạ không điều kiện"
+],
+"a": 2,
+"e": "Theo phần Kết luận về ức chế trong giáo trình.",
+"c": 2
+},
+{
+"n": 136,
+"s": "Nhận định nào đúng về ức chế?",
+"o": [
+"Các loại ức chế luôn tồn tại riêng rẽ",
+"Ức chế chỉ có ở động vật",
+"Ức chế không phải trạng thái nghỉ ngơi của vỏ não mà là quá trình hoạt động tích cực, tinh vi",
+"Ức chế luôn có hại cho cơ thể"
+],
+"a": 2,
+"e": "Các loại ức chế tồn tại song song và tác động qua lại.",
+"c": 2
+},
+{
+"n": 137,
+"s": "Bệnh mất trí nhớ là",
+"o": [
+"tăng khả năng tập trung",
+"mất khả năng nhớ lại một phần hoặc toàn bộ trải nghiệm quá khứ, hoặc không lưu giữ được ký ức mới",
+"nhìn thấy mọi thứ màu đen trắng",
+"ngủ quá nhiều"
+],
+"a": 1,
+"e": "Triệu chứng: sa sút trí tuệ, giảm ngôn ngữ.",
+"c": 2
+},
+{
+"n": 138,
+"s": "Ba giai đoạn xử lý trí nhớ là",
+"o": [
+"tiếp nhận, dẫn truyền, trả lời",
+"mã hóa, lưu trữ, truy xuất",
+"đồng hóa, điều ứng, cân bằng",
+"cảm giác, tri giác, biểu tượng"
+],
+"a": 1,
+"e": "Bộ câu hỏi có sẵn diễn đạt là ghi nhớ, lưu trữ, tái tạo.",
+"c": 2
+},
+{
+"n": 139,
+"s": "Nguyên nhân gây bệnh mù màu (achromatopsia) theo giáo trình là",
+"o": [
+"dùng quá nhiều đường",
+"ô nhiễm môi trường",
+"thiếu vitamin D",
+"đột biến các gen như CNGA3, CNGB3"
+],
+"a": 3,
+"e": "Di truyền lặn trên nhiễm sắc thể thường; tế bào nón mất chức năng.",
+"c": 2
+},
+{
+"n": 140,
+"s": "Người mù màu toàn bộ",
+"o": [
+"chỉ không nhìn được vào ban đêm",
+"không nhìn thấy gì",
+"chỉ không phân biệt được đỏ và xanh lá",
+"chỉ nhìn thấy màu đen, trắng và xám"
+],
+"a": 3,
+"e": "Thị lực phụ thuộc hoàn toàn vào tế bào que.",
+"c": 2
+},
+{
+"n": 141,
+"s": "Trong não, bán cầu đảm nhiệm phần lớn quá trình xử lý ngôn ngữ là",
+"o": [
+"bán cầu trái",
+"tiểu não",
+"bán cầu phải",
+"cả hai như nhau"
+],
+"a": 0,
+"e": "Rãnh thái dương trên bên phải xử lý nhịp điệu ngôn ngữ.",
+"c": 2
+},
+{
+"n": 142,
+"s": "Triệu chứng của bệnh mất ngôn ngữ Broca là",
+"o": [
+"phát âm đơn lẻ, lẩm bẩm, nói từ đơn, thiếu dấu ngữ pháp",
+"không ảnh hưởng đến ngôn ngữ",
+"nói trôi chảy nhưng vô nghĩa",
+"nói nhanh và không ngắt quãng"
+],
+"a": 0,
+"e": "Broca là mất ngôn ngữ không lưu loát; bệnh nhân thường vẫn hát, đếm được.",
+"c": 2
+},
+{
+"n": 143,
+"s": "Người đầu tiên mô tả rõ bệnh mất ngôn ngữ Broca, qua bệnh nhân chỉ nói được từ \"Tan\", là",
+"o": [
+"Paul Broca",
+"Tim Shallice",
+"Ludwig Lichtheim",
+"Carl Wernicke"
+],
+"a": 0,
+"e": "Bác sĩ người Paris, thế kỷ 19.",
+"c": 2
+},
+{
+"n": 144,
+"s": "Tổn thương vùng nào gây chứng mất ngôn ngữ tạm thời, người bệnh khó hiểu lời?",
+"o": [
+"Vùng Wernicke",
+"Vùng Broca",
+"Thùy chẩm",
+"Tiểu não"
+],
+"a": 0,
+"e": "Đặc điểm: lời nói trôi chảy, có ngữ điệu, ngữ pháp bình thường nhưng vô nghĩa.",
+"c": 2
+},
+{
+"n": 145,
+"s": "Ý tưởng về vùng thứ ba lưu giữ thông tin khái niệm về từ và chứng mất ngôn ngữ dẫn truyền gắn với",
+"o": [
+"I.P. Pavlov",
+"Paul Broca",
+"Ludwig Lichtheim",
+"Tim Shallice"
+],
+"a": 2,
+"e": "Bó chất trắng nối vùng Wernicke và vùng Broca.",
+"c": 2
+},
+{
+"n": 146,
+"s": "Thí nghiệm yêu cầu bệnh nhân tổn thương thùy trán đi mua sắm trong 15 phút minh họa cho",
+"o": [
+"mù màu",
+"mất ngôn ngữ Broca",
+"thiếu kiểm soát nhận thức",
+"ức chế ngoại lai"
+],
+"a": 2,
+"e": "Thí nghiệm của Tim Shallice.",
+"c": 2
+},
+{
+"n": 147,
+"s": "Rối loạn phổ tự kỷ có các mức độ chức năng nào?",
+"o": [
+"Sơ cấp và thứ cấp",
+"Không phân loại theo mức độ",
+"3 mức: cần hỗ trợ, cần hỗ trợ đáng kể, cần hỗ trợ rất đáng kể",
+"Bình thường và bất thường"
+],
+"a": 2,
+"e": "Bộ câu hỏi có sẵn diễn đạt là \"nhẹ, vừa và nặng\" (cũng là 3 mức).",
+"c": 2
+},
+{
+"n": 148,
+"s": "Theo giáo trình, khoảng bao nhiêu người mắc tự kỷ có động kinh hoặc bất thường điện não đồ?",
+"o": [
+"Khoảng 5%",
+"Gần 100%",
+"Khoảng 50%",
+"Khoảng 15%"
+],
+"a": 2,
+"e": "Yếu tố tâm lý thần kinh.",
+"c": 2
+},
+{
+"n": 149,
+"s": "Nguyên nhân chủ yếu của bệnh Parkinson là",
+"o": [
+"tổn thương xương",
+"tăng calcium trong máu",
+"sự thoái hóa các neuron giải phóng dopamine",
+"thiếu oxy"
+],
+"a": 2,
+"e": "Nhân cơ bản gửi tín hiệu kích thích thừa.",
+"c": 2
+},
+{
+"n": 150,
+"s": "Triệu chứng chính của bệnh Alzheimer là",
+"o": [
+"mất cảm giác ở tay chân",
+"rối loạn trí nhớ và suy giảm nhận thức",
+"mù màu",
+"rối loạn tiêu hóa"
+],
+"a": 1,
+"e": "Bệnh không hồi phục; liên quan amyloid β và protein TAU.",
+"c": 2
+},
+{
+"n": 151,
+"s": "Cơ chế gây bệnh Alzheimer được nêu trong giáo trình là",
+"o": [
+"thoái hóa neuron giải phóng dopamine",
+"đột biến gen CNGA3",
+"virus do muỗi truyền",
+"tích tụ protein amyloid β gấp nếp bất thường và mất cân bằng phosphoryl hóa protein TAU"
+],
+"a": 3,
+"e": "Dopamine là Parkinson; CNGA3 là mù màu; virus là viêm não.",
+"c": 2
+},
+{
+"n": 152,
+"s": "Nguyên nhân chính dẫn đến bệnh động kinh là",
+"o": [
+"tắc mạch máu não",
+"rối loạn hệ thống thần kinh trung ương",
+"thiếu melanin",
+"nhiễm virus từ muỗi"
+],
+"a": 1,
+"e": "Triệu chứng: co giật, hành vi bất thường, đôi lúc mất ý thức.",
+"c": 2
+},
+{
+"n": 153,
+"s": "Bệnh viêm não thường do",
+"o": [
+"mất cân bằng nội tiết",
+"tổn thương di truyền",
+"chấn thương vật lý",
+"virus (truyền từ côn trùng như ve, muỗi) hoặc vi khuẩn"
+],
+"a": 3,
+"e": "Ví dụ viêm não Nhật Bản do muỗi Culex truyền.",
+"c": 2
+},
+{
+"n": 154,
+"s": "Nguyên nhân của tai biến mạch máu não là",
+"o": [
+"thoái hóa neuron dopamine",
+"nhiễm khuẩn tai giữa",
+"đột biến gen nhìn màu",
+"mạch máu não bị tắc nghẽn bởi cục máu đông hoặc bị vỡ, làm mất lưu thông máu đột ngột"
+],
+"a": 3,
+"e": "Yếu tố nguy cơ hàng đầu: cao huyết áp, xơ vữa động mạch, tim mạch, tiểu đường.",
+"c": 2
+},
+{
+"n": 155,
+"s": "Theo giáo trình, tổn thương nếp gấp trung tâm phía sau não gây ra",
+"o": [
+"rối loạn chức năng cảm giác của da, mất khả năng nhận biết xúc giác",
+"mất khả năng nghe",
+"không cử động được từng nhóm cơ theo ý muốn",
+"mất trí nhớ dài hạn"
+],
+"a": 0,
+"e": "Tổn thương phía trước mới gây rối loạn vận động theo ý muốn. Lưu ý bộ câu hỏi có sẵn ghi \"rối loạn đọc và viết\", không khớp giáo trình.",
+"c": 2
+},
+{
+"n": 156,
+"s": "Nguyên nhân của bệnh say tàu xe là",
+"o": [
+"bộ phận tiền đình (ống bán khuyên) bị kích thích mạnh và kéo dài, rối loạn phối hợp thông tin giữa tai trong và mắt",
+"thiếu máu",
+"căng thẳng tâm lý",
+"mất nước"
+],
+"a": 0,
+"e": "Phòng tránh: ngồi giữa tàu, nằm nhắm mắt, uống thuốc chống say.",
+"c": 2
+},
+{
+"n": 157,
+"s": "Triệu chứng của bệnh rối loạn thần kinh là",
+"o": [
+"tăng cảm giác thăng bằng",
+"đau đầu, đau lưng, đau cơ, rối loạn giác quan, khó ngủ",
+"trí nhớ vượt trội",
+"tăng thị lực"
+],
+"a": 1,
+"e": "Do các bộ phận tham gia quá trình cảm xúc bị phá hủy hoặc kích thích.",
+"c": 2
+},
+{
+"n": 158,
+"s": "Các loại bệnh nào dưới đây liên quan đến nhận thức theo giáo trình?",
+"o": [
+"Chỉ tự kỷ",
+"Chỉ Alzheimer",
+"Tất cả: Alzheimer, Parkinson, tự kỷ, mất ngôn ngữ",
+"Chỉ mất ngôn ngữ"
+],
+"a": 2,
+"e": "Giáo trình liệt kê nhiều bệnh thần kinh và giác quan liên quan đến nhận thức.",
+"c": 2
+},
+{
+"n": 159,
+"s": "Rối loạn vị giác có thể do tổn thương",
+"o": [
+"tiểu não",
+"dây thần kinh số 7 và dây thần kinh thiệt hầu số 9",
+"dây thần kinh số 2",
+"vùng Broca"
+],
+"a": 1,
+"e": "Ngoài ra do thuốc, khô miệng, nhiễm nấm, nhiễm khuẩn.",
+"c": 2
+},
+{
+"n": 160,
+"s": "Chứng ngủ lì liên quan đến tổn thương",
+"o": [
+"vách sau não thất ba và vùng dưới đồi (\"trung khu ngủ\")",
+"thùy chẩm",
+"vùng Broca",
+"tai giữa"
+],
+"a": 0,
+"e": "Kích thích trung khu ngủ ở vùng dưới đồi làm con vật ngủ say.",
+"c": 2
+},
+{
+"n": 161,
+"s": "Mắt người bạch tạng có màu hồng và rất nhạy với ánh sáng chói vì",
+"o": [
+"lớp sắc tố ở mắt thiếu melanin",
+"thủy tinh thể không điều tiết được",
+"thiếu tế bào que",
+"tổn thương dây thần kinh thị giác"
+],
+"a": 0,
+"e": "Lớp sắc tố còn chứa nhiều vitamin A cần cho sự nhìn.",
+"c": 2
+},
+{
+"n": 162,
+"s": "Theo Từ điển Tâm lý học, nhận thức là",
+"o": [
+"quá trình ghi nhớ máy móc thông tin",
+"hoạt động trả lời của cơ quan với kích thích",
+"hiểu được điều gì đó, tiếp thu kiến thức về điều gì đó, hiểu biết quy luật về hiện tượng, quá trình nào đó",
+"phản ứng của cơ thể với kích thích"
+],
+"a": 2,
+"e": "Định nghĩa được trích trong giáo trình.",
+"c": 3
+},
+{
+"n": 163,
+"s": "Theo V.I. Lênin, con đường biện chứng của sự nhận thức chân lý là",
+"o": [
+"từ trực quan sinh động đến tư duy trừu tượng, và từ tư duy trừu tượng đến thực tiễn",
+"từ tư duy trừu tượng đến trực quan sinh động",
+"từ khái niệm đến cảm giác",
+"từ thực tiễn đến cảm giác rồi dừng lại"
+],
+"a": 0,
+"e": "Câu trích nổi tiếng, rất hay ra đề.",
+"c": 3
+},
+{
+"n": 164,
+"s": "Nguồn gốc nhận thức của con người là",
+"o": [
+"di truyền đơn thuần",
+"trí tuệ nhân tạo",
+"ý thức chủ quan có sẵn",
+"thế giới khách quan"
+],
+"a": 3,
+"e": "Thế giới khách quan vừa là tồn tại vừa là đối tượng của nhận thức. Bộ câu hỏi có sẵn diễn đạt: sự phát triển của não bộ và các giác quan.",
+"c": 3
+},
+{
+"n": 165,
+"s": "Đối tượng nhận thức của con người là",
+"o": [
+"chỉ các khái niệm trừu tượng",
+"tất cả các sự vật, hiện tượng trong thế giới khách quan",
+"chỉ các hình ảnh trực quan",
+"chỉ những gì cảm nhận được bằng giác quan"
+],
+"a": 1,
+"e": "Khách thể còn bao gồm cả thế giới tinh thần của con người.",
+"c": 3
+},
+{
+"n": 166,
+"s": "Bản chất của quá trình nhận thức ở con người là",
+"o": [
+"quá trình lưu trữ thông tin trong bộ nhớ ngắn hạn",
+"quá trình xử lý thông tin một chiều",
+"quá trình sáng tạo ngẫu nhiên",
+"quá trình phản ánh hiện thực khách quan vào não người"
+],
+"a": 3,
+"e": "Theo duy vật biện chứng: phản ánh tích cực, tự giác, sáng tạo trên cơ sở thực tiễn.",
+"c": 3
+},
+{
+"n": 167,
+"s": "Theo quan điểm Mác – Lênin, nhận thức là",
+"o": [
+"quá trình suy nghĩ không liên quan đến thực tiễn",
+"chỉ xảy ra trong giao tiếp xã hội",
+"chỉ phụ thuộc vào yếu tố sinh lý",
+"quá trình phản ánh thế giới khách quan trong ý thức con người"
+],
+"a": 3,
+"e": "Thực tiễn là cơ sở và mục đích của nhận thức.",
+"c": 3
+},
+{
+"n": 168,
+"s": "Đặc điểm nào là đặc điểm của nhận thức theo chủ nghĩa duy vật biện chứng?",
+"o": [
+"Là sự phản ánh đơn giản, trực tiếp, hoàn chỉnh",
+"Không có sự trừu tượng hóa",
+"Đi từ cái riêng đến cái chung, từ hiện tượng đến bản chất",
+"Đi từ bản chất đến hiện tượng"
+],
+"a": 2,
+"e": "Nhận thức còn là trừu tượng hóa, khái quát hóa, đi từ trừu tượng đến cụ thể.",
+"c": 3
+},
+{
+"n": 169,
+"s": "Theo giáo trình, nhận thức được chia thành mấy loại (thông thường, kinh nghiệm, khoa học, lý luận)?",
+"o": [
+"5 loại",
+"4 loại",
+"3 loại",
+"2 loại"
+],
+"a": 1,
+"e": "Lưu ý bộ câu hỏi có sẵn ghi đáp án 3; giáo trình liệt kê 4.",
+"c": 3
+},
+{
+"n": 170,
+"s": "Nhận thức thông thường được thực hiện trong bối cảnh",
+"o": [
+"trường học",
+"môi trường ảo",
+"phòng thí nghiệm",
+"cuộc sống đời thường"
+],
+"a": 3,
+"e": "Nhận thức kinh nghiệm mới dựa trên quan sát trực tiếp, thí nghiệm.",
+"c": 3
+},
+{
+"n": 171,
+"s": "Nhận thức dựa trên quan sát trực tiếp sự vật, hiện tượng hay các thí nghiệm khoa học là",
+"o": [
+"nhận thức thông thường",
+"nhận thức lý luận",
+"siêu nhận thức",
+"nhận thức kinh nghiệm"
+],
+"a": 3,
+"e": "Nhận thức lý luận là gián tiếp qua tư duy.",
+"c": 3
+},
+{
+"n": 172,
+"s": "Nhận thức sự vật một cách gián tiếp dựa trên các hình thức tư duy, tưởng tượng để khái quát bản chất, quy luật là",
+"o": [
+"nhận thức kinh nghiệm",
+"nhận thức thông thường",
+"nhận thức cảm tính",
+"nhận thức lý luận"
+],
+"a": 3,
+"e": "Theo mục \"Các loại nhận thức\".",
+"c": 3
+},
+{
+"n": 173,
+"s": "Chủ thể của nhận thức là",
+"o": [
+"con người hiện thực, đang sống và hoạt động thực tiễn trong điều kiện lịch sử – xã hội cụ thể",
+"các quá trình sinh lý",
+"môi trường sống",
+"các vật thể trong tự nhiên"
+],
+"a": 0,
+"e": "Con người là chủ thể khi là thành viên xã hội tham gia hoạt động cải tạo khách thể.",
+"c": 3
+},
+{
+"n": 174,
+"s": "Khách thể của nhận thức là",
+"o": [
+"chính con người đang nhận thức",
+"những khái niệm trừu tượng có sẵn",
+"một bộ phận của hiện thực khách quan nằm trong hoạt động nhận thức và trở thành đối tượng của chủ thể",
+"chỉ các quá trình nội tại của tâm lý"
+],
+"a": 2,
+"e": "Khách thể gồm cả thế giới vật chất và thế giới tinh thần.",
+"c": 3
+},
+{
+"n": 175,
+"s": "Nhận thức cảm tính là",
+"o": [
+"sự phản ánh trực tiếp đối tượng bằng các giác quan của chủ thể",
+"quá trình phân tích khái niệm",
+"quá trình suy nghĩ trừu tượng",
+"quá trình lý giải hiện tượng bằng lý luận"
+],
+"a": 0,
+"e": "Phản ánh bề ngoài, cả cái tất nhiên và ngẫu nhiên.",
+"c": 3
+},
+{
+"n": 176,
+"s": "Ba hình thức của nhận thức cảm tính là",
+"o": [
+"đồng hóa, điều ứng, cân bằng",
+"cảm giác, tri giác, biểu tượng",
+"khái niệm, phán đoán, suy luận",
+"chú ý, trí nhớ, tư duy"
+],
+"a": 1,
+"e": "Khái niệm, phán đoán, suy luận là của nhận thức lý tính.",
+"c": 3
+},
+{
+"n": 177,
+"s": "Ba hình thức của nhận thức lý tính là",
+"o": [
+"cảm giác, tri giác, biểu tượng",
+"tiếp nhận, tổ chức, diễn giải",
+"khái niệm, phán đoán, suy luận",
+"mã hóa, lưu trữ, truy xuất"
+],
+"a": 2,
+"e": "Nhận thức lý tính nhờ tư duy trừu tượng.",
+"c": 3
+},
+{
+"n": 178,
+"s": "Hình thức đầu tiên của sự phản ánh hiện thực khách quan, là nguồn gốc của tri thức là",
+"o": [
+"khái niệm",
+"cảm giác",
+"biểu tượng",
+"tri giác"
+],
+"a": 1,
+"e": "Lênin: cảm giác là hình ảnh chủ quan của thế giới khách quan.",
+"c": 3
+},
+{
+"n": 179,
+"s": "Cảm giác là",
+"o": [
+"quá trình phản ánh những đặc tính riêng lẻ của sự vật thông qua các giác quan",
+"quá trình suy luận từ dữ liệu có sẵn",
+"quá trình diễn giải thông tin",
+"quá trình phán đoán về thế giới"
+],
+"a": 0,
+"e": "Mỗi cơ quan phân tích giúp nhận biết một đặc tính riêng lẻ.",
+"c": 3
+},
+{
+"n": 180,
+"s": "Tri giác là",
+"o": [
+"sự tổng hợp, phối hợp nhiều cảm giác để hiểu đối tượng đầy đủ hơn",
+"quá trình phản xạ tức thì",
+"quá trình ghi nhớ dữ liệu đơn giản",
+"quá trình xử lý thông tin ngẫu nhiên"
+],
+"a": 0,
+"e": "Tri giác nảy sinh trên cơ sở phối hợp nhiều cảm giác.",
+"c": 3
+},
+{
+"n": 181,
+"s": "Hình ảnh của đối tượng được lưu giữ và tái hiện lại trong đầu chủ thể là",
+"o": [
+"cảm giác",
+"phán đoán",
+"biểu tượng",
+"khái niệm"
+],
+"a": 2,
+"e": "Biểu tượng là tiền đề cho việc hình thành khái niệm.",
+"c": 3
+},
+{
+"n": 182,
+"s": "Liên kết các khái niệm thành một mệnh đề để khẳng định hay phủ định một thuộc tính của hiện thực là",
+"o": [
+"khái niệm",
+"phán đoán",
+"tri giác",
+"suy luận"
+],
+"a": 1,
+"e": "Suy luận đi từ cái đã biết tới cái chưa biết.",
+"c": 3
+},
+{
+"n": 183,
+"s": "Hạn chế của nhận thức cảm tính là",
+"o": [
+"vượt quá giới hạn của tư duy",
+"chưa nắm được những mối liên hệ bản chất, tất yếu bên trong sự vật",
+"không cần đến giác quan",
+"không cung cấp hiểu biết ban đầu nào"
+],
+"a": 1,
+"e": "Vì vậy nhận thức phải chuyển lên giai đoạn lý tính.",
+"c": 3
+},
+{
+"n": 184,
+"s": "Mối quan hệ giữa nhận thức cảm tính và lý tính là",
+"o": [
+"hai giai đoạn khác nhau nhưng gắn bó chặt chẽ; không có cảm tính thì không có lý tính",
+"lý tính có trước cảm tính",
+"chỉ cần lý tính là đủ",
+"hoàn toàn tách biệt nhau"
+],
+"a": 0,
+"e": "Không có lý tính thì không nhận thức được bản chất.",
+"c": 3
+},
+{
+"n": 185,
+"s": "Theo tiếp cận hoạt động, cảm giác được chia thành mấy nhóm?",
+"o": [
+"5 nhóm",
+"4 nhóm",
+"3 nhóm (cảm giác ngoài, cảm giác cơ thể, cảm giác vận động – thăng bằng)",
+"2 nhóm"
+],
+"a": 2,
+"e": "Theo mục 2.1 chương 3.",
+"c": 3
+},
+{
+"n": 186,
+"s": "Sự chú ý có chọn lọc là",
+"o": [
+"xử lý thông tin từ dưới lên",
+"theo dõi nhiều thông tin cùng lúc",
+"tập trung vào một đối tượng duy nhất giữa nhiều tác nhân gây phân tán",
+"ghi nhớ thông tin lâu dài"
+],
+"a": 2,
+"e": "Chú ý phân tán mới là xử lý nhiều thông tin cùng lúc.",
+"c": 3
+},
+{
+"n": 187,
+"s": "Loại trí nhớ xử lý và lưu thông tin tạm thời để sử dụng ngay lập tức là",
+"o": [
+"trí nhớ làm việc",
+"trí nhớ dài hạn",
+"trí nhớ giác quan",
+"trí nhớ ngữ nghĩa"
+],
+"a": 0,
+"e": "Trí nhớ ngắn hạn giữ vài giây đến vài phút.",
+"c": 3
+},
+{
+"n": 188,
+"s": "Nhìn thấy một vật mờ từ xa, dựa vào kinh nghiệm bạn đoán đó là ô tô. Đây là",
+"o": [
+"xử lý từ trên xuống (top-down)",
+"xử lý từ dưới lên (bottom-up)",
+"phản xạ không điều kiện",
+"chú ý phân tán"
+],
+"a": 0,
+"e": "Top-down dựa vào kinh nghiệm và kỳ vọng.",
+"c": 3
+},
+{
+"n": 189,
+"s": "Hai yếu tố ảnh hưởng đến tri giác được nêu trong giáo trình là",
+"o": [
+"kỳ vọng và bối cảnh",
+"tuổi và giới tính",
+"chiều cao và cân nặng",
+"di truyền và dinh dưỡng"
+],
+"a": 0,
+"e": "Ví dụ tiếng động ban đêm dễ bị nghĩ là tiếng bước chân.",
+"c": 3
+},
+{
+"n": 190,
+"s": "Siêu nhận thức là",
+"o": [
+"quá trình học tập đơn giản",
+"khả năng nhận thức về quá trình nhận thức của chính mình và điều chỉnh nó",
+"khả năng tiếp thu kiến thức mà không cần suy nghĩ",
+"một bộ phận đặc biệt của não"
+],
+"a": 1,
+"e": "\"Suy nghĩ về tư duy, nhận thức về nhận thức\".",
+"c": 3
+},
+{
+"n": 191,
+"s": "Thuật ngữ \"siêu nhận thức\" (metacognition) lần đầu được sử dụng bởi",
+"o": [
+"Flavell",
+"Piaget",
+"Vygotsky",
+"Pavlov"
+],
+"a": 0,
+"e": "Flavell (1976, 1979).",
+"c": 3
+},
+{
+"n": 192,
+"s": "Chức năng nào là của siêu nhận thức?",
+"o": [
+"Dẫn truyền xung thần kinh",
+"Lập kế hoạch, lựa chọn chiến lược, giám sát, điều chỉnh và đánh giá quá trình nhận thức",
+"Lưu trữ thông tin trong bộ nhớ giác quan",
+"Tiếp nhận kích thích từ môi trường bằng giác quan"
+],
+"a": 1,
+"e": "Ngoài ra là chức năng nhận biết về nhận thức của chính mình.",
+"c": 3
+},
+{
+"n": 193,
+"s": "Đối tượng của hoạt động siêu nhận thức là",
+"o": [
+"sự vật, hiện tượng trong thế giới khách quan",
+"các kích thích vật lý",
+"kiến thức, phương pháp, quy luật",
+"lựa chọn chiến lược giải quyết vấn đề, theo dõi và điều hành quá trình nhận thức"
+],
+"a": 3,
+"e": "Đối tượng của nhận thức mới là sự vật, hiện tượng, kiến thức, quy luật.",
+"c": 3
+},
+{
+"n": 194,
+"s": "Sản phẩm của siêu nhận thức là",
+"o": [
+"các phản xạ có điều kiện",
+"trực tiếp tạo ra kết quả học tập",
+"các cảm giác mới",
+"làm cho quá trình nhận thức hiệu quả hơn, gián tiếp tạo nên kết quả giải quyết vấn đề"
+],
+"a": 3,
+"e": "Sản phẩm của nhận thức là kết quả giải quyết vấn đề.",
+"c": 3
+},
+{
+"n": 195,
+"s": "Khi giải quyết vấn đề, việc lựa chọn chiến lược giải quyết vấn đề liên quan đến",
+"o": [
+"việc dùng kinh nghiệm trước đó để cân nhắc và đưa ra quyết định (một chức năng của siêu nhận thức)",
+"lựa chọn ngẫu nhiên giữa các phương án",
+"không cần cân nhắc",
+"sự ngẫu nhiên và may rủi"
+],
+"a": 0,
+"e": "Đáp án theo bộ câu hỏi có sẵn.",
+"c": 3
+},
+{
+"n": 196,
+"s": "Jean Piaget là nhà tâm lý học người",
+"o": [
+"Nga",
+"Thụy Sĩ",
+"Mỹ",
+"Đức"
+],
+"a": 1,
+"e": "Vygotsky và Pavlov là người Nga.",
+"c": 3
+},
+{
+"n": 197,
+"s": "Học thuyết phát triển nhận thức của Piaget chủ yếu tập trung vào",
+"o": [
+"các quá trình sinh lý của cơ thể trẻ",
+"cách trẻ em xây dựng và phát triển các khái niệm (cấu trúc nhận thức) về thế giới",
+"vai trò của vô thức",
+"sự phát triển ngôn ngữ của trẻ"
+],
+"a": 1,
+"e": "Trí tuệ là khả năng thích ứng.",
+"c": 3
+},
+{
+"n": 198,
+"s": "Theo Piaget, sự phát triển nhận thức diễn ra qua mấy giai đoạn chính?",
+"o": [
+"5",
+"2",
+"4",
+"6"
+],
+"a": 2,
+"e": "Cảm giác – vận động, tiền thao tác, thao tác cụ thể, thao tác hình thức.",
+"c": 3
+},
+{
+"n": 199,
+"s": "Giai đoạn nào trong lý thuyết của Piaget liên quan đến tư duy trừu tượng?",
+"o": [
+"Thao tác hình thức",
+"Cảm giác – vận động",
+"Tiền thao tác",
+"Thao tác cụ thể"
+],
+"a": 0,
+"e": "Từ khoảng 11 tuổi trở đi.",
+"c": 3
+},
+{
+"n": 200,
+"s": "Trẻ bắt đầu hiểu khái niệm bảo toàn (lượng nước không đổi khi đổ sang cốc khác hình) ở giai đoạn",
+"o": [
+"thao tác hình thức (từ 11 tuổi)",
+"cảm giác – vận động (0 – 2 tuổi)",
+"tiền thao tác (2 – 7 tuổi)",
+"thao tác cụ thể (7 – 11 tuổi)"
+],
+"a": 3,
+"e": "Có khả năng bảo toàn và đảo ngược trong tư duy.",
+"c": 3
+},
+{
+"n": 201,
+"s": "Tính \"duy kỷ\" (lấy mình làm trung tâm) là đặc trưng nổi bật của giai đoạn",
+"o": [
+"tiền thao tác",
+"cảm giác – vận động",
+"thao tác hình thức",
+"thao tác cụ thể"
+],
+"a": 0,
+"e": "Trẻ nghĩ mọi người nhìn thế giới giống mình.",
+"c": 3
+},
+{
+"n": 202,
+"s": "Trẻ biết đồ vật vẫn tồn tại khi không nhìn thấy (tính ổn định của đối tượng) ở giai đoạn",
+"o": [
+"cảm giác – vận động",
+"thao tác cụ thể",
+"thao tác hình thức",
+"tiền thao tác"
+],
+"a": 0,
+"e": "0 – 2 tuổi.",
+"c": 3
+},
+{
+"n": 203,
+"s": "Theo Piaget, đồng hóa là",
+"o": [
+"quên đi thông tin cũ",
+"thay đổi cấu trúc cũ để tạo cấu trúc mới",
+"đưa thông tin mới vào sơ đồ đã có, không làm thay đổi cấu trúc mà chỉ mở rộng cái đã biết",
+"cân bằng giữa hai quá trình"
+],
+"a": 2,
+"e": "Đồng hóa là tăng trưởng, điều ứng là phát triển.",
+"c": 3
+},
+{
+"n": 204,
+"s": "Trẻ quen gọi mọi con vật bốn chân là \"con chó\", khi thấy con bò thì nhận ra khác biệt và tạo khái niệm mới \"con bò\". Đây là",
+"o": [
+"phản xạ có điều kiện",
+"điều ứng",
+"đồng hóa",
+"ức chế phân biệt"
+],
+"a": 1,
+"e": "Điều ứng: biến đổi cấu trúc đã có, tạo cấu trúc mới.",
+"c": 3
+},
+{
+"n": 205,
+"s": "Theo Piaget, yếu tố nào KHÔNG thuộc các yếu tố chi phối sự phát triển nhận thức?",
+"o": [
+"Luyện tập và kinh nghiệm",
+"Sự trưởng thành của cơ thể, hệ thần kinh",
+"Tương tác và chuyển giao xã hội",
+"Sự may mắn ngẫu nhiên"
+],
+"a": 3,
+"e": "Yếu tố thứ tư là tính chủ thể và sự phối hợp hành động (cân bằng).",
+"c": 3
+},
+{
+"n": 206,
+"s": "Theo mô hình đa kho của Atkinson và Shiffrin (1968), bộ nhớ gồm",
+"o": [
+"trí nhớ hình ảnh, âm thanh, vận động",
+"bộ nhớ làm việc, bộ nhớ thủ tục, bộ nhớ ngữ nghĩa",
+"bộ nhớ giác quan, bộ nhớ ngắn hạn, bộ nhớ dài hạn",
+"mã hóa, lưu trữ, truy xuất"
+],
+"a": 2,
+"e": "Dài hạn mã hóa chủ yếu theo ngữ nghĩa.",
+"c": 3
+},
+{
+"n": 207,
+"s": "Theo lý thuyết tải nhận thức, tài liệu học lộn xộn, thiếu tổ chức làm tăng",
+"o": [
+"tải nhận thức nội tại",
+"tải nhận thức thích hợp",
+"tải nhận thức ngoại lai",
+"dung lượng bộ nhớ dài hạn"
+],
+"a": 2,
+"e": "Tải nội tại là độ phức tạp vốn có của nội dung.",
+"c": 3
+},
+{
+"n": 208,
+"s": "Mối quan hệ giữa nhận thức và sự thích nghi là",
+"o": [
+"nhận thức giúp con người (sinh vật) thích nghi với môi trường sống và những thay đổi trong đó",
+"thích nghi là quá trình tự nhiên không cần nhận thức",
+"hai khái niệm không liên quan",
+"nhận thức không ảnh hưởng đến thích nghi"
+],
+"a": 0,
+"e": "Nhận thức được coi là công cụ thích nghi.",
+"c": 3
+},
+{
+"n": 209,
+"s": "Sự tiến hóa của nhận thức có đặc điểm",
+"o": [
+"nhận thức không thay đổi theo thời gian",
+"nhận thức thay đổi và phát triển cùng sự phát triển của não bộ, xã hội và môi trường",
+"nhận thức chỉ phát triển ở tuổi trưởng thành",
+"nhận thức là yếu tố cố định"
+],
+"a": 1,
+"e": "Não người phát triển nhất ở vỏ não trước trán.",
+"c": 3
+},
+{
+"n": 210,
+"s": "Vai trò của nhận thức xã hội trong tiến hóa của sinh vật là",
+"o": [
+"chỉ có ở con người",
+"không quan trọng đối với tiến hóa",
+"chỉ giới hạn trong phản ứng bản năng",
+"giúp sinh vật hiểu, dự đoán hành vi của đồng loại và thích ứng với các mối quan hệ trong cộng đồng"
+],
+"a": 3,
+"e": "Có ở cả linh trưởng, cá heo (tiến hóa đồng quy).",
+"c": 3
+},
+{
+"n": 211,
+"s": "Mối quan hệ giữa học tập và trí nhớ là",
+"o": [
+"học tập chỉ xảy ra khi trí nhớ đầy đủ",
+"trí nhớ không cần thiết trong học tập",
+"trí nhớ không ảnh hưởng đến học tập",
+"học tập giúp củng cố trí nhớ, trí nhớ giúp lưu trữ kiến thức học được"
+],
+"a": 3,
+"e": "Cả hai tiến hóa để giúp sinh vật thích ứng.",
+"c": 3
+},
+{
+"n": 212,
+"s": "Việc gắn mặt xã hội và văn hóa với sự phát triển nhận thức của con người bắt nguồn từ học thuyết của",
+"o": [
+"Lev Vygotsky",
+"B.F. Skinner",
+"I.P. Pavlov",
+"Jean Piaget"
+],
+"a": 0,
+"e": "Vygotsky: trẻ tiếp thu kiến thức từ bối cảnh xã hội.",
+"c": 3
+},
+{
+"n": 213,
+"s": "Theo Vygotsky, yếu tố đóng vai trò quan trọng trong sự phát triển nhận thức là",
+"o": [
+"học thuật cá nhân",
+"bối cảnh xã hội",
+"khả năng sáng tạo",
+"di truyền học"
+],
+"a": 1,
+"e": "Văn hóa ảnh hưởng qua ngôn ngữ, chuẩn mực, niềm tin, giá trị.",
+"c": 3
+},
+{
+"n": 214,
+"s": "Mối quan hệ giữa văn hóa và nhận thức là",
+"o": [
+"nhận thức không bị ảnh hưởng bởi văn hóa",
+"nhận thức phát triển độc lập với văn hóa",
+"văn hóa chỉ ảnh hưởng đến hành vi",
+"văn hóa ảnh hưởng đến cách thức và nội dung con người nhận thức thế giới"
+],
+"a": 3,
+"e": "Ảnh hưởng cách nhận thức, diễn giải, ghi nhớ, giải quyết vấn đề.",
+"c": 3
+},
+{
+"n": 215,
+"s": "Vai trò của ngôn ngữ trong nhận thức là",
+"o": [
+"chỉ giúp đàm thoại",
+"chỉ có trong giao tiếp xã hội",
+"công cụ để giao tiếp, ghi nhớ và phản ánh thế giới, giúp truyền tải thông tin và phát triển văn hóa",
+"không liên quan đến nhận thức"
+],
+"a": 2,
+"e": "Sự tiến hóa của ngôn ngữ là bước tiến lớn của tiến hóa nhận thức.",
+"c": 3
+},
+{
+"n": 216,
+"s": "Môi trường và tự nhiên ảnh hưởng đến sự phát triển nhận thức như thế nào?",
+"o": [
+"Nhận thức không liên quan đến môi trường",
+"Môi trường không có tác động đáng kể",
+"Chỉ yếu tố tự nhiên quyết định nhận thức",
+"Là nguồn gốc tri thức; con người tương tác, thích nghi và cải tạo tự nhiên nên nhận thức phát triển"
+],
+"a": 3,
+"e": "Ba ý: nguồn gốc tri thức; tương tác và thích nghi; phản ánh và cải tạo.",
+"c": 3
+},
+{
+"n": 217,
+"s": "Theo giáo trình, yếu tố giữ vai trò chủ đạo trong phát triển con người là",
+"o": [
+"giáo dục",
+"tuổi tác",
+"di truyền",
+"môi trường tự nhiên"
+],
+"a": 0,
+"e": "Giáo dục nhà trường (trải nghiệm, STEAM) phát triển tư duy.",
+"c": 3
+},
+{
+"n": 218,
+"s": "Liệu pháp nhận thức hành vi (CBT) được dùng để",
+"o": [
+"thay đổi suy nghĩ và hành vi tiêu cực, điều trị trầm cảm, lo âu",
+"chữa mù màu",
+"tăng tốc độ dẫn truyền thần kinh",
+"phục hồi tủy sống"
+],
+"a": 0,
+"e": "Ứng dụng của nhận thức trong y tế.",
+"c": 3
+},
+{
+"n": 219,
+"s": "Nhận thức lệch lạc là",
+"o": [
+"sự sai lệch trong cách nhận thức sự vật, hiện tượng do các yếu tố chủ quan",
+"quá trình nhận thức bình thường",
+"nhận thức không chịu tác động bên ngoài",
+"sự hiểu biết chính xác về thế giới"
+],
+"a": 0,
+"e": "Câu trong bộ câu hỏi có sẵn (không có trong giáo trình). Lệch lạc nhận thức làm hiểu sai, học sai.",
+"c": 3
+},
+{
+"n": 220,
+"s": "Định nghĩa \"khoa học máy tính là ngành nghiên cứu các hiện tượng liên quan đến máy tính\" là của",
+"o": [
+"Knuth (1968)",
+"Newell, Perlis và Simon (1967)",
+"Borko (1968)",
+"Wegner (1968)"
+],
+"a": 1,
+"e": "Knuth: quy trình thuật toán; Wegner: cấu trúc thông tin.",
+"c": 4
+},
+{
+"n": 221,
+"s": "Khoa học máy tính được xây dựng trên ba nền tảng chính là",
+"o": [
+"lý thuyết, công nghệ và ứng dụng",
+"toán học, vật lý, hóa học",
+"thuật toán, dữ liệu, người dùng",
+"phần cứng, phần mềm, mạng"
+],
+"a": 0,
+"e": "Theo giáo trình chương 4.",
+"c": 4
+},
+{
+"n": 222,
+"s": "Khái niệm nhận thức trong khoa học máy tính là",
+"o": [
+"quá trình máy tính hoặc hệ thống thông minh xử lý thông tin, học từ dữ liệu, mô phỏng hành vi và quá trình nhận thức của con người",
+"quá trình thu thập thông tin không phân tích",
+"quá trình xử lý dữ liệu thô không cần ngữ nghĩa",
+"quá trình chỉ dùng thuật toán giải toán"
+],
+"a": 0,
+"e": "Gắn với AI và học máy.",
+"c": 4
+},
+{
+"n": 223,
+"s": "Các khía cạnh chính của nhận thức trong khoa học máy tính bao gồm",
+"o": [
+"học thuộc lòng và ghi nhớ máy móc",
+"cơ học lượng tử và sinh học",
+"phân tích dữ liệu lớn mà không mô hình hóa",
+"xử lý ngôn ngữ tự nhiên, học máy, nhận diện mẫu (nhận diện và xử lý thông tin), ra quyết định"
+],
+"a": 3,
+"e": "Còn có mô hình nhận thức.",
+"c": 4
+},
+{
+"n": 224,
+"s": "Học máy (machine learning) là",
+"o": [
+"việc lưu trữ dữ liệu trên đám mây",
+"khả năng máy tính học và cải thiện hiệu suất từ dữ liệu mà không cần lập trình rõ ràng cho mọi tình huống",
+"việc lập trình sẵn mọi tình huống cho máy",
+"việc thiết kế phần cứng máy tính"
+],
+"a": 1,
+"e": "Phân tích mẫu dữ liệu để dự đoán, quyết định.",
+"c": 4
+},
+{
+"n": 225,
+"s": "Mối quan hệ của khoa học máy tính với khoa học nhận thức là",
+"o": [
+"khoa học máy tính thay thế hoàn toàn khoa học nhận thức",
+"hai ngành không liên quan",
+"khoa học nhận thức chỉ nghiên cứu vật lý",
+"khoa học máy tính giúp mô phỏng và nghiên cứu quá trình nhận thức; hiểu biết về nhận thức giúp cải thiện AI"
+],
+"a": 3,
+"e": "Quan hệ hai chiều.",
+"c": 4
+},
+{
+"n": 226,
+"s": "Logic học là",
+"o": [
+"khoa học nghiên cứu về những quy luật và hình thức của tư duy",
+"khoa học nghiên cứu cấu trúc não bộ",
+"khoa học về thông tin",
+"khoa học nghiên cứu ngôn ngữ tự nhiên"
+],
+"a": 0,
+"e": "Giúp phân biệt lập luận hợp lý và không hợp lý.",
+"c": 4
+},
+{
+"n": 227,
+"s": "Mối quan hệ giữa logic học và khoa học nhận thức là",
+"o": [
+"Cả hai ý: logic học cung cấp công cụ nghiên cứu cách con người suy luận và ra quyết định; logic học là một phần của khoa học nhận thức",
+"Khoa học nhận thức thay thế logic học",
+"Logic học không liên quan đến khoa học nhận thức",
+"Logic học chỉ nghiên cứu máy tính"
+],
+"a": 0,
+"e": "Đáp án \"Cả A và C\" trong bộ câu hỏi có sẵn.",
+"c": 4
+},
+{
+"n": 228,
+"s": "Logic nghiên cứu mối liên hệ giữa các sự vật trong thế giới thực gọi là",
+"o": [
+"logic chủ quan",
+"logic khách quan",
+"logic hình thức",
+"logic mờ"
+],
+"a": 1,
+"e": "Logic chủ quan xem xét quy luật của tư tưởng, cách tư duy.",
+"c": 4
+},
+{
+"n": 229,
+"s": "Trong khoa học nhận thức, logic hình thức có vai trò",
+"o": [
+"tiếp nhận kích thích bằng giác quan",
+"điều khiển phản xạ",
+"lưu trữ trí nhớ dài hạn",
+"cung cấp các quy luật cần thiết để suy luận trong giai đoạn tư duy trừu tượng"
+],
+"a": 3,
+"e": "Giúp phân tích và đạt tới chân lý.",
+"c": 4
+},
+{
+"n": 230,
+"s": "Trí tuệ nhân tạo (AI) là",
+"o": [
+"phương pháp nghiên cứu sinh học",
+"hệ thống thay thế hoàn toàn con người trong mọi việc",
+"lĩnh vực của khoa học máy tính phát triển hệ thống có khả năng tương tự trí thông minh con người như học hỏi, giải quyết vấn đề",
+"phần mềm đơn giản giải bài toán cơ bản"
+],
+"a": 2,
+"e": "Bộ câu hỏi có sẵn: hệ thống làm được những nhiệm vụ trước đây cần con người.",
+"c": 4
+},
+{
+"n": 231,
+"s": "Trí tuệ nhân tạo tập trung vào",
+"o": [
+"tăng khả năng lưu trữ dữ liệu",
+"phát triển các hệ thống mô phỏng trí thông minh của con người",
+"xây dựng mạng xã hội",
+"cải thiện giao diện người dùng"
+],
+"a": 1,
+"e": "Mô phỏng học tập, lý luận, giải quyết vấn đề.",
+"c": 4
+},
+{
+"n": 232,
+"s": "Đặc trưng của dữ liệu lớn (big data) trong AI là",
+"o": [
+"quy mô rất lớn và phức tạp, khó xử lý bằng phương pháp truyền thống",
+"không cần lưu trữ lâu dài",
+"kích thước nhỏ, dễ phân tích",
+"chỉ gồm các giá trị đơn giản"
+],
+"a": 0,
+"e": "Theo bộ câu hỏi có sẵn.",
+"c": 4
+},
+{
+"n": 233,
+"s": "ChatGPT là ứng dụng của trí tuệ nhân tạo trong lĩnh vực",
+"o": [
+"phân tích dữ liệu thống kê",
+"giải toán phức tạp",
+"xử lý ngôn ngữ tự nhiên và tạo phản hồi tự động",
+"nhận diện hình ảnh và video"
+],
+"a": 2,
+"e": "Một mô hình ngôn ngữ.",
+"c": 4
+},
+{
+"n": 234,
+"s": "Giải Turing năm 2018 được trao cho Geoffrey Hinton, Yann LeCun và Yoshua Bengio nhờ nghiên cứu về",
+"o": [
+"lý thuyết thông tin",
+"máy tính lượng tử",
+"hệ thống chuyên gia y tế",
+"mạng lưới thần kinh (mạng neuron nhân tạo)"
+],
+"a": 3,
+"e": "Phần mềm học máy mô phỏng cách bộ não hoạt động.",
+"c": 4
+},
+{
+"n": 235,
+"s": "Khoa học thông tin là ngành nghiên cứu",
+"o": [
+"phát triển phần cứng máy tính",
+"cấu trúc của neuron",
+"các hiện tượng tự nhiên",
+"đặc tính, hành vi của thông tin, các lực chi phối luồng thông tin và phương tiện xử lý thông tin để sử dụng tối ưu"
+],
+"a": 3,
+"e": "Định nghĩa của Borko (1968): thu thập, tổ chức, lưu trữ, truy xuất, truyền tải.",
+"c": 4
+},
+{
+"n": 236,
+"s": "Theo Phakiti (2003), hai phương diện của siêu nhận thức là",
+"o": [
+"chiến lược lên kế hoạch và chiến lược giám sát",
+"cảm tính và lý tính",
+"hưng phấn và ức chế",
+"đồng hóa và điều ứng"
+],
+"a": 0,
+"e": "Lên kế hoạch: xác định nguồn, các bước, thời gian; giám sát: kiểm tra tiến độ, đánh giá.",
+"c": 4
+},
+{
+"n": 237,
+"s": "Công thức S → R (kích thích → phản ứng) là quan điểm của",
+"o": [
+"L.X. Vygotsky",
+"J. Piaget",
+"J. Watson (tâm lý học hành vi cổ điển)",
+"A. Maslow"
+],
+"a": 2,
+"e": "Dựa trên cơ chế phản xạ có điều kiện của Pavlov.",
+"c": 5
+},
+{
+"n": 238,
+"s": "Theo B.F. Skinner, hành vi tạo tác được hình thành chủ yếu qua",
+"o": [
+"di truyền",
+"thử và sai, với vai trò quyết định của củng cố",
+"đồng hóa và điều ứng",
+"quan sát và bắt chước người khác"
+],
+"a": 1,
+"e": "\"Kiểm soát được củng cố thì kiểm soát được hành vi.\"",
+"c": 5
+},
+{
+"n": 239,
+"s": "Học tập bằng cách quan sát và bắt chước hành vi của người làm mẫu là quan điểm của",
+"o": [
+"J. Watson",
+"B.F. Skinner",
+"A. Bandura",
+"C. Rogers"
+],
+"a": 2,
+"e": "Ba hình thức củng cố: trực tiếp, gián tiếp, tự củng cố.",
+"c": 5
+},
+{
+"n": 240,
+"s": "Các quy luật tri giác hình – nền, khép kín, tương đồng, kề gần là của trường phái",
+"o": [
+"tâm lý học hành vi",
+"tâm lý học hoạt động",
+"tâm lý học Gestalt",
+"tâm lý học nhân văn"
+],
+"a": 2,
+"e": "Wertheimer, Koffka, Köhler.",
+"c": 5
+},
+{
+"n": 241,
+"s": "\"Vùng phát triển gần nhất\" là khái niệm của",
+"o": [
+"L.X. Vygotsky",
+"A. Maslow",
+"J. Piaget",
+"A.N. Leontiev"
+],
+"a": 0,
+"e": "Vùng mà trẻ đạt được dưới sự hướng dẫn của người lớn.",
+"c": 5
+},
+{
+"n": 242,
+"s": "Thuyết nhu cầu chia nhu cầu con người thành nhu cầu cơ bản và nhu cầu bậc cao là của",
+"o": [
+"B.F. Skinner",
+"A. Maslow",
+"C. Rogers",
+"A. Bandura"
+],
+"a": 1,
+"e": "Tâm lý học nhân văn.",
+"c": 5
+}
+],
+"exams": [
+[
+37,
+224,
+160,
+212,
+101,
+78,
+64,
+236,
+218,
+30,
+126,
+183,
+138,
+144,
+150,
+67,
+190,
+12,
+165,
+41,
+49,
+29,
+211,
+48,
+228,
+119,
+96,
+46,
+195,
+47,
+14,
+154,
+20,
+81,
+16,
+140,
+51,
+106,
+24,
+122,
+186,
+173,
+110,
+213,
+240,
+223,
+219,
+157,
+185,
+84
+],
+[
+225,
+18,
+167,
+163,
+88,
+136,
+193,
+97,
+13,
+43,
+32,
+59,
+145,
+11,
+31,
+197,
+209,
+241,
+147,
+172,
+70,
+40,
+62,
+111,
+180,
+7,
+6,
+214,
+71,
+148,
+221,
+107,
+227,
+83,
+229,
+134,
+146,
+44,
+103,
+77,
+135,
+202,
+189,
+63,
+15,
+181,
+137,
+156,
+21,
+178
+]
+],
+"th": [
+{
+"t": "Chương 1. Giới thiệu chung về khoa học nhận thức",
+"b": [
+{
+"k": "h",
+"h": "1.1. Khái niệm (*)",
+"s": 2
+},
+{
+"k": "li",
+"h": "<b>Khoa học nhận thức (cognitive science)</b> là <b>nghiên cứu liên ngành về tâm trí và trí thông minh</b>, bao gồm <b>triết học, tâm lý học, trí tuệ nhân tạo, khoa học thần kinh, ngôn ngữ học và nhân chủng học</b> (Thagard, 1996)."
+},
+{
+"k": "li",
+"h": "Lĩnh vực nghiên cứu: các quá trình tâm lý và nhận thức của con người như nhận thức, tư duy, học hỏi, trí nhớ, cảm xúc, ngôn ngữ, ra quyết định; cách con người và các hệ thống thông minh khác <b>xử lý thông tin</b>."
+},
+{
+"k": "li",
+"h": "<b>Tính chất:</b> liên ngành, đa ngành (không phải đơn ngành)."
+},
+{
+"k": "h",
+"h": "1.2. Mục tiêu (*)",
+"s": 2
+},
+{
+"k": "p",
+"h": "Khám phá cách thức <b>bộ não và hệ thần kinh làm việc cùng nhau để tạo ra nhận thức và hành vi</b>, đồng thời phát triển các mô hình lý thuyết và công nghệ nhằm hiểu sâu hơn về trí thông minh nhân tạo và nhận thức con người. Ứng dụng trong giáo dục, y tế, công nghệ."
+},
+{
+"k": "h",
+"h": "1.3. Các lĩnh vực liên quan (*)",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Ngành</b>",
+"<b>Đóng góp cho KHNT</b>",
+"<b>Lĩnh vực trọng tâm</b>"
+],
+[
+"Triết học",
+"Câu hỏi nền tảng về bản chất của tri thức, tâm trí, ý thức",
+"Nhận thức lý thuyết, ý thức, bản ngã, nhị nguyên tâm trí – cơ thể"
+],
+[
+"Tâm lý học",
+"Lý thuyết, phương pháp nghiên cứu hành vi, cảm xúc, nhận thức; tâm lý học thực nghiệm",
+"Trí nhớ, chú ý, học tập, ra quyết định"
+],
+[
+"Nhân học (văn hóa)",
+"Nghiên cứu tín ngưỡng, phong tục, tập quán xã hội",
+"Tương tác giữa văn hóa và nhận thức"
+],
+[
+"Ngôn ngữ học",
+"Cấu trúc, ý nghĩa, quá trình sử dụng ngôn ngữ",
+"Xử lý ngôn ngữ tự nhiên, học ngôn ngữ, ngôn ngữ học nhận thức"
+],
+[
+"Khoa học máy tính",
+"Cung cấp <b>mô hình và công cụ để mô phỏng</b> các quá trình nhận thức; KHNT dùng mô hình AI và học máy",
+"Trí tuệ nhân tạo, học máy, mô phỏng nhận thức, xử lý thông tin"
+],
+[
+"Khoa học thần kinh",
+"Nghiên cứu cấu trúc và chức năng của não bộ",
+"Hình ảnh hoạt động não, các vùng não liên quan đến nhận thức, công nghệ thần kinh"
+]
+]
+},
+{
+"k": "h",
+"h": "1.4. Ứng dụng",
+"s": 2
+},
+{
+"k": "li",
+"h": "<b>AI:</b> mô phỏng nhận thức, học máy (dựa trên nguyên lý con người học), xử lý ngôn ngữ tự nhiên (NLP)."
+},
+{
+"k": "li",
+"h": "<b>UI/UX:</b> trải nghiệm người dùng, thiết kế trực quan (nguyên lý nhận thức thị giác), tối ưu hóa quy trình, giảm lỗi người dùng."
+},
+{
+"k": "li",
+"h": "<b>Giáo dục:</b> phương pháp giảng dạy, cá nhân hóa học tập, công nghệ giáo dục."
+},
+{
+"k": "h",
+"h": "1.5. Lịch sử hình thành và phát triển",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Giai đoạn</b>",
+"<b>Nhân vật / sự kiện</b>",
+"<b>Cần nhớ</b>"
+],
+[
+"Cổ đại, Trung cổ",
+"Hy Lạp cổ đại; Thomas Aquinas",
+"Phân biệt thế giới vật lý và thế giới ý tưởng; quan hệ linh hồn – cơ thể"
+],
+[
+"Khai sáng, Cách mạng khoa học",
+"René Descartes",
+"Nhị nguyên tâm trí – cơ thể; \"Cogito, ergo sum\" (Tôi tư duy, vậy tôi tồn tại)"
+],
+[
+"",
+"John Locke, David Hume",
+"Tri thức đến từ kinh nghiệm và cảm giác; Locke: \"tabula rasa\" (tấm bảng trắng)"
+],
+[
+"Thế kỷ 19 – đầu 20",
+"Wilhelm Wundt",
+"Lập <b>phòng thí nghiệm tâm lý học đầu tiên (1879)</b>, khởi đầu tâm lý học thực nghiệm"
+],
+[
+"",
+"William James",
+"Khởi xướng phong trào tâm lý học thực nghiệm; khái niệm <b>\"dòng ý thức\"</b>"
+],
+[
+"",
+"Sigmund Freud",
+"Lý thuyết <b>tiềm thức, vô thức</b>"
+],
+[
+"KHNT hiện đại (1950s)",
+"Claude Shannon",
+"<b>Lý thuyết thông tin</b> (1950s)"
+],
+[
+"",
+"Hội nghị Dartmouth (1956)",
+"Khởi đầu cho <b>trí tuệ nhân tạo</b> (John McCarthy đặt tên \"Artificial Intelligence\")"
+],
+[
+"",
+"Noam Chomsky",
+"Phê phán chủ nghĩa hành vi; khả năng ngôn ngữ là <b>bẩm sinh</b>"
+],
+[
+"Sau 1960",
+"Tâm lý học nhận thức, Neuroscience",
+"Trí nhớ, chú ý, giải quyết vấn đề; nối nghiên cứu thần kinh và nhận thức"
+],
+[
+"Thế kỷ 21",
+"AI, KHNT xã hội, công nghệ thần kinh",
+"Học máy; nhận thức trong bối cảnh xã hội"
+]
+]
+},
+{
+"k": "note",
+"h": "<b>Dễ nhầm:</b> Wundt = phòng thí nghiệm đầu tiên 1879 (khởi đầu tâm lý học thực nghiệm). James = \"dòng ý thức\". Nếu đề hỏi \"ai khởi đầu tâm lý học thực nghiệm\" mà chỉ có Wundt trong các phương án thì chọn Wundt (bộ 100 câu chọn Wundt)."
+},
+{
+"k": "h",
+"h": "1.6. Phương pháp nghiên cứu",
+"s": 2
+},
+{
+"k": "p",
+"h": "<b>a) Phương pháp thực nghiệm:</b> chủ động gây ra hiện tượng nghiên cứu trong <b>điều kiện khống chế</b>, có thể lặp lại nhiều lần, tách bạch và biến thiên từng nhân tố, đo đạc sự biến đổi. Giúp: biết yếu tố ảnh hưởng đến nhận thức, xác định nguyên nhân, tích lũy tài liệu định lượng. Các dạng: mô hình (Flavell), kinh nghiệm, thiết kế nghiên cứu (lập kế hoạch + thu thập dữ liệu), thiết kế thực nghiệm (nghiên cứu tình huống, phỏng vấn, bảng hỏi, quan sát người tham gia)."
+},
+{
+"k": "p",
+"h": "<b>Mô hình siêu nhận thức của J.H. Flavell:</b> gồm các yếu tố cá nhân, nhiệm vụ, chiến lược, kỹ năng theo dõi và điều chỉnh. Siêu nhận thức (\"tư duy về tư duy\") có <b>3 thành phần</b>: xác định mục tiêu, lập kế hoạch; theo dõi, điều chỉnh; tự đánh giá."
+},
+{
+"k": "p",
+"h": "<b>b) Phương pháp mô hình hóa:</b> lập mô hình những gì đã biết để tìm cái chưa biết. Mô hình vật chất (đồ vật) và mô hình lý thuyết (tư duy). <b>Hai chức năng</b> của mô hình: tái tạo sự vật; phản ánh bằng dự báo, suy luận. <b>Nguyên tắc:</b> đơn giản, hàm súc; tiết kiệm, bắt đầu nhỏ; phân đoạn; dùng ẩn dụ, so sánh; <b>tránh mê man dữ liệu</b>."
+},
+{
+"k": "li",
+"h": "<b>Mạng neuron:</b> 3 lớp (đầu vào, ẩn, đầu ra). Ứng dụng: nhận dạng hình ảnh, xử lý ngôn ngữ, mô hình hóa học tập."
+},
+{
+"k": "li",
+"h": "<b>Hệ thống chuyên gia:</b> mô phỏng suy luận của chuyên gia. Thành phần: chuyên gia con người, kỹ sư tri thức, cơ sở kiến thức, <b>công cụ suy luận (\"bộ não\" của hệ thống)</b>, người dùng. Ví dụ: chẩn đoán y khoa."
+},
+{
+"k": "li",
+"h": "<b>Mô phỏng máy tính:</b> mô hình ảo để thử giả thuyết (mô phỏng phát triển nhận thức, tình huống xã hội, bệnh Alzheimer, Parkinson)."
+},
+{
+"k": "p",
+"h": "<b>c) Định lượng và định tính:</b> định lượng gắn với <b>kiểm định lý thuyết, suy diễn</b>, lượng hóa, đo lường quan hệ giữa các biến. Định tính thăm dò, mô tả, giải thích; trả lời câu hỏi <b>\"Thế nào, Tại sao, Cái gì\"</b>."
+}
+]
+},
+{
+"t": "Chương 2. Cơ sở sinh lý – thần kinh của nhận thức",
+"b": [
+{
+"k": "h",
+"h": "2.1. Cấu tạo hệ thần kinh (*)",
+"s": 2
+},
+{
+"k": "li",
+"h": "<b>Hệ thần kinh trung ương = Não + Tủy sống.</b>"
+},
+{
+"k": "li2",
+"h": "Não gồm 3 phần: <b>bán cầu đại não, tiểu não, thân não</b> (hành não, não giữa, não trung gian theo giáo trình)."
+},
+{
+"k": "li2",
+"h": "Tủy sống gồm: chất xám, chất trắng, rễ thần kinh."
+},
+{
+"k": "li",
+"h": "<b>Hệ thần kinh ngoại biên</b> nối trung ương với cơ quan thụ cảm và cơ quan phản ứng: dây thần kinh não, dây thần kinh tủy, hạch thần kinh."
+},
+{
+"k": "li",
+"h": "<b>Chất xám:</b> thân tế bào neuron, sợi nhánh (dendrite), synapse (và tế bào đệm). Nằm ngoài cùng vỏ não. Chức năng: <b>xử lý thông tin</b> (tư duy, trí nhớ, nhận thức, điều khiển vận động)."
+},
+{
+"k": "li",
+"h": "<b>Chất trắng:</b> sợi trục (axon) có <b>bao myelin</b> (myelin giúp tăng tốc truyền tín hiệu). Nằm dưới chất xám. Chức năng: <b>\"đường cao tốc\" truyền thông tin</b> giữa các vùng."
+},
+{
+"k": "h",
+"h": "2.2. Neuron và synapse (*)",
+"s": 2
+},
+{
+"k": "li",
+"h": "<b>Cấu tạo neuron:</b> thân tế bào (soma, chứa nhân), sợi nhánh (dendrite, ngắn, <b>nhận tín hiệu</b>), sợi trục (axon, dài, duy nhất, dẫn tín hiệu đi xa)."
+},
+{
+"k": "li",
+"h": "<b>Phân loại theo cấu trúc:</b> đơn cực (1 nhánh rồi chia đôi), hai cực (1 dendrite + 1 axon), đa cực (1 axon + nhiều dendrite)."
+},
+{
+"k": "li",
+"h": "<b>Phân loại theo kích thước và tốc độ dẫn truyền:</b> có myelin (nhanh), không myelin (chậm)."
+},
+{
+"k": "li",
+"h": "<b>Synapse:</b> diện tiếp xúc giữa tế bào thần kinh với tế bào thần kinh hoặc với tế bào khác (cơ, tuyến). <b>3 kiểu:</b> thần kinh – thần kinh, thần kinh – cơ, thần kinh – tuyến."
+},
+{
+"k": "li2",
+"h": "<b>Synapse hóa học:</b> thông tin truyền qua khe synapse nhờ <b>chất trung gian hóa học</b> chứa trong bóng synapse."
+},
+{
+"k": "li2",
+"h": "<b>Synapse điện:</b> truyền nhanh, trực tiếp, không dùng chất truyền dẫn."
+},
+{
+"k": "note",
+"h": "<b>Dễ nhầm:</b> câu \"Neuron được phân loại dựa trên…\": bộ 100 câu chọn <b>\"cấu trúc và kích thước\"</b>, khớp với giáo trình (phân loại theo cấu trúc; theo kích thước và tốc độ dẫn truyền). Bộ câu hỏi thứ hai lại ghi \"hình dạng và chức năng\". Nếu gặp, ưu tiên phương án có chữ <b>cấu trúc</b> và <b>kích thước</b>."
+},
+{
+"k": "h",
+"h": "2.3. Chức năng các vùng não (*)",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Vùng</b>",
+"<b>Chức năng</b>"
+],
+[
+"Vỏ não",
+"Chức năng nhận thức cao cấp: suy nghĩ, ngôn ngữ, giải quyết vấn đề, ra quyết định"
+],
+[
+"Thùy trán",
+"Suy nghĩ, lập kế hoạch, ra quyết định, kiểm soát động tác, biểu đạt cảm xúc"
+],
+[
+"Thùy đỉnh",
+"Cảm giác chạm, áp lực, nhiệt độ, đau; định hướng không gian, phối hợp vận động"
+],
+[
+"Thùy thái dương",
+"Âm thanh, ngôn ngữ, lưu trữ trí nhớ dài hạn"
+],
+[
+"Thùy chẩm",
+"Thị giác (hình ảnh, màu sắc)"
+],
+[
+"Tiểu não",
+"Thăng bằng, phối hợp và điều chỉnh vận động, duy trì tư thế; vận động khéo léo"
+],
+[
+"Đồi thị (não trung gian)",
+"Trạm chuyển tiếp thông tin cảm giác lên vỏ não (<b>trừ khứu giác</b>)"
+],
+[
+"Vùng dưới đồi (não trung gian)",
+"Thân nhiệt, đói, khát, giấc ngủ, cảm xúc; điều khiển nội tiết qua tuyến yên; hành vi thúc đẩy (tìm thức ăn, bạn tình, chạy trốn)"
+],
+[
+"Thân não (trung não, cầu não, hành tủy)",
+"Chức năng tự động: nhịp tim, hô hấp, huyết áp, tiêu hóa"
+],
+[
+"Hành tủy",
+"<b>Duy trì sự sống: nhịp tim, hơi thở</b>; sự tỉnh táo"
+],
+[
+"Cầu não",
+"Nơi thông tin từ nhiều dây thần kinh sọ đi vào"
+],
+[
+"Não giữa",
+"Định hướng theo kích thích: <b>đồi dưới – thính giác, đồi trên – thị giác</b>"
+],
+[
+"Hạch nền / Hệ limbic",
+"Hạch nền: kiểm soát chuyển động. Limbic: cảm xúc, trí nhớ"
+],
+[
+"Vỏ não cảm giác sơ cấp",
+"Nơi <b>đầu tiên</b> trong TKTW tiếp nhận thông tin của một phương thức cảm giác"
+],
+[
+"Vỏ não vận động sơ cấp",
+"Kiểm soát <b>vận động tinh</b> của các cơ"
+]
+]
+},
+{
+"k": "h",
+"h": "2.4. Tủy sống và đường truyền tín hiệu (*)",
+"s": 2
+},
+{
+"k": "li",
+"h": "<b>Chức năng tủy sống:</b> truyền dẫn tín hiệu (não ↔ cơ thể), điều khiển phản xạ nhanh, điều phối vận động và cảm giác, điều khiển chức năng tự động (qua giao cảm, đối giao cảm), hỗ trợ phục hồi."
+},
+{
+"k": "li",
+"h": "<b>Chạm vào vật nóng:</b> thụ thể ở da phát hiện nhiệt → truyền tới <b>tủy sống</b> → tủy sống ra lệnh rút tay ngay (không chờ não) → <b>đồng thời</b> tín hiệu lên não để nhận biết cảm giác đau, rút kinh nghiệm."
+},
+{
+"k": "li",
+"h": "<b>Thứ tự chung:</b> Giác quan (thụ thể) → neuron cảm giác → tủy sống → não (xử lý) → tủy sống → cơ/tuyến."
+},
+{
+"k": "li",
+"h": "<b>Xử lý thông tin qua 3 giai đoạn:</b> (1) tiếp nhận, truyền tín hiệu cảm giác → (2) xử lý tại trung khu thần kinh → (3) thực hiện phản ứng (đầu ra vận động đến tế bào hiệu ứng là tế bào cơ hoặc tế bào tuyến)."
+},
+{
+"k": "li",
+"h": "Phần lớn thông tin cảm giác đi vào não <b>qua đồi thị</b> tới vùng cảm giác sơ cấp, rồi tới vùng liên hợp."
+},
+{
+"k": "t",
+"r": [
+[
+"",
+"<b>Hệ thần kinh tự động</b>",
+"<b>Hệ thần kinh vận động</b>"
+],
+[
+"Chức năng",
+"Hoạt động không tự chủ (tim, hô hấp, tiêu hóa)",
+"Hoạt động có ý thức (cơ xương)"
+],
+[
+"Thành phần",
+"Giao cảm và đối giao cảm",
+"Neuron vận động tới cơ xương"
+],
+[
+"Mục tiêu",
+"Cơ trơn, cơ tim, các tuyến",
+"Cơ xương"
+]
+]
+},
+{
+"k": "h",
+"h": "2.5. Cơ quan phân tích và giác quan (*)",
+"s": 2
+},
+{
+"k": "p",
+"h": "<b>Cơ quan phân tích gồm 3 bộ phận:</b> (1) bộ phận nhận cảm, (2) bộ phận dẫn truyền (dây thần kinh hướng tâm), (3) bộ phận trung ương (trên vỏ não). Cơ quan nhận cảm + bộ phận dẫn truyền = giác quan."
+},
+{
+"k": "li",
+"h": "Thị giác, thính giác: bộ phận nhận cảm có cấu tạo riêng biệt. Vị giác, khứu giác: nằm trong lớp niêm mạc. Xúc giác: rải rác trên bề mặt cơ thể."
+},
+{
+"k": "li",
+"h": "<b>Thị giác:</b> bộ phận nhận cảm là <b>cầu mắt</b> (đường kính ~25 mm). <b>Tế bào nón</b>: ánh sáng mạnh, <b>nhìn ban ngày và màu sắc</b>; <b>tế bào que</b>: ánh sáng yếu, nhìn ban đêm. <b>Điểm vàng</b>: tập trung tế bào nón (nhìn rõ nhất). <b>Điểm mù</b>: không có tế bào thụ cảm. 3 loại tế bào nón (theo giáo trình: tím, đỏ, lục). Dây thần kinh thị giác là <b>dây số II</b>; trung khu ở <b>thùy chẩm</b>. Ảnh trên võng mạc nhỏ hơn vật và ngược chiều. <b>Điều tiết</b> = thủy tinh thể thay đổi độ phồng."
+},
+{
+"k": "li",
+"h": "<b>Thính giác:</b> tai ngoài (vành tai hứng sóng âm, ống tai, màng nhĩ là ranh giới tai ngoài – tai giữa); tai giữa (búa, đe, bàn đạp; vòi Eustache cân bằng áp suất, trẻ sơ sinh dễ viêm tai giữa); <b>tai trong</b> gồm <b>tiền đình và ống bán khuyên</b> (thăng bằng, chuyển động) và <b>ốc tai</b> (âm thanh). Chức năng: thu nhận âm thanh, tiếp thu kinh nghiệm qua ngôn ngữ, âm nhạc, <b>giữ thăng bằng</b>."
+},
+{
+"k": "li",
+"h": "<b>Vị giác:</b> vi thể vị giác trên lưỡi, hầu, vòm miệng; 4 vị chua, đắng, mặn, ngọt."
+},
+{
+"k": "li",
+"h": "<b>Xúc giác:</b> đầu mút dây thần kinh ở da, niêm mạc (nhiều ở môi, lưỡi, ngón tay); 3 loại thụ cảm: tiếp xúc, nhiệt độ, đau."
+},
+{
+"k": "li",
+"h": "<b>Khứu giác:</b> tế bào thần kinh khứu giác trong <b>màng nhầy khoang mũi</b>, nhận kích thích bằng hơi."
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Loại thụ thể</b>",
+"<b>Phát hiện</b>"
+],
+[
+"Cơ học",
+"Áp lực, xúc giác, căng dãn, chuyển động, <b>âm thanh</b>"
+],
+[
+"Hóa học",
+"Nồng độ chất hòa tan, các phân tử khác nhau"
+],
+[
+"Điện từ",
+"<b>Ánh sáng</b>, dòng điện, từ trường"
+],
+[
+"Nhiệt",
+"Nóng, lạnh"
+],
+[
+"Đau",
+"Áp lực cao, nhiệt cao, hóa chất gây tổn thương"
+]
+]
+},
+{
+"k": "li",
+"h": "<b>Kích thích</b> bên ngoài (đụng chạm, ánh sáng, âm thanh, mùi, vị) và bên trong (huyết áp, thân nhiệt, pH). Chuyển tín hiệu thành thay đổi điện thế màng = <b>chuyển đổi cảm giác</b>; thay đổi đó gọi là <b>điện thế thụ thể</b>."
+},
+{
+"k": "li",
+"h": "<b>Thuyết tích hợp cảm giác:</b> thông tin được xử lý trước tiên ở <b>vùng thụ thể chính</b> của từng phương thức, rồi tới vùng xử lý cao hơn và vùng liên kết. Cảm giác ở dưới, nhận thức ở trên (cấu trúc phân cấp, xử lý từ dưới lên)."
+},
+{
+"k": "h",
+"h": "2.6. Phản xạ (*)",
+"s": 2
+},
+{
+"k": "li",
+"h": "<b>Phản xạ</b> là hoạt động trả lời của các cơ quan đối với kích thích tác động vào thụ quan, <b>thực hiện thông qua hệ thần kinh trung ương</b>."
+},
+{
+"k": "li",
+"h": "<b>Cung phản xạ</b> là con đường hưng phấn đi qua khi thực hiện phản xạ. <b>5 khâu:</b> (1) tiếp nhận (cơ quan thụ cảm) → (2) dẫn vào (sợi hướng tâm) → (3) thần kinh trung ương → (4) dẫn ra (sợi li tâm) → (5) trả lời (cơ co hoặc tuyến tiết)."
+},
+{
+"k": "li",
+"h": "Khâu trung ương có 3 loại neuron: hướng tâm (cảm giác), trung gian, li tâm. Phản xạ gân bánh chè chỉ có <b>2 neuron</b>."
+},
+{
+"k": "li",
+"h": "Cung phản xạ phải <b>nguyên vẹn</b> (thí nghiệm trên ếch); đứt một khâu thì không có phản xạ."
+},
+{
+"k": "li",
+"h": "<b>Vòng phản xạ</b> = cung phản xạ + đường phản hồi thông tin về trung ương. Phức tạp, chậm hơn, chính xác hơn, xung đi <b>hai chiều</b> (cung phản xạ: nhanh, một chiều, thường 3 neuron)."
+},
+{
+"k": "h",
+"h": "2.7. Phản xạ có điều kiện (PXCĐK) (*)",
+"s": 2
+},
+{
+"k": "p",
+"h": "<b>I.P. Pavlov</b> (người Nga, sinh 1849), Nobel Sinh lý – Y khoa <b>1904</b>, thí nghiệm trên chó: Chuông + thức ăn → tiết nước bọt; lặp lại nhiều lần → chỉ chuông cũng tiết nước bọt."
+},
+{
+"k": "li",
+"h": "<b>Cơ chế:</b> hình thành <b>\"đường liên hệ thần kinh tạm thời\"</b> giữa hai điểm trên <b>vỏ não</b> (điểm đại diện PXKĐK và điểm phụ trách kích thích có điều kiện). Hưng phấn đi một chiều theo quy luật <b>\"điểm ưu thế\"</b> (điểm mạnh hút điểm yếu)."
+},
+{
+"k": "li",
+"h": "<b>3 giai đoạn thành lập:</b> trước lan tỏa → <b>lan tỏa</b> (kích thích gần giống cũng gây phản ứng, ví dụ máy gõ nhịp 80 hay 120 lần/phút thay vì 100) → <b>tập trung</b> (phản xạ chính xác, bắt đầu bền vững)."
+},
+{
+"k": "li",
+"h": "<b>Quan điểm khác:</b> Lorente de No (<b>\"bẫy hưng phấn\"</b>); thay đổi cấu trúc synapse (Eccles và McIntyre: cúc synapse phát triển, khe synapse hẹp lại); Badamkhan và Bogomolova (liên hệ nội bào trong neuron của <b>tổ chức lưới</b>); xu thế hiện nay: mức tế bào, phân tử (axit nucleic, protein mới)."
+},
+{
+"k": "h",
+"h": "5 điều kiện hình thành PXCĐK:",
+"s": 2
+},
+{
+"k": "n",
+"h": "1. Dựa trên một PXKĐK hoặc một PXCĐK đã được củng cố vững chắc."
+},
+{
+"k": "n",
+"h": "2. Kết hợp <b>nhiều lần</b> giữa kích thích có điều kiện và không điều kiện (kích thích càng mạnh, càng có ý nghĩa sinh lý thì số lần càng ít)."
+},
+{
+"k": "n",
+"h": "3. Kích thích có điều kiện phải <b>vô quan</b>: đủ mạnh nhưng <b>yếu hơn</b> kích thích không điều kiện."
+},
+{
+"k": "n",
+"h": "4. Kích thích có điều kiện tác động <b>trước hoặc đồng thời</b> với kích thích không điều kiện (cho ăn rồi mới bật đèn thì không thành lập được; nếu chưa bền thì rút khoảng cách còn 0,5 đến 1 giây)."
+},
+{
+"k": "n",
+"h": "5. <b>Vỏ não nguyên vẹn</b> về cấu tạo và sinh lý (buồn ngủ, mệt mỏi, thiếu oxy, hôn mê thì khó thành lập)."
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Phản xạ không điều kiện</b>",
+"<b>Phản xạ có điều kiện</b>"
+],
+[
+"Bẩm sinh, di truyền, đặc trưng cho loài",
+"Tự tạo trong đời sống, mang tính cá thể"
+],
+[
+"Rất bền vững",
+"Không bền vững, dễ mất nếu không củng cố"
+],
+[
+"Cần tác nhân kích thích thích ứng",
+"Hình thành với tác nhân kích thích bất kỳ"
+],
+[
+"Trung khu <b>dưới vỏ</b> (tủy sống, hành tủy, não giữa, não trung gian)",
+"Trung khu ở <b>vỏ não</b> (đại não)"
+],
+[
+"Báo hiệu trực tiếp",
+"Báo hiệu gián tiếp"
+],
+[
+"Ví dụ: bú, rụt tay khi chạm vật nóng, nheo mắt khi chói, tiết nước bọt khi thức ăn chạm lưỡi, hắt hơi",
+"Ví dụ: tiết nước bọt khi ngửi mùi món đã từng ăn, xếp hàng khi nghe chuông, dừng xe khi thấy đèn đỏ"
+]
+]
+},
+{
+"k": "li",
+"h": "<b>Trung khu PXKĐK:</b> tiết nước bọt, hắt hơi, nôn ở <b>hành tủy</b>; tiểu tiện, đại tiện ở <b>tủy sống</b>; định hướng ánh sáng, âm thanh ở <b>não giữa</b>."
+},
+{
+"k": "li",
+"h": "<b>Yếu tố ảnh hưởng độ bền PXCĐK:</b> tính chất của phản xạ; trạng thái sinh lý, tâm lý; loại hình thần kinh; giai đoạn phát triển (càng nhỏ tuổi càng kém bền). Bộ câu hỏi có sẵn chọn đáp án <b>\"tần suất kết hợp giữa kích thích có điều kiện và không điều kiện\"</b>."
+},
+{
+"k": "li",
+"h": "<b>Phân loại PXCĐK:</b> theo PXKĐK (ăn uống, tự vệ, định hướng); theo thụ quan (ngoài, trong: thụ quan trong khó thành lập hơn); theo tính chất kích thích: dưới ngưỡng (người mù tránh chướng ngại), dấu vết (chờ hết nhạc dạo mới múa), thời gian (đến giờ ăn tiết nước bọt), dược lý (thấy thuốc là buồn nôn); PXCĐK cấp cao (cấp 1 dựa PXKĐK, cấp 2 dựa cấp 1…)."
+},
+{
+"k": "li",
+"h": "<b>Ứng dụng:</b> y học (thuốc gây buồn nôn khi uống rượu để cai rượu), giáo dục (khen thưởng, sticker, đa dạng phương pháp), thể thao (bài tập phản xạ)."
+},
+{
+"k": "h",
+"h": "2.8. Ức chế phản xạ có điều kiện (*)",
+"s": 2
+},
+{
+"k": "p",
+"h": "<b>Ức chế</b> là quá trình thần kinh <b>đối lập với hưng phấn</b>, biểu hiện bằng làm mất hoặc giảm phản xạ. Pavlov chia 2 loại: ức chế ngoài và ức chế trong."
+},
+{
+"k": "t",
+"r": [
+[
+"",
+"<b>Ức chế ngoài</b>",
+"<b>Ức chế trong</b>"
+],
+[
+"Nguyên nhân",
+"Nằm <b>ngoài</b> cung phản xạ bị ức chế (thường là tác nhân mới lạ)",
+"Nằm <b>ngay trong</b> cung phản xạ bị ức chế"
+],
+[
+"Tính chất",
+"<b>Bẩm sinh</b>, ở mọi bộ phận của TKTW, không cần luyện tập",
+"<b>Tập nhiễm</b> (hình thành trong đời sống), đặc trưng cho vỏ não"
+],
+[
+"Khi nào xuất hiện",
+"Khi có tác nhân lạ hoặc kích thích quá mức",
+"Khi <b>điều kiện hình thành PXCĐK bị phá vỡ</b>"
+],
+[
+"Các dạng",
+"<b>Ngoại lai</b>: tác nhân mới lạ tác động cùng lúc (cơ sở của sự sao nhãng chú ý; \"lợi thế sân nhà\"). <b>Vượt hạn</b>: kích thích quá cường độ, thời gian, tần số (cơ sở của mệt mỏi; ăn quá bữa thì hết ngon miệng)",
+"<b>Tắt dần</b>: không được củng cố thì yếu dần, mất (quên phản xạ lỗi thời, tiết kiệm năng lượng). <b>Chậm (trì hoãn)</b>: kéo dài khoảng cách giữa kích thích CĐK và củng cố (cơ sở của kiên trì, bình tĩnh, kiềm chế; phản xạ đúng lúc, đúng chỗ). <b>Phân biệt</b>: mất phản xạ với kích thích gần giống (chỉ củng cố 100 lần/phút). <b>Có điều kiện</b>: kết hợp kích thích CĐK với một kích thích vô quan khác mà không củng cố (phối hợp chỉ vài giây; quá 10 giây thì thành tác nhân dương tính mới)"
+]
+]
+},
+{
+"k": "li",
+"h": "<b>Cộng ức chế</b>: ức chế này làm tăng ức chế khác. <b>Giải thoát (tan) ức chế</b>: ức chế này làm giảm, mất ức chế khác."
+},
+{
+"k": "li",
+"h": "Ức chế <b>không phải trạng thái nghỉ ngơi</b> của vỏ não mà là hoạt động tích cực, tinh vi."
+},
+{
+"k": "li",
+"h": "<b>Vai trò với điều chỉnh hành vi:</b> giúp phân biệt kích thích, loại bỏ kích thích không cần thiết, chỉ phản ứng với kích thích có lợi; thay đổi phản ứng cho phù hợp môi trường biến đổi, dễ thích nghi."
+},
+{
+"k": "note",
+"h": "<b>Dễ nhầm:</b> Ức chế <b>ngoài</b> là <b>bẩm sinh</b>; ức chế <b>trong</b> là <b>tập nhiễm</b>. \"Học sinh mất tập trung khi có người lạ vào lớp\" là ức chế ngoại lai (ức chế ngoài). \"Thói quen cũ không được nhắc lại nên mất dần\" là ức chế tắt dần (ức chế trong)."
+},
+{
+"k": "h",
+"h": "2.9. Bệnh về thần kinh và giác quan liên quan đến nhận thức (*)",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Bệnh</b>",
+"<b>Nguyên nhân / cơ chế</b>",
+"<b>Triệu chứng, điểm cần nhớ</b>"
+],
+[
+"Mất trí nhớ",
+"Mất khả năng nhớ lại một phần hoặc toàn bộ trải nghiệm quá khứ, hoặc không lưu được ký ức mới",
+"Sa sút trí tuệ, giảm ngôn ngữ. Trí nhớ có 3 giai đoạn: <b>mã hóa – lưu trữ – truy xuất</b>"
+],
+[
+"Mù màu",
+"Đột biến gen <b>CNGA3, CNGB3</b>, GNAT2, PDE6C, PDE6H; di truyền <b>lặn trên NST thường</b>; tế bào nón mất chức năng",
+"Toàn bộ: chỉ thấy đen, trắng, xám. Một phần: mù đỏ – xanh lá hoặc vàng – xanh lam. Khoảng 1/30.000"
+],
+[
+"Mất ngôn ngữ <b>Broca</b>",
+"Tổn thương vùng Broca (bán cầu trái); Paul Broca mô tả, bệnh nhân \"Tan\"",
+"Không lưu loát: <b>phát âm đơn lẻ, lẩm bẩm, từ đơn, thiếu ngữ pháp</b>; vẫn hát, đếm được; khó hiểu câu bị động"
+],
+[
+"Mất ngôn ngữ tạm thời (<b>Wernicke</b>)",
+"Tổn thương <b>vùng Wernicke</b>",
+"Nói <b>trôi chảy, đúng ngữ điệu, ngữ pháp nhưng vô nghĩa</b>; khó hiểu lời"
+],
+[
+"Mất ngôn ngữ dẫn truyền",
+"Tổn thương bó chất trắng nối Wernicke và Broca (Lichtheim)",
+"Rối loạn phát âm, lặp từ"
+],
+[
+"Thiếu kiểm soát nhận thức",
+"Tổn thương vỏ não (thùy trán)",
+"Khó ra quyết định, lập kế hoạch; thí nghiệm đi mua sắm của <b>Tim Shallice</b>"
+],
+[
+"Rối loạn phổ tự kỷ",
+"Chưa rõ; yếu tố tâm lý thần kinh (~50% có động kinh hoặc điện não bất thường), di truyền (nguy cơ gấp 15 – 30 lần; sinh đôi cùng trứng 36 – 91%), môi trường",
+"<b>3 mức độ</b>: cần hỗ trợ; cần hỗ trợ đáng kể; cần hỗ trợ rất đáng kể. Rối loạn xử lý cảm giác"
+],
+[
+"Parkinson",
+"<b>Thoái hóa neuron giải phóng dopamine</b>, nhân cơ bản hoạt động quá mức",
+"Run tay, mất thăng bằng, cơ cứng, dáng đi lê chân; hay gặp ở người già"
+],
+[
+"Alzheimer",
+"Tích tụ protein <b>amyloid β</b>; rối loạn phosphoryl hóa <b>protein TAU</b>",
+"Không hồi phục; <b>rối loạn trí nhớ, suy giảm nhận thức</b>, ngôn ngữ, tư duy"
+],
+[
+"Động kinh",
+"<b>Rối loạn hệ thần kinh trung ương</b>",
+"Co giật, hành vi bất thường, có lúc mất ý thức"
+],
+[
+"Viêm não",
+"<b>Virus</b> truyền từ côn trùng (ve, muỗi; viêm não Nhật Bản do muỗi Culex)",
+"Đau đầu, sốt, co giật, hôn mê; phòng bằng vaccine"
+],
+[
+"Tai biến mạch máu não",
+"Mất lưu thông máu đột ngột do <b>tắc mạch (cục máu đông) hoặc vỡ mạch</b>; nguy cơ: cao huyết áp, tim mạch, tiểu đường, thuốc lá, rượu bia, ít vận động, tuổi tác",
+"Thiếu máu cục bộ hoặc xuất huyết"
+],
+[
+"Tổn thương nếp gấp trung tâm",
+"Phía <b>trước</b>: không cử động theo ý muốn từng nhóm cơ. Phía <b>sau</b>: <b>rối loạn cảm giác da, mất nhận biết xúc giác</b>",
+"Trước = vận động; sau = cảm giác"
+],
+[
+"Chứng ngủ lì",
+"Tổn thương vách sau não thất ba; vùng dưới đồi là \"trung khu ngủ\"",
+""
+],
+[
+"Rối loạn thần kinh",
+"Phá hủy, kích thích các bộ phận tham gia cảm xúc (thùy trán, thái dương, limbic…)",
+"<b>Đau đầu, đau lưng, đau cơ</b>, rối loạn giác quan, mất ngủ"
+],
+[
+"Bong trí nhớ",
+"Tổn thương vùng não cụ thể (thùy thái dương trái: khối lượng trí nhớ bị hạn chế…)",
+"Bịa chuyện, nhầm lẫn, lặp lại câu hỏi"
+]
+]
+},
+{
+"k": "t",
+"r": [
+[
+"Say tàu xe",
+"Bộ phận <b>tiền đình, ống bán khuyên</b> bị kích thích mạnh và kéo dài (mất phối hợp tai trong và mắt)",
+"Ngồi giữa tàu, nhắm mắt, uống thuốc chống say"
+],
+[
+"Bạch tạng (mắt)",
+"Lớp sắc tố thiếu melanin",
+"Mắt hồng, rất nhạy với ánh sáng chói"
+],
+[
+"Rối loạn khứu giác / vị giác",
+"Khứu: polyp mũi, cúm, chấn thương… Vị: thuốc, tổn thương <b>dây thần kinh số 7 và số 9</b>",
+"Mất, giảm, tăng, loạn khứu giác"
+]
+]
+},
+{
+"k": "note",
+"h": "<b>Dễ nhầm:</b> Broca = <b>nói không trôi chảy</b>; Wernicke = <b>nói trôi chảy nhưng vô nghĩa</b>. Tổn thương nếp gấp trung tâm <b>phía sau</b> theo giáo trình là <b>mất cảm giác da, xúc giác</b>; bộ câu hỏi có sẵn ghi \"rối loạn khả năng đọc và viết\" là không khớp giáo trình."
+}
+]
+},
+{
+"t": "Chương 3. Nhận thức và cơ sở tâm lý – xã hội của nhận thức",
+"b": [
+{
+"k": "h",
+"h": "3.1. Khái niệm, nguồn gốc, bản chất (*)",
+"s": 2
+},
+{
+"k": "li",
+"h": "<b>Từ điển Tâm lý học:</b> \"Nhận thức là hiểu được điều gì đó, tiếp thu được những kiến thức về điều gì đó, hiểu biết những quy luật về hiện tượng, quá trình nào đó\"."
+},
+{
+"k": "li",
+"h": "<b>V.I. Lênin:</b> \"Con đường biện chứng của sự nhận thức chân lý… đi <b>từ trực quan sinh động đến tư duy trừu tượng, và từ tư duy trừu tượng đến thực tiễn</b>\"."
+},
+{
+"k": "li",
+"h": "<b>Nguồn gốc: thế giới khách quan</b> (vừa là tồn tại, vừa là đối tượng của nhận thức)."
+},
+{
+"k": "li",
+"h": "<b>Bản chất:</b> quá trình <b>phản ánh hiện thực khách quan vào não người</b>; theo duy vật biện chứng là phản ánh <b>tích cực, tự giác, sáng tạo</b> trên cơ sở thực tiễn; quá trình biện chứng từ chưa biết đến biết, từ ít đến nhiều; tác động biện chứng giữa chủ thể và khách thể."
+},
+{
+"k": "li",
+"h": "<b>Đặc điểm (duy vật biện chứng):</b> đi từ cái riêng đến cái chung, từ hiện tượng đến bản chất; là sự trừu tượng hóa, khái quát hóa; đi từ trừu tượng đến cụ thể; từ đơn giản đến phức tạp, thấp đến cao."
+},
+{
+"k": "li",
+"h": "<b>Chủ thể nhận thức: con người hiện thực</b>, đang sống, hoạt động thực tiễn trong điều kiện lịch sử – xã hội cụ thể."
+},
+{
+"k": "li",
+"h": "<b>Khách thể nhận thức:</b> một bộ phận của hiện thực khách quan nằm trong hoạt động nhận thức, trở thành đối tượng của chủ thể; gồm cả thế giới vật chất và thế giới tinh thần."
+},
+{
+"k": "h",
+"h": "3.2. Các loại nhận thức (*)",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Loại</b>",
+"<b>Đặc điểm</b>"
+],
+[
+"Nhận thức thông thường",
+"Thực hiện trong <b>cuộc sống đời thường</b>"
+],
+[
+"Nhận thức kinh nghiệm",
+"Dựa trên <b>quan sát trực tiếp</b> sự vật, hiện tượng hay thí nghiệm"
+],
+[
+"Nhận thức khoa học",
+"Dựa trên quy luật, giả thuyết, tổng hợp lý luận theo nguyên tắc và phương pháp nhất định"
+],
+[
+"Nhận thức lý luận",
+"Nhận thức <b>gián tiếp</b> qua tư duy, tưởng tượng để khái quát bản chất, quy luật"
+]
+]
+},
+{
+"k": "note",
+"h": "<b>Dễ nhầm:</b> giáo trình liệt kê <b>4 loại</b> nhận thức (đi thành 2 cặp: kinh nghiệm – lý luận, thông thường – khoa học). Bộ câu hỏi có sẵn ghi đáp án \"3 loại\"; nếu đề có phương án 4 hãy cân nhắc chọn 4 theo giáo trình. Theo <b>giai đoạn</b> thì nhận thức có <b>2</b>: cảm tính và lý tính."
+},
+{
+"k": "h",
+"h": "3.3. Nhận thức cảm tính và lý tính (*)",
+"s": 2
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Nhận thức cảm tính (trực quan sinh động)</b>",
+"<b>Nhận thức lý tính (tư duy trừu tượng)</b>"
+],
+[
+"Phản ánh <b>trực tiếp</b> bằng giác quan; phản ánh bề ngoài",
+"Phản ánh <b>gián tiếp</b>, khái quát bản chất, quy luật"
+],
+[
+"3 hình thức: <b>cảm giác, tri giác, biểu tượng</b>",
+"3 hình thức: <b>khái niệm, phán đoán, suy luận</b>"
+],
+[
+"Hạn chế: chưa phân biệt bản chất và không bản chất",
+"Cải biến tri thức cảm tính thành khái niệm, phạm trù, quy luật"
+]
+]
+},
+{
+"k": "li",
+"h": "<b>Cảm giác:</b> hình thức đầu tiên của phản ánh, nguồn gốc của tri thức; \"hình ảnh chủ quan của thế giới khách quan\". Phản ánh từng đặc tính riêng lẻ qua giác quan."
+},
+{
+"k": "li",
+"h": "<b>Tri giác:</b> nảy sinh từ sự <b>phối hợp nhiều cảm giác</b>, cho hiểu biết đầy đủ hơn về đối tượng."
+},
+{
+"k": "li",
+"h": "<b>Biểu tượng:</b> hình ảnh đối tượng được <b>lưu giữ và tái hiện</b> trong đầu."
+},
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> phản ánh thuộc tính bản chất, phổ biến của một lớp sự vật. <b>Phán đoán:</b> liên kết khái niệm thành mệnh đề khẳng định hay phủ định. <b>Suy luận:</b> đi từ cái đã biết tới cái chưa biết."
+},
+{
+"k": "li",
+"h": "Theo tiếp cận hoạt động: cảm giác có 3 nhóm (ngoài – 5 giác quan; trong – cảm giác cơ thể; vận động, thăng bằng). Lý tính là sản phẩm của trí tuệ và tư duy, chỉ có ở người."
+},
+{
+"k": "h",
+"h": "3.4. Các thành phần cơ bản của nhận thức",
+"s": 2
+},
+{
+"k": "li",
+"h": "<b>Chú ý:</b> tập trung nguồn lực tinh thần; có chọn lọc (một đối tượng giữa nhiều tác nhân) và phân tán (nhiều thông tin cùng lúc)."
+},
+{
+"k": "li",
+"h": "<b>Trí nhớ:</b> mã hóa, lưu trữ, truy xuất; ngắn hạn (vài giây đến vài phút), dài hạn, làm việc (xử lý tạm thời để dùng ngay)."
+},
+{
+"k": "li",
+"h": "<b>Tư duy:</b> phân tích, sáng tạo, phản biện."
+},
+{
+"k": "li",
+"h": "<b>Cảm nhận (perception) và ngôn ngữ</b> (hệ thống ký hiệu để giao tiếp, biểu đạt; công cụ ghi nhớ và phản ánh thế giới)."
+},
+{
+"k": "li",
+"h": "<b>Tri giác 3 bước:</b> tiếp nhận → tổ chức → diễn giải. <b>Xử lý từ dưới lên</b> (từ giác quan, chưa dùng kiến thức cũ) và <b>từ trên xuống</b> (dựa kinh nghiệm, kỳ vọng). Yếu tố ảnh hưởng tri giác: <b>kỳ vọng, bối cảnh</b>."
+},
+{
+"k": "li",
+"h": "Khoa học thần kinh nghiên cứu nhận thức bằng <b>fMRI, EEG</b>. Ứng dụng y tế: <b>liệu pháp nhận thức hành vi (CBT)</b> cho trầm cảm, lo âu."
+},
+{
+"k": "h",
+"h": "3.5. Siêu nhận thức (*)",
+"s": 2
+},
+{
+"k": "li",
+"h": "<b>Khái niệm:</b> \"suy nghĩ về tư duy, nhận thức về nhận thức\" (thuật ngữ của <b>Flavell</b>); khả năng biết và điều chỉnh quá trình nhận thức của chính mình."
+},
+{
+"k": "li",
+"h": "<b>Chức năng:</b> nhận biết về nhận thức của mình; lập kế hoạch và <b>lựa chọn chiến lược</b>; giám sát, điều chỉnh; đánh giá."
+},
+{
+"k": "li",
+"h": "<b>Đối tượng của siêu nhận thức:</b> lựa chọn chiến lược giải quyết vấn đề; theo dõi, điều hành quá trình nhận thức; đánh giá tiến trình tư duy; phản biện cách tư duy. (Đối tượng của <b>nhận thức</b>: kiến thức, phương pháp, sự vật hiện tượng, quy luật.)"
+},
+{
+"k": "li",
+"h": "<b>Sản phẩm:</b> nhận thức cho ra kết quả giải quyết vấn đề; siêu nhận thức làm cho quá trình nhận thức <b>hiệu quả hơn</b> (gián tiếp tạo kết quả)."
+},
+{
+"k": "li",
+"h": "Vai trò trong học tập: tự điều chỉnh, lập kế hoạch, đặt mục tiêu, tự đánh giá, tư duy phản biện. Phakiti (2003): chiến lược <b>lên kế hoạch</b> và chiến lược <b>giám sát</b>."
+},
+{
+"k": "h",
+"h": "3.6. Sự phát triển nhận thức theo J. Piaget (*)",
+"s": 2
+},
+{
+"k": "p",
+"h": "Jean Piaget (1896 – 1980), nhà tâm lý học <b>Thụy Sĩ</b>, nghiên cứu sự phát sinh, phát triển trí tuệ trẻ em. Trí tuệ là khả năng <b>thích ứng</b>."
+},
+{
+"k": "li",
+"h": "<b>Đồng hóa:</b> đưa thông tin mới vào sơ đồ <b>đã có</b>; <b>không làm thay đổi</b> cấu trúc, chỉ mở rộng (= tăng trưởng)."
+},
+{
+"k": "li",
+"h": "<b>Điều ứng: thay đổi cấu trúc cũ</b>, tạo cấu trúc mới cho phù hợp hoàn cảnh mới (= phát triển). Ví dụ: trẻ gọi con bò là con chó, rồi nhận ra khác biệt và lập sơ đồ \"con bò\"."
+},
+{
+"k": "li",
+"h": "<b>Cân bằng:</b> sự cân bằng giữa đồng hóa và điều ứng. <b>Sơ đồ</b>: cấu trúc nhận thức gồm một lớp thao tác giống nhau theo trật tự nhất định."
+},
+{
+"k": "t",
+"r": [
+[
+"<b>Giai đoạn</b>",
+"<b>Tuổi</b>",
+"<b>Đặc trưng</b>"
+],
+[
+"1. Cảm giác – vận động",
+"0 – 2",
+"Tìm hiểu thế giới qua cảm giác và vận động; <b>tính ổn định của đối tượng</b> (vật vẫn tồn tại khi không nhìn thấy); 6 thời kỳ nhỏ"
+],
+[
+"2. Tiền thao tác",
+"2 – 7",
+"Tư duy biểu tượng, ngôn ngữ; trò chơi tượng trưng; <b>duy kỷ (lấy mình làm trung tâm)</b>; chưa có bảo toàn, chưa đảo ngược"
+],
+[
+"3. Thao tác cụ thể",
+"7 – 11",
+"Tư duy logic về sự vật <b>cụ thể</b>; hiểu <b>bảo toàn</b> và <b>đảo ngược</b>; phân loại, xếp hạng; suy luận quy nạp"
+],
+[
+"4. Thao tác hình thức",
+"Từ 11 tuổi (giáo trình: 11 – 15)",
+"<b>Tư duy trừu tượng</b>, giả thuyết – suy diễn; suy nghĩ về đạo đức, triết học"
+]
+]
+},
+{
+"k": "p",
+"h": "<b>4 yếu tố chi phối phát triển nhận thức (Piaget):</b> sự trưởng thành của cơ thể (hệ thần kinh); luyện tập và kinh nghiệm (kinh nghiệm vật lý và logic – toán); tương tác và chuyển giao xã hội; tính chủ thể (cân bằng). Hạn chế: chỉ chú trọng trí tuệ logic (H. Gardner đề xuất nhiều dạng trí khôn)."
+},
+{
+"k": "h",
+"h": "3.7. Tiếp cận lý thuyết nhận thức (Cognitivism)",
+"s": 2
+},
+{
+"k": "li",
+"h": "<b>Mô hình đa kho của Atkinson và Shiffrin (1968):</b> bộ nhớ giác quan → bộ nhớ ngắn hạn (mã hóa chủ yếu <b>thính giác</b>) → bộ nhớ dài hạn (dung lượng không giới hạn, mã hóa theo <b>ngữ nghĩa</b>)."
+},
+{
+"k": "li",
+"h": "<b>Lý thuyết tải nhận thức:</b> bộ nhớ làm việc có hạn. 3 loại tải: <b>nội tại</b> (độ phức tạp vốn có của nội dung), <b>ngoại lai</b> (do cách dạy, tài liệu lộn xộn), <b>thích hợp</b> (liên kết ý mới với trí nhớ dài hạn)."
+},
+{
+"k": "h",
+"h": "3.8. Tiến hóa nhận thức và yếu tố bên ngoài (*)",
+"s": 2
+},
+{
+"k": "li",
+"h": "Nhận thức là <b>công cụ giúp sinh vật thích nghi</b> với môi trường (tìm thức ăn, tránh kẻ thù, giao tiếp)."
+},
+{
+"k": "li",
+"h": "<b>Tiến hóa não bộ:</b> não người lớn và phức tạp hơn, nhất là <b>vỏ não trước trán</b>."
+},
+{
+"k": "li",
+"h": "<b>Nhận thức xã hội:</b> hiểu và dự đoán hành vi người khác, giúp sống trong xã hội phức tạp, hợp tác, phát triển văn hóa. Cơ chế tương tự ở linh trưởng, cá heo: <b>tiến hóa đồng quy</b>."
+},
+{
+"k": "li",
+"h": "<b>Học tập và trí nhớ</b> tiến hóa để thích ứng với môi trường thay đổi; học tập củng cố trí nhớ, trí nhớ lưu giữ kiến thức học được."
+},
+{
+"k": "li",
+"h": "<b>Ngôn ngữ</b> là bước tiến lớn: truyền thông tin, ý tưởng, cảm xúc; tăng hợp tác và văn hóa."
+},
+{
+"k": "li",
+"h": "<b>Tự nhiên và môi trường:</b> nguồn gốc tri thức; tương tác và thích nghi; phản ánh và cải tạo."
+},
+{
+"k": "li",
+"h": "<b>Xã hội và văn hóa:</b> việc gắn mặt xã hội, văn hóa với phát triển nhận thức bắt nguồn từ <b>Lev Vygotsky</b> (người Nga): trẻ tiếp thu kiến thức từ <b>bối cảnh xã hội</b>. Yếu tố văn hóa: ngôn ngữ, chuẩn mực, niềm tin, giá trị."
+},
+{
+"k": "li",
+"h": "<b>Giáo dục</b> giữ vai trò <b>chủ đạo</b> trong phát triển con người."
+}
+]
+},
+{
+"t": "Chương 4. Nhận thức và các khoa học khác",
+"b": [
+{
+"k": "li",
+"h": "<b>Khoa học máy tính:</b> nghiên cứu các hiện tượng liên quan đến máy tính (Newell, Perlis và Simon, 1967); nghiên cứu có hệ thống các quy trình thuật toán (Knuth, 1968); nghiên cứu cấu trúc thông tin (Wegner, 1968). Ba nền tảng: <b>lý thuyết, công nghệ, ứng dụng</b>."
+},
+{
+"k": "li",
+"h": "<b>Nhận thức trong KHMT:</b> hệ thống máy tính được thiết kế để <b>bắt chước quá trình nhận thức</b> của con người (suy nghĩ, học tập, lập luận, ra quyết định). Các khía cạnh chính: nhận diện và xử lý thông tin; <b>học máy</b> (học từ dữ liệu mà không cần lập trình rõ cho mọi tình huống); <b>xử lý ngôn ngữ tự nhiên</b>; ra quyết định và giải quyết vấn đề; mô hình nhận thức."
+},
+{
+"k": "li",
+"h": "<b>Quan hệ KHMT – KHNT:</b> KHMT cung cấp mô hình, công cụ mô phỏng; KHNT dùng AI và học máy để nghiên cứu và phát triển hệ thống thông minh; ngược lại hiểu biết về não giúp cải thiện AI."
+},
+{
+"k": "li",
+"h": "<b>Logic học:</b> khoa học nghiên cứu <b>quy luật và hình thức của tư duy</b>; phân biệt lập luận hợp lý và không hợp lý. Logic khách quan (liên hệ giữa sự vật) và logic chủ quan (quy luật của tư tưởng). <b>Logic hình thức</b> cung cấp quy luật suy luận cho giai đoạn tư duy trừu tượng."
+},
+{
+"k": "li",
+"h": "<b>Trí tuệ nhân tạo:</b> lĩnh vực trong KHMT phát triển hệ thống có khả năng tương tự trí thông minh con người (học hỏi, giải quyết vấn đề, nhận diện hình ảnh, hiểu ngôn ngữ). Thuật ngữ do <b>John McCarthy</b> đưa ra (1956). Giải Turing 2018: Geoffrey Hinton, Yann LeCun, Yoshua Bengio (mạng neuron). <b>Dữ liệu lớn</b>: quy mô rất lớn, phức tạp, khó xử lý bằng phương pháp truyền thống. <b>ChatGPT</b>: ứng dụng AI về xử lý ngôn ngữ tự nhiên, tạo phản hồi tự động."
+},
+{
+"k": "li",
+"h": "<b>Khoa học thông tin</b> (Borko, 1968): nghiên cứu đặc tính và hành vi của thông tin, các lực chi phối luồng thông tin, phương tiện xử lý để tiếp cận và sử dụng tối ưu (thu thập, tổ chức, lưu trữ, truy xuất, truyền tải)."
+}
+]
+},
+{
+"t": "Phụ lục lý thuyết. Một số lý thuyết tâm lý trong dạy học",
+"b": [
+{
+"k": "p",
+"h": "<i>Phần này có trong file giáo trình nhưng không có trong đề cương gợi ý, nên chỉ cần nắm ý chính.</i>"
+},
+{
+"k": "li",
+"h": "<b>J. Watson (hành vi cổ điển):</b> công thức <b>S → R</b>, dựa trên PXCĐK của Pavlov; tâm lý học chỉ nghiên cứu hành vi quan sát được."
+},
+{
+"k": "li",
+"h": "<b>B.F. Skinner (hành vi tạo tác):</b> học bằng <b>thử và sai</b>; <b>củng cố</b> quyết định hành vi (\"kiểm soát được củng cố thì kiểm soát được hành vi\"). Nguyên tắc <b>Premack</b>: dùng hoạt động ưa thích để củng cố hoạt động ít ưa thích."
+},
+{
+"k": "li",
+"h": "<b>A. Bandura (nhận thức xã hội):</b> học bằng <b>quan sát và bắt chước</b> người làm mẫu; 3 hình thức củng cố: trực tiếp, gián tiếp, tự củng cố."
+},
+{
+"k": "li",
+"h": "<b>A. Maslow:</b> nhu cầu cơ bản (thiếu hụt) và nhu cầu bậc cao (phát triển). <b>C. Rogers:</b> tôn trọng tích cực không điều kiện; lý thuyết cái tôi."
+},
+{
+"k": "li",
+"h": "<b>Gestalt</b> (Wertheimer, Koffka, Köhler – Đức): quy luật tri giác hình – nền, hình thức hợp lý (khép kín, tương đồng, kề gần, liên tục, chung số phận), tính không đổi, <b>bừng hiểu</b>."
+},
+{
+"k": "li",
+"h": "<b>L.X. Vygotsky:</b> chức năng tâm lý cấp cao hình thành qua công cụ ký hiệu, có nguồn gốc xã hội; <b>vùng phát triển gần nhất</b> (những gì trẻ làm được với sự hướng dẫn)."
+},
+{
+"k": "li",
+"h": "<b>A.N. Leontiev:</b> lý thuyết hoạt động; cấu trúc hoạt động – hành động – thao tác tương ứng động cơ – mục đích – phương tiện."
+}
+]
+}
+],
+"sum": [
+{
+"t": "Các con số",
+"b": [
+{
+"k": "t",
+"r": [
+[
+"Thagard 1996",
+"Định nghĩa KHNT, 6 ngành",
+"Wundt 1879",
+"Phòng thí nghiệm tâm lý đầu tiên"
+],
+[
+"Shannon 1950s",
+"Lý thuyết thông tin",
+"Dartmouth 1956",
+"Khởi đầu AI (McCarthy)"
+],
+[
+"Pavlov 1904",
+"Nobel, PXCĐK trên chó",
+"Atkinson – Shiffrin 1968",
+"3 kho trí nhớ"
+],
+[
+"Flavell 1976/1979",
+"Siêu nhận thức",
+"Turing 2018",
+"Hinton, LeCun, Bengio"
+],
+[
+"Não: 3 phần",
+"Đại não, tiểu não, thân não",
+"Synapse: 3 kiểu",
+"TK – TK, TK – cơ, TK – tuyến"
+],
+[
+"Cơ quan phân tích: 3",
+"Nhận cảm, dẫn truyền, trung ương",
+"Xử lý thông tin: 3 giai đoạn",
+"Tiếp nhận, xử lý, phản ứng"
+],
+[
+"Cung phản xạ: 5 khâu",
+"Tiếp nhận, dẫn vào, TW, dẫn ra, trả lời",
+"PXCĐK: 5 điều kiện",
+"Nền, nhiều lần, vô quan, trước/đồng thời, vỏ não nguyên vẹn"
+],
+[
+"Thành lập PXCĐK: 3 giai đoạn",
+"Trước lan tỏa, lan tỏa, tập trung",
+"Ức chế trong: 4 dạng",
+"Tắt dần, chậm, phân biệt, có điều kiện"
+],
+[
+"Ức chế ngoài: 2 dạng",
+"Ngoại lai, vượt hạn",
+"Tự kỷ: 3 mức",
+"Cần hỗ trợ / đáng kể / rất đáng kể"
+],
+[
+"Piaget: 4 giai đoạn",
+"0–2, 2–7, 7–11, từ 11",
+"Nhận thức: 4 loại",
+"Thông thường, kinh nghiệm, khoa học, lý luận"
+],
+[
+"Cảm tính: 3 hình thức",
+"Cảm giác, tri giác, biểu tượng",
+"Lý tính: 3 hình thức",
+"Khái niệm, phán đoán, suy luận"
+],
+[
+"Trí nhớ: 3 giai đoạn",
+"Mã hóa, lưu trữ, truy xuất",
+"Tải nhận thức: 3 loại",
+"Nội tại, ngoại lai, thích hợp"
+],
+[
+"Mạng neuron: 3 lớp",
+"Đầu vào, ẩn, đầu ra",
+"Dây TK thị giác",
+"Số II; trung khu ở thùy chẩm"
+]
+]
+}
+]
+},
+{
+"t": "Các cặp dễ nhầm",
+"b": [
+{
+"k": "t",
+"r": [
+[
+"Chất xám = xử lý (thân neuron, dendrite, synapse)",
+"Chất trắng = truyền tải (axon có myelin)"
+],
+[
+"Dendrite = nhận tín hiệu",
+"Axon = dẫn tín hiệu đi xa"
+],
+[
+"Tế bào nón = ban ngày, màu sắc, tập trung ở điểm vàng",
+"Tế bào que = ánh sáng yếu, ban đêm"
+],
+[
+"Hành tủy = tim, hô hấp (duy trì sự sống)",
+"Tiểu não = thăng bằng, phối hợp vận động"
+],
+[
+"Đồi thị = trạm chuyển tiếp cảm giác (trừ khứu giác)",
+"Vùng dưới đồi = thân nhiệt, đói, khát, ngủ, tuyến yên"
+],
+[
+"PXKĐK: bẩm sinh, bền, trung khu dưới vỏ, báo hiệu trực tiếp",
+"PXCĐK: tự tạo, không bền, trung khu vỏ não, báo hiệu gián tiếp"
+],
+[
+"Ức chế ngoài: nguyên nhân ngoài cung phản xạ, bẩm sinh",
+"Ức chế trong: nguyên nhân trong cung phản xạ, tập nhiễm"
+],
+[
+"Cung phản xạ: nhanh, một chiều",
+"Vòng phản xạ: có phản hồi, hai chiều, chính xác hơn"
+],
+[
+"Broca: nói không trôi chảy, từ đơn, thiếu ngữ pháp",
+"Wernicke: nói trôi chảy nhưng vô nghĩa, khó hiểu lời"
+],
+[
+"Parkinson: thoái hóa neuron dopamine, run",
+"Alzheimer: amyloid β, protein TAU, mất trí nhớ"
+],
+[
+"Nếp gấp trung tâm phía trước: mất cử động theo ý muốn",
+"Nếp gấp trung tâm phía sau: mất cảm giác da, xúc giác"
+],
+[
+"Đồng hóa: thêm vào sơ đồ cũ (tăng trưởng)",
+"Điều ứng: đổi sơ đồ, tạo sơ đồ mới (phát triển)"
+],
+[
+"Piaget (Thụy Sĩ): giai đoạn lứa tuổi",
+"Vygotsky (Nga): bối cảnh xã hội, văn hóa, vùng phát triển gần nhất"
+],
+[
+"Nhận thức: đối tượng là sự vật, hiện tượng; sản phẩm là kết quả giải quyết vấn đề",
+"Siêu nhận thức: đối tượng là chiến lược, quá trình tư duy; sản phẩm là làm nhận thức hiệu quả hơn"
+],
+[
+"Bottom-up: từ giác quan lên",
+"Top-down: dựa kinh nghiệm, kỳ vọng"
+]
+]
+}
+]
+},
+{
+"t": "Chỗ tài liệu khác giáo trình",
+"b": [
+{
+"k": "p",
+"h": "<i>Khi làm bài thi, nếu đề có đúng phương án theo giáo trình thì ưu tiên giáo trình, vì đề do giảng viên ra dựa trên giáo trình.</i>"
+},
+{
+"k": "n",
+"h": "1. <b>Bộ \"trắc nghiệm khnt\", câu \"Ví dụ điển hình về phản xạ có điều kiện ở người\":</b> đáp án ghi \"Cảm giác đau khi chạm vào vật nóng\". Đây là <b>phản xạ không điều kiện</b>, nên đáp án này sai. Câu này đã được thay bằng câu đúng trong Phần II."
+},
+{
+"k": "n",
+"h": "2. <b>Bộ \"trắc nghiệm khnt\", câu \"Tổn thương nếp gấp trung tâm phía sau não\":</b> đáp án ghi \"Rối loạn khả năng đọc và viết\". Giáo trình ghi là <b>rối loạn cảm giác da, mất khả năng nhận biết xúc giác</b>."
+},
+{
+"k": "n",
+"h": "3. <b>Bộ \"trắc nghiệm khnt\", câu \"Nhận thức theo duy vật biện chứng được phân thành mấy loại\":</b> đáp án ghi 3. Giáo trình liệt kê <b>4 loại</b> (thông thường, kinh nghiệm, khoa học, lý luận); nếu hỏi theo giai đoạn thì là <b>2</b> (cảm tính, lý tính). Câu này không chắc chắn, nên đọc kỹ cách hỏi."
+},
+{
+"k": "n",
+"h": "4. <b>Phân loại neuron:</b> bộ 100 câu chọn \"cấu trúc và kích thước\" (khớp giáo trình); bộ \"trắc nghiệm khnt\" chọn \"hình dạng và chức năng\". Hai bộ mâu thuẫn nhau; giáo trình ủng hộ <b>cấu trúc và kích thước (tốc độ dẫn truyền)</b>."
+},
+{
+"k": "n",
+"h": "5. <b>Người khởi đầu tâm lý học thực nghiệm:</b> bộ 100 câu chọn Wundt (phòng thí nghiệm 1879), nhưng giáo trình lại viết William James \"khởi xướng phong trào tâm lý học thực nghiệm\". Nếu đề hỏi \"phòng thí nghiệm đầu tiên\" thì chắc chắn là Wundt."
+},
+{
+"k": "n",
+"h": "6. <b>Bộ \"100 câu tham khảo\"</b> thực chất chỉ có 35 câu, từ câu 36 đến 70 lặp lại y nguyên câu 1 đến 35 với thứ tự phương án khác; file PDF bị lỗi phông nên mất nhiều dấu tiếng Việt. Toàn bộ 35 câu đã được gõ lại đúng chính tả trong Phần II."
+},
+{
+"k": "n",
+"h": "7. Một số câu của bộ \"trắc nghiệm khnt\" (lệch lạc nhận thức, lỗi tư duy, dữ liệu lớn, ChatGPT, John McCarthy) không có trong giáo trình; đã giữ lại vì có thể ra thi, kèm ghi chú."
+}
+]
+}
+]
+}
