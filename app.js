@@ -243,7 +243,7 @@ function doDraw() {
 function learn(c) { const k = D.xh.clusters.find(x => x.n === c); if (!k) return nav('van-dap'); UI.hoc = (k.qs.find(q => get('xh', q.n) !== 2) || k.qs[0]).n; nav('van-dap'); }
 function vHoc() {
   const all = allXh(), at = all.findIndex(q => q.n === UI.hoc), q = all[at], k = D.xh.clusters.find(c => c.qs.includes(q)), i = k.qs.indexOf(q), nx = all[at + 1], pv = all[at - 1];
-  app.innerHTML = `<div class="in pad study"><div class="row sp"><button class="txt" data-a="hoc" data-n="0">Tất cả cụm</button><span class="mut">Câu ${i + 1}/${k.qs.length} của ${ck(k).toLowerCase()}</span></div>
+  app.innerHTML = `<div class="in pad study"><div class="row sp"><button class="pri" data-a="hoc" data-n="0">Về trang bốc thăm</button><span class="mut">Câu ${i + 1}/${k.qs.length} của ${ck(k).toLowerCase()}</span></div>
   <div class="dots" role="group" aria-label="Các câu trong cụm">${k.qs.map(x => `<button data-a="hoc" data-n="${x.n}" class="${get('xh', x.n) == null ? '' : 'r' + get('xh', x.n)}" ${x === q ? 'aria-current="true"' : ''} aria-label="${nm(x)}">${x.lt ? x.n - 100 : x.n}</button>`).join('')}</div>
   <article class="card"><p class="kick">${ck(k)}. ${esc(k.name)}</p><h1>${esc(q.t)}</h1>${de(q)}${q.tag ? `<p class="sm mut">Phần này ${esc(q.tag.replace('phần lớn', 'phần lớn là'))}, nên đối chiếu vở ghi.</p>` : ''}${tools()}${doc(q.b)}</article>
   <div class="dock"><div>${rateBtns('xh', q.n)}</div><div class="row"><button data-a="hoc" data-n="${pv?.n || 0}" ${pv ? '' : 'disabled'}>Câu trước</button><button class="pri" data-a="hoc" data-n="${nx?.n || 0}">${!nx ? 'Xong' : i === k.qs.length - 1 ? 'Sang ' + ck(D.xh.clusters.find(c => c.qs.includes(nx))).toLowerCase() : 'Câu sau'}</button></div></div></div>`;
@@ -433,7 +433,7 @@ let dk = today().getTime(); document.addEventListener('visibilitychange', () => 
 
 (async () => {
   try {
-    const f = async n => { const r = await fetch(`data/${n}.json?v=5`); if (!r.ok) throw r.status; return r.json(); };
+    const f = async n => { const r = await fetch(`data/${n}.json?v=6`); if (!r.ok) throw r.status; return r.json(); };
     const [xh, cs, kh, tl, th] = await Promise.all(['xh', 'cs', 'kh', 'tl', 'th'].map(f)); xh.clusters.forEach(c => { c.qs = c.qs.filter(q => !BO.includes(q.n)); }); xh.clusters = [...xh.clusters.filter(c => c.qs.length), ...th.clusters]; xh.guide = th.guide; D = {xh, cs, kh, tl};
     load(); render(); connect();
   } catch (e) { app.innerHTML = '<p class="in load">Không tải được tài liệu ôn. Hãy tải lại trang.</p>'; console.error(e); }
