@@ -19,7 +19,7 @@ const blank = () => Object.fromEntries(DOCS.map(d => [d, {}]));
 let ST = blank(), UI = {}, ME = null, FB = null, stop = null, signing = false;
 const key = () => KEY + (ME ? '-' + ME.uid : '');
 const read = k => { try { const o = JSON.parse(localStorage.getItem(k) || '{}'); return Object.fromEntries(DOCS.map(d => [d, o[d] || {}])); } catch { return blank(); } };
-const load = () => { ST = read(key()); try { UI = JSON.parse(localStorage.getItem(key() + '-ui') || '{}'); } catch { UI = {}; } if (UI.draw?.q.some(n => BO.includes(n))) UI.draw = null; if (/^\d+$/.test(UI.scope) && !D.xh.clusters.some(c => c.n === +UI.scope)) UI.scope = 'all'; if (UI.on === 'xh') UI.onI = Math.min(UI.onI || 0, D.xh.clusters.length); setup(); };
+const load = () => { ST = read(key()); try { UI = JSON.parse(localStorage.getItem(key() + '-ui') || '{}'); } catch { UI = {}; } if (UI.draw?.q.some(n => BO.includes(n))) UI.draw = null; if (/^\d+$/.test(UI.scope) && !D.xh.clusters.some(c => c.n === +UI.scope)) UI.scope = 'all'; if (UI.on === 'xh') UI.onI = Math.min(UI.onI || 0, D.xh.clusters.length); if (UI.quiz?.s === 'kh' && UI.quiz.ids.some(n => n < 1001)) UI.quiz = null; setup(); };
 const saveLocal = () => { try { localStorage.setItem(key(), JSON.stringify(ST)); } catch {} };
 const saveUI = () => { try { localStorage.setItem(key() + '-ui', JSON.stringify(UI)); } catch {} };
 const get = (d, k) => ST[d][k]?.[0];
@@ -92,8 +92,17 @@ document.addEventListener('visibilitychange', () => { if (document.hidden && dir
 const busy = () => (route() === 'lich' && (UI.edit || UI.form)) || (route() === 'trac-nghiem' && UI.quiz) || (route() === 'tu-luan' && UI.es) || (route() === 'van-dap' && (UI.draw || UI.hoc || $('details[open]'))) || /INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName);
 
 /* ---------- lộ trình riêng ---------- */
+/* Ngân hàng Khoa học nhận thức đổi từ 242 sang 277 câu (số câu từ 1001): giữ kết quả các câu trùng, thay việc luyện câu hỏi cũ bằng việc theo 4 bộ mới. */
+function newKh(l) {
+  if (!D.kh?.old) return l;
+  for (const a in D.kh.old) { const b = D.kh.old[a]; if (ST.kh[a] && !ST.kh[b]) ST.kh[b] = ST.kh[a]; }
+  const old = l.filter(t => /^g:kh:q/.test(t.id)); if (!old.length) return l;
+  const nw = planWork('kh', D).filter(t => /^g:kh:b/.test(t.id) && !l.some(x => x.id === t.id)), at = {};
+  old.sort((a, b) => a.d < b.d ? -1 : a.d > b.d ? 1 : 0); nw.forEach((t, i) => (at[old[Math.floor(i * old.length / nw.length)].id] ||= []).push(t));
+  return l.flatMap(t => /^g:kh:q/.test(t.id) ? (at[t.id] || []).map(x => ({...x, d: t.d})) : [t]);
+}
 function setup() {
-  const o = get('cfg', 'o'); TASKS = (get('cfg', 'tasks') || []).filter(t => !/^g:xh:c\d+$/.test(t.id) || !D.xh || D.xh.clusters.some(c => 'g:xh:c' + c.n === t.id));
+  const o = get('cfg', 'o'); TASKS = (get('cfg', 'tasks') || []).filter(t => !/^g:xh:c\d+$/.test(t.id) || !D.xh || D.xh.clusters.some(c => 'g:xh:c' + c.n === t.id)); TASKS = newKh(TASKS);
   ORDER = o ? Object.keys(o.subs).filter(s => SUB[s]).sort((a, b) => o.subs[a] < o.subs[b] ? -1 : 1) : []; ORDER.forEach(s => SUB[s].d = o.subs[s]);
   const by = {}; TASKS.forEach(t => (by[t.d] ||= []).push(t)); if (o) ORDER.forEach(s => by[o.subs[s]] ||= []);
   PLAN = Object.keys(by).sort().map(d => [d, by[d]]);
@@ -258,7 +267,7 @@ function tickClock() {
 const wrong = s => D[s].q.filter(q => get(s, q.n)?.l === 0).map(q => q.n);
 function startQuiz(s, ids, t, mode) {
   if (!ids.length) return;
-  UI.quiz = {s, ids, t, mode, ord: ids.map(() => shuffle([0, 1, 2, 3])), ans: ids.map(() => null), i: 0, end: mode === 'thi' ? Date.now() + ids.length * 6e4 : 0, done: false}; saveUI(); nav('trac-nghiem');
+  UI.quiz = {s, ids, t, mode, ord: ids.map(n => qOf(s, n).f ? [0, 1, 2, 3] : shuffle([0, 1, 2, 3])), ans: ids.map(() => null), i: 0, end: mode === 'thi' ? Date.now() + ids.length * 6e4 : 0, done: false}; saveUI(); nav('trac-nghiem');
 }
 function startChapter(s, c) {
   const n = UI.cnt ?? 20, q = D[s].q.filter(x => x.c === c), pr = x => { const r = get(s, x.n); return !r ? 1 : r.l === 0 ? 0 : 2; };
@@ -274,18 +283,18 @@ function mock() {
 function vTrac() {
   if (UI.quiz) return UI.quiz.done ? vDone() : vQuiz();
   const m = UI.mode || 'luyen', n = UI.cnt ?? 20;
-  app.innerHTML = `<div class="in pad"><h1>Trắc nghiệm</h1><div class="row set"><div class="row"><span>Cách làm</span><button data-a="mode" data-v="luyen" aria-pressed="${m === 'luyen'}">Luyện, xem đáp án ngay</button><button data-a="mode" data-v="thi" aria-pressed="${m === 'thi'}">Thi, chấm ở cuối</button></div><div class="row"><label for="cnt-q">Số câu mỗi lượt</label><select id="cnt-q">${[10, 20, 40, 0].map(v => `<option value="${v}" ${v === n ? 'selected' : ''}>${v || 'Cả chương'}</option>`).join('')}</select></div></div>
+  app.innerHTML = `<div class="in pad"><h1>Trắc nghiệm</h1><div class="row set"><div class="row"><span>Cách làm</span><button data-a="mode" data-v="luyen" aria-pressed="${m === 'luyen'}">Luyện, xem đáp án ngay</button><button data-a="mode" data-v="thi" aria-pressed="${m === 'thi'}">Thi, chấm ở cuối</button></div><div class="row"><label for="cnt-q">Số câu mỗi lượt</label><select id="cnt-q">${[10, 20, 40, 0].map(v => `<option value="${v}" ${v === n ? 'selected' : ''}>${v || 'Tất cả'}</option>`).join('')}</select></div></div>
   <div class="subs">${['kh', 'tl'].map(s => { const w = wrong(s), nw = D[s].q.filter(q => !get(s, q.n)).length; return `<section class="card"><h2>${SUB[s].t}</h2><p class="mut">${ORDER.includes(s) ? `Thi ${dm(SUB[s].d)} · ` : ''}${D[s].q.length} câu · còn ${nw} câu chưa làm</p>
   ${D[s].ch.map((c, i) => { const q = D[s].q.filter(x => x.c === i), g = q.filter(x => get(s, x.n)?.l === 1).length, b = q.filter(x => get(s, x.n)?.l === 0).length; return `<div class="ch"><div><b>${esc(c)}</b><div class="sm mut">${g} đúng, ${b} sai trên ${q.length} câu</div></div><button data-a="chap" data-s="${s}" data-c="${i}" aria-label="Làm ${esc(c)}">Làm</button><div class="pb"><i style="width:${g / q.length * 100}%"></i><u style="width:${b / q.length * 100}%"></u></div></div>`; }).join('')}
   <div class="row" style="margin-top:18px">${s === 'kh' ? '<button class="pri" data-a="go" data-go="de:0">Đề thi thử số 1</button><button class="pri" data-a="go" data-go="de:1">Đề thi thử số 2</button>' : '<button class="pri" data-a="go" data-go="de:tl">Đề ngẫu nhiên 50 câu</button>'}<button data-a="go" data-go="sai:${s}" ${w.length ? '' : 'disabled'}>Câu sai (${w.length})</button></div></section>`; }).join('')}</div></div>`;
 }
-const qOf = (s, n) => D[s].q[n - 1];
+const qOf = (s, n) => D[s].q[(n > 1000 ? n - 1000 : n) - 1];
 function vQuiz() {
   const z = UI.quiz, q = qOf(z.s, z.ids[z.i]), a = z.ans[z.i], show = z.mode === 'luyen' && a != null, N = z.ids.length, dn = z.ans.filter(x => x != null).length;
   app.innerHTML = `<div class="in pad"><div class="quiz"><div class="row sp"><button class="txt" data-a="quit">Thoát</button><span class="mut">${esc(z.t)}</span>${z.end ? '<span class="clock" id="qclock"></span>' : `<b>${z.i + 1}/${N}</b>`}</div><div class="prog"><i style="width:${dn / N * 100}%"></i></div>
   <p class="qs" id="qs" tabindex="-1">${z.i + 1}. ${esc(q.s)}</p>
   ${z.ord[z.i].map((o, k) => `<button class="opt ${show ? (o === q.a ? 'good' : o === a ? 'bad' : '') : o === a ? 'sel' : ''}" data-a="pick" data-o="${o}" ${show ? 'disabled' : ''}><b>${'ABCD'[k]}</b><span>${esc(q.o[o])}</span>${show && o === q.a ? '<i>Đúng</i>' : show && o === a ? '<i>Bạn chọn</i>' : ''}</button>`).join('')}
-  ${show ? `<div class="exp" role="status"><b>${a === q.a ? 'Đúng.' : 'Chưa đúng.'}</b> ${esc(q.e)}</div>` : ''}
+  ${show ? `<div class="exp" role="status"><b>${a === q.a ? 'Đúng.' : 'Chưa đúng.'}</b> ${q.w ? '<b class="warn">Đáp án trong file khác giáo trình, xem kỹ:</b> ' : ''}${esc(q.e)}</div>` : ''}
   <div class="row sp" style="margin-top:16px"><button data-a="prev" ${z.i ? '' : 'disabled'}>Câu trước</button>${z.i < N - 1 ? `<button class="pri" data-a="next">Câu sau</button>` : `<button class="pri" data-a="end">Xem kết quả</button>`}</div>
   ${z.mode === 'thi' ? `<div class="grid">${z.ids.map((_, i) => `<button data-a="jump" data-i="${i}" class="${z.ans[i] != null ? 'has' : ''} ${i === z.i ? 'cur' : ''}" aria-label="Câu ${i + 1}">${i + 1}</button>`).join('')}</div><div class="row" style="margin-top:18px"><button data-a="end" class="yel">Nộp bài (${dn}/${N} câu đã làm)</button></div><p id="warn" role="status" class="sm"></p>` : '<p class="sm mut kbd" style="margin-top:20px">Trên máy tính: phím A–D để chọn, Enter để sang câu.</p>'}</div></div>`;
   tickClock();
@@ -411,7 +420,7 @@ let dk = today().getTime(); document.addEventListener('visibilitychange', () => 
 
 (async () => {
   try {
-    const f = async n => { const r = await fetch(`data/${n}.json`); if (!r.ok) throw r.status; return r.json(); };
+    const f = async n => { const r = await fetch(`data/${n}.json?v=4`); if (!r.ok) throw r.status; return r.json(); };
     let xh, cs, kh, tl; [xh, cs, kh, tl] = await Promise.all(['xh', 'cs', 'kh', 'tl'].map(f)); xh.clusters.forEach(c => { c.qs = c.qs.filter(q => !BO.includes(q.n)); }); xh.clusters = xh.clusters.filter(c => c.qs.length); D = {xh, cs, kh, tl};
     load(); render(); connect();
   } catch (e) { app.innerHTML = '<p class="in load">Không tải được tài liệu ôn. Hãy tải lại trang.</p>'; console.error(e); }
