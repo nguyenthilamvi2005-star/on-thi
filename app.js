@@ -211,7 +211,7 @@ function vLich() {
   const debt = PLAN.filter(p => left(p[0]) < 0).flatMap(p => p[1]).filter(t => !get('plan', t.id) && !(SUB[t.s] && left(SUB[t.s].d) < 0));
   const logs = Object.entries(ST.log).filter(e => e[1][0]).sort((a, b) => b[0] - a[0]).slice(0, 5);
   const nn = nx ? left(SUB[nx].d) : -1, td = T0 ? T0[1] : [], dn = td.filter(t => get('plan', t.id)).length, nt = td.find(t => !get('plan', t.id) && t.g);
-  app.innerHTML = `<div class="in pad home"><section class="hero"><div><p class="hi">${ME?.displayName ? 'Chào ' + esc(ME.displayName.split(' ').pop()) + '!' : 'Chào bạn!'}</p><h1>${!nx ? 'Bạn đã thi xong hết rồi' : nn ? `Còn ${nn} ngày tới buổi thi ${SUB[nx].s}` : `Hôm nay thi ${SUB[nx].s}`}</h1>
+  app.innerHTML = `<div class="in pad home">${banner()}<section class="hero"><div><p class="hi">${ME?.displayName ? 'Chào ' + esc(ME.displayName.split(' ').pop()) + '!' : 'Chào bạn!'}</p><h1>${!nx ? 'Bạn đã thi xong hết rồi' : nn ? `Còn ${nn} ngày tới buổi thi ${SUB[nx].s}` : `Hôm nay thi ${SUB[nx].s}`}</h1>
   ${nt ? `<p class="nt">Tiếp theo: ${esc(nt.t)}</p><div class="row"><button class="wh" data-a="go" data-go="${esc(nt.g)}">Học tiếp</button><button class="ol" data-a="tolich">Xem cả lịch</button></div>` : `<p class="nt">${td.length && n === 0 ? 'Bạn đã xong hết việc hôm nay.' : 'Nghỉ ngơi một chút nhé.'}</p><div class="row"><button class="ol" data-a="tolich">Xem cả lịch</button></div>`}
   ${td.length ? `<div class="hp"><div class="bar"><i id="hpb" style="width:${dn / td.length * 100}%"></i></div><span id="hpt">${dn}/${td.length} việc ${n === 0 ? 'hôm nay' : 'ngày ' + dm(T0[0])}</span></div>` : ''}</div>${T.cua}</section>
   <div class="two"><section class="card"><h2>${!T0 ? 'Đã xong lịch ôn' : n === 0 ? 'Việc hôm nay' : n === 1 ? 'Bắt đầu từ ngày mai' : 'Việc tiếp theo, ' + dm(T0[0])}</h2>${T0 ? T0[1].map(t => taskHTML(t, 'b')).join('') : '<p>Chúc bạn nghỉ ngơi thật tốt.</p>'}
@@ -226,6 +226,8 @@ function vLich() {
 function go(g) {
   const [a, b, c] = g.split(':');
   if (a === 'vd') learn(+b);
+  if (a === 'gap') nav('hoc-gap');
+  if (a === 'cau') { UI.hoc = +b; nav('van-dap'); }
   if (a === 'boc') { UI.hoc = 0; UI.scope = b === 'yeu' ? 'yeu' : 'all'; doDraw(); nav('van-dap'); }
   if (a === 'on') { UI.on = b; UI.onI = +(c || 0); nav('on-nhanh'); }
   if (a === 'bai') { UI.es = +b; UI.tab = 'dan'; nav('tu-luan'); }
@@ -255,7 +257,7 @@ function vVan() {
   if (UI.hoc && allXh().some(q => q.n === UI.hoc)) return vHoc();
   const c = [0, 0, 0, 0]; allXh().forEach(q => c[get('xh', q.n) ?? 3]++);
   const dr = UI.draw, by = n => allXh().find(q => q.n === n), cur = dr?.q.length ? by(dr.q[dr.i]) : null;
-  app.innerHTML = `<section class="draw"><div class="in"><div class="row sp"><h1>Bốc thăm vấn đáp</h1><div class="row"><label for="scope">Bốc từ</label><select id="scope"><option value="all">Tất cả</option><option value="yeu">Câu chưa thuộc</option>${D.xh.clusters.map(k => `<option value="${k.n}">${ck(k)}: ${esc(k.name)}</option>`).join('')}</select></div></div>
+  app.innerHTML = `<div class="in gap-w">${banner()}</div><section class="draw"><div class="in"><div class="row sp"><h1>Bốc thăm vấn đáp</h1><div class="row"><label for="scope">Bốc từ</label><select id="scope"><option value="all">Tất cả</option><option value="yeu">Câu chưa thuộc</option>${D.xh.clusters.map(k => `<option value="${k.n}">${ck(k)}: ${esc(k.name)}</option>`).join('')}</select></div></div>
   <div class="slips">${dr ? dr.q.map((n, i) => `<button class="slip ${i === dr.i ? 'on' : ''}" data-a="slip" data-i="${i}" aria-pressed="false"><small>${n > 100 ? 'Tình huống, 2 câu hỏi' : 'Lý thuyết'}</small><b>${sh(n)}</b><span>${esc(by(n).t)}</span><em>${get('xh', n) == null ? 'Bấm để trả lời câu này' : 'Lần trước: ' + RATE[get('xh', n)]}</em></button>`).join('') || '<p>Không còn câu nào trong nhóm này. Hãy chọn nhóm khác.</p>' : ['Lý thuyết', 'Tình huống'].map(x => `<button class="slip fold" data-a="draw" aria-label="Bốc thăm"><b>?</b><span>${x}</span></button>`).join('')}</div>
   <div class="row"><button class="yel" data-a="draw">${dr ? 'Bốc lượt mới' : 'Bốc 2 câu'}</button>${dr ? `<button data-a="clock" class="yel">${dr.end ? 'Dừng giờ' : 'Bấm giờ 15 phút'}</button><span class="clock" id="clock">${dr.end ? '' : '15:00'}</span>` : '<span class="mut">Đề gồm 1 câu lý thuyết và 1 câu tình huống.</span>'}<button class="txt" data-a="go" data-go="on:xh:${D.xh.clusters.length + 1}">Cách trả lời câu tình huống</button></div></div></section>
   ${cur ? `<section class="in ans" id="ans"><h2>${nm(cur)}. ${esc(cur.t)}</h2>${de(cur)}<div class="row"><button data-a="hint" aria-pressed="${dr.hint}">${cur.lt ? 'Gợi ý lý thuyết và các ý' : 'Gợi ý tên các ý'}</button><button data-a="ans" aria-pressed="${dr.ans}">Đáp án đầy đủ</button></div>${dr.hint ? `<ul class="hint">${cur.hint.map(h => `<li>${esc(h)}</li>`).join('')}</ul>` : ''}${dr.ans ? `<div style="margin-top:16px">${doc(cur.b)}</div>` : ''}<p style="margin:18px 0 8px">Bạn trả lời được đến đâu?</p>${rateBtns('xh', cur.n)}</section>` : ''}
@@ -368,8 +370,51 @@ function vNhanh() {
   app.innerHTML = `<div class="in pad"><h1>Ôn nhanh</h1><div class="tabs" role="group" aria-label="Môn">${ALL.map(x => `<button data-a="on" data-v="${x}" aria-pressed="${x === s}">${SUB[x].s}</button>`).join('')}</div>${tabs.length ? `<div class="tabs" role="group" aria-label="Phần" style="margin-top:-8px">${tabs.map((t, k) => `<button data-a="oni" data-i="${k}" aria-pressed="${k === i}">${esc(t)}</button>`).join('')}</div>` : ''}<div class="card">${tools()}${b}</div></div>`;
 }
 
+/* ---------- HỌC GẤP: nghe giảng từ khóa môn Xã hội học ---------- */
+const AU = new Audio(); AU.preload = 'none'; let auL = -1, auM = '', auQ = 0;
+const KE = [['17:15 – 19:00', 'Bài 1 đến 4 (22 câu lý thuyết), mỗi bài khoảng 25 phút'], ['19:00 – 19:45', 'Ăn tối, tắm. Đeo tai nghe, nghe lại "Hỏi đáp" bài 1 đến 4'], ['19:45 – 21:45', 'Bài 5 đến 9 (24 câu)'], ['21:45 – 22:00', 'Nghỉ, đi lại, uống nước'], ['22:00 – 23:15', 'Bài 10 (7 câu), bài 11 và 12 (24 tình huống)'], ['23:15 – 24:00', 'Bốc thăm 5 lượt, nói thành tiếng, chấm Chưa / Tạm / Thuộc'], ['0:00 – 5:30', 'Ngủ. Giấc ngủ giúp giữ lại những gì vừa học, đừng cắt phần này'], ['5:30 – 6:45', 'Nghe "Hỏi đáp" tốc độ 1.25 những bài còn yếu, đọc lại câu chưa thuộc'], ['6:45 – 7:30', 'Ăn sáng, đi thi. Trên đường chỉ nhẩm mẹo nhớ, không mở câu mới']];
+const banner = () => ORDER.includes('xh') && left(SUB.xh.d) >= 0 ? `<button class="gap-b" data-a="go" data-go="gap"><span class="tile">${T.i.sach}</span><span><b>Học gấp Xã hội học</b>12 bài nghe giảng theo từ khóa, mẹo nhớ và hỏi đáp</span></button>` : '';
+function vGap() {
+  const i = Math.min(UI.gl || 0, D.giang.length - 1), l = D.giang[i], by = n => allXh().find(q => q.n === n), on = auL === i;
+  const quen = [['Câu mở đầu', '"Thưa cô, em xin trả lời theo ba phần: khái niệm, các ý chính và ví dụ."'], ['Quên khái niệm', 'kể ví dụ trước, rồi nói "từ ví dụ này có thể hiểu là…".'], ['Quên ý', 'dùng ba câu hỏi. Thuyết chức năng hỏi nó để làm gì. Thuyết xung đột hỏi ai được lợi, ai bị thiệt. Tương tác biểu trưng hỏi nó có ý nghĩa gì với mọi người.'], ['Câu tình huống', 'nhắc một con số trong đề, gọi tên lý thuyết, ghép vào chi tiết, rồi nêu giải pháp cho cá nhân, gia đình hoặc nhà trường, xã hội.'], ['Cô hỏi thêm mà không biết', '"Phần này em chưa nhớ chính xác, em xin trình bày theo cách em hiểu…". Đừng im lặng, cũng đừng bịa tên tác giả.']];
+  app.innerHTML = `<div class="in pad study gap"><h1>Học gấp Xã hội học</h1><p class="lead">Mỗi câu chỉ cần nhớ vài từ khóa, một mẹo nhớ và một ví dụ. Khi thi, bạn nối các từ khóa thành lời của mình.</p>
+  <details class="card" id="gk"><summary><b>Kế hoạch từ giờ tới 8 giờ sáng ngày thi</b></summary>${KE.map(([t, x], k) => `<div class="task"><input type="checkbox" id="gt${k}" data-a="gt" data-k="t${k}" ${get('xh', 't' + k) ? 'checked' : ''}><label for="gt${k}"><span class="${get('xh', 't' + k) ? 'done' : ''}"><b>${t}</b> · ${x}</span></label></div>`).join('')}</details>
+  <details class="card"><summary><b>Khi vào phòng thi mà quên</b></summary><div class="doc"><ul>${quen.map(([a, b]) => `<li><b>${a}:</b> ${b}</li>`).join('')}</ul></div></details>
+  <div class="tabs" role="group" aria-label="Bài">${D.giang.map((x, k) => `<button data-a="gl" data-i="${k}" aria-pressed="${k === i}">Bài ${k + 1}${get('xh', 'g' + k) ? ' ✓' : ''}</button>`).join('')}</div>
+  <h2 id="gh">Bài ${i + 1}. ${esc(l.t)}</h2><ol class="buoc"><li>Nghe giảng một lượt, mắt nhìn từ khóa.</li><li>Đọc to từ khóa và mẹo nhớ từng câu.</li><li>Bấm <b>Hỏi đáp</b>: nghe câu hỏi, có 7 giây để tự nói từ khóa, rồi nghe đáp án.</li></ol>
+  <div class="row" style="margin-bottom:14px"><button class="pri" data-a="au" data-m="g">▶ Nghe giảng (${mmss(l.au.g.d)})</button><button data-a="au" data-m="h">▶ Hỏi đáp (${mmss(l.au.h.d)})</button></div>${tools()}
+  ${l.qs.map(q => `<article class="card gq ${on && auQ === q.n ? 'now' : ''}" id="g-${q.n}"><p class="kick">${nm(by(q.n))}</p><h3>${esc(by(q.n).t)}</h3><p class="meo"><b>Mẹo nhớ:</b> ${esc(q.m)}</p><div class="chips">${q.k.map(k => `<b class="kw">${esc(k)}</b>`).join('')}</div><details><summary>Lời giảng</summary><p>${esc(q.g)}</p></details><div class="row"><button data-a="aq" data-n="${q.n}">▶ Nghe câu này</button><button class="txt" data-a="go" data-go="cau:${q.n}">Đáp án đầy đủ</button></div>${rateBtns('xh', q.n)}</article>`).join('')}
+  <div class="row"><button class="pri" data-a="gdone" data-i="${i}">${i < D.giang.length - 1 ? `Xong bài ${i + 1}, sang bài ${i + 2}` : 'Xong bài cuối, đi bốc thăm'}</button></div>
+  <div class="dock aud" ${on ? '' : 'hidden'} id="aud"><button class="pri" data-a="pp" id="pp" aria-label="Phát hoặc dừng">▶</button><button data-a="sk" data-v="-1" aria-label="Câu trước">◂◂</button><button data-a="sk" data-v="1" aria-label="Câu sau">▸▸</button><span id="aut" class="sm"></span><button data-a="sp" id="sp" aria-label="Tốc độ đọc">${UI.sp || 1}x</button></div></div>`;
+  auShow();
+}
+const auCue = () => auL < 0 ? [] : D.giang[auL].au[auM].c;
+function auShow() {
+  if (route() !== 'hoc-gap' || !$('#aud')) return;
+  const on = auL === (UI.gl || 0); $('#aud').hidden = !on; if (!on) return;
+  $('#pp').textContent = AU.paused ? '▶' : '❚❚'; $('#aut').textContent = `${auM === 'g' ? 'Giảng' : 'Hỏi đáp'} ${mmss(AU.currentTime)} / ${mmss(D.giang[auL].au[auM].d)}`;
+  const c = auCue().findLast(x => x[1] <= AU.currentTime + .05), n = c ? c[0] : 0;
+  if (n !== auQ) { auQ = n; $$('.gq').forEach(x => x.classList.toggle('now', x.id === 'g-' + n)); if (n && !AU.paused) $('#g-' + n)?.scrollIntoView({block: 'start', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'}); }
+}
+function auPlay(m, at) {
+  const i = UI.gl || 0; if (auL !== i || auM !== m) { auL = i; auM = m; AU.src = `audio/${m}${i + 1}.mp3?v=8`; }
+  auQ = -1; if (!!UI.mask !== (m === 'h')) { UI.mask = m === 'h'; saveUI(); render(true); }
+  AU.currentTime = at; AU.defaultPlaybackRate = AU.playbackRate = UI.sp || 1;
+  if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({title: `Bài ${i + 1}. ${D.giang[i].t}`, artist: m === 'g' ? 'Nghe giảng' : 'Hỏi đáp', album: 'Xã hội học đại cương'});
+  AU.play().catch(e => { const t = $('#aut'); if (t && e.name !== 'AbortError') t.textContent = 'Chưa phát được, hãy bấm lại nút phát.'; }); auShow();
+}
+const glTo = i => { UI.gl = i; UI.mask = false; saveUI(); render(true); $('#gh').scrollIntoView(); };
+const GA = {
+  gl: d => glTo(+d.i), au: d => auPlay(d.m, 0), aq: d => auPlay('g', D.giang[UI.gl || 0].au.g.c.find(x => x[0] === +d.n)[1]),
+  pp: () => { if (AU.paused) AU.play().catch(() => {}); else AU.pause(); },
+  sp: () => { const l = [1, 1.25, 1.5, .85]; UI.sp = l[(l.indexOf(UI.sp || 1) + 1) % 4]; AU.defaultPlaybackRate = AU.playbackRate = UI.sp; saveUI(); $('#sp').textContent = UI.sp + 'x'; },
+  sk: d => { const c = auCue(), k = c.findLastIndex(x => x[1] <= AU.currentTime + .05) + +d.v; AU.currentTime = c[Math.max(0, Math.min(c.length - 1, k))][1]; auShow(); },
+  gdone: d => { put('xh', 'g' + d.i, 1); AU.pause(); if (+d.i < D.giang.length - 1) glTo(+d.i + 1); else { UI.mask = false; go('boc'); } }
+};
+['timeupdate', 'play', 'pause', 'ended'].forEach(e => AU.addEventListener(e, auShow));
+
 /* ---------- điều hướng và sự kiện ---------- */
-const V = {'lich': vLich, 'van-dap': vVan, 'trac-nghiem': vTrac, 'tu-luan': vLuan, 'on-nhanh': vNhanh};
+const V = {'lich': vLich, 'van-dap': vVan, 'trac-nghiem': vTrac, 'tu-luan': vLuan, 'on-nhanh': vNhanh, 'hoc-gap': vGap};
 const route = () => { const h = location.hash.slice(1); return V[h] ? h : 'lich'; };
 function render(keep) {
   const y = scrollY, r = route(); clearInterval(clock);
@@ -385,6 +430,7 @@ $('#nav').addEventListener('click', e => { const a = e.target.closest('a'); if (
 app.addEventListener('click', e => {
   const w = e.target.closest('.mask .kw'); if (w) { w.classList.toggle('on'); return; }
   const b = e.target.closest('[data-a]'); if (!b || b.type === 'checkbox') return; const d = b.dataset, z = UI.quiz;
+  if (GA[d.a]) return GA[d.a](d);
   ({
     form: () => { UI.form = true; UI.edit = false; saveUI(); render(); }, formx: () => { UI.form = false; saveUI(); render(); }, edit: () => { UI.edit = !UI.edit; saveUI(); render(true); },
     del: () => { setTasks(TASKS.filter(t => t.id !== d.k)); render(true); },
@@ -417,6 +463,7 @@ app.addEventListener('change', e => {
   if (t.closest('#form')) check();
   if (d.a === 'ed') { const v = d.f === 'h' ? Math.min(600, Math.max(5, +t.value || 30)) / 60 : t.value.trim(); if (v) setTasks(TASKS.map(x => x.id === d.k ? {...x, [d.f]: v} : x)); if (d.f === 'd' || !v) render(true); }
   if (d.a === 'tick') { put('plan', d.k, t.checked ? 1 : null); $$(`[data-a=tick]`).filter(x => x.dataset.k === d.k).forEach(x => { x.checked = t.checked; $('span', x.nextElementSibling).className = t.checked ? 'done' : ''; }); if ($('#hpb')) { const l = PLAN.find(p => left(p[0]) >= 0 && p[1].length)[1], k = l.filter(x => get('plan', x.id)).length; $('#hpb').style.width = k / l.length * 100 + '%'; $('#hpt').textContent = $('#hpt').textContent.replace(/^\d+/, k); } }
+  if (d.a === 'gt') { put('xh', d.k, t.checked ? 1 : null); $('span', t.nextElementSibling).className = t.checked ? 'done' : ''; }
   if (d.a === 'ck') { const k = 'k' + UI.es, o = {...get('nhap', k)}; o[d.i] = t.checked; put('nhap', k, o); const c = $$('[data-a=ck]'); $('#ckn').textContent = `${c.filter(x => x.checked).length}/${c.length} ý`; }
   if (t.id === 'scope') { UI.scope = t.value; saveUI(); } if (t.id === 'cnt-q') { UI.cnt = +t.value; saveUI(); } if (t.id === 'mins') { UI.mins = +t.value; saveUI(); }
 });
@@ -436,8 +483,8 @@ let dk = today().getTime(); document.addEventListener('visibilitychange', () => 
 
 (async () => {
   try {
-    const f = async n => { const r = await fetch(`data/${n}.json?v=7`); if (!r.ok) throw r.status; return r.json(); };
-    const [xh, cs, kh, tl, th] = await Promise.all(['xh', 'cs', 'kh', 'tl', 'th'].map(f)); xh.clusters.forEach(c => { c.qs = c.qs.filter(q => !BO.includes(q.n)); }); xh.clusters = [...xh.clusters.filter(c => c.qs.length), ...th.clusters]; xh.guide = th.guide; D = {xh, cs, kh, tl};
+    const f = async n => { const r = await fetch(`data/${n}.json?v=8`); if (!r.ok) throw r.status; return r.json(); };
+    const [xh, cs, kh, tl, th, giang] = await Promise.all(['xh', 'cs', 'kh', 'tl', 'th', 'giang'].map(f)); xh.clusters.forEach(c => { c.qs = c.qs.filter(q => !BO.includes(q.n)); }); xh.clusters = [...xh.clusters.filter(c => c.qs.length), ...th.clusters]; xh.guide = th.guide; D = {xh, cs, kh, tl, giang};
     load(); render(); connect();
   } catch (e) { app.innerHTML = '<p class="in load">Không tải được tài liệu ôn. Hãy tải lại trang.</p>'; console.error(e); }
 })();

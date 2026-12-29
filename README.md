@@ -34,3 +34,5 @@ Khi `config.js` còn là `null`, web vẫn dùng được nhưng tiến độ ch
 - `vendor/firebase.js`: thư viện Firebase đóng gói sẵn
 
 Khi sửa `app.js` hoặc `style.css`, tăng số `?v=` trong `index.html` để trình duyệt tải bản mới.
+
+Giọng đọc trong `audio/` tạo bằng Piper, giọng `vi_VN-vais1000-medium`, dữ liệu VAIS-1000 (CC BY 4.0).
