@@ -8,7 +8,7 @@
   function work(s, D, skip) {
     const o = [], p = (id, h, t, g) => { id = 'g:' + s + ':' + id; if (!skip(id)) o.push({id, s, h: five(h), t, g}); };
     if (s === 'xh') {
-      D.xh.clusters.forEach(c => p('c' + c.n, Math.max(.5, c.qs.length / (c.th ? 8 : 6)), c.th ? `Luyện nhóm tình huống ${c.n - 20}: ${c.name} (${c.qs.length} câu)` : `Học cụm ${c.n}: ${c.name} (${c.qs.length} câu)`, 'vd:' + c.n));
+      D.xh.clusters.filter(c => !c.old).forEach(c => p('c' + c.n, Math.max(.5, c.qs.length / 6), c.th ? `Luyện nhóm tình huống ${c.n - 30}: ${c.name} (${c.qs.length} câu)` : `Học cụm ${c.n}: ${c.name} (${c.qs.length} câu)`, 'vd:' + c.n));
       p('b1', .5, 'Bốc thăm 3 lượt (1 lý thuyết, 1 tình huống), tự chấm Thuộc / Tạm / Chưa', 'boc'); p('b2', 1, 'Bốc thăm 5 lượt, chỉ lấy câu chưa thuộc', 'boc:yeu'); p('b3', .5, 'Đọc lại đáp án các câu chưa thuộc', 'on:xh:0');
     } else if (s === 'cs') {
       D.cs.qs.forEach(q => p('h' + q.n, 1, `Học câu ${q.n}: ${q.t.length > 90 ? q.t.slice(0, 88).replace(/\s\S*$/, '') + '…' : q.t.replace(/\.$/, '')}`, 'bai:' + q.n));
