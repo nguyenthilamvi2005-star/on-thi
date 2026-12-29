@@ -385,7 +385,7 @@ function vGap() {
   <div class="row" style="margin-bottom:14px">${l.au.s ? `<button class="pri" data-a="au" data-m="s">▶ Nghe giảng kỹ (${mmss(l.au.s.d)})</button><button data-a="au" data-m="g">▶ Ôn lướt (${mmss(l.au.g.d)})</button>` : `<button class="pri" data-a="au" data-m="g">▶ Nghe giảng (${mmss(l.au.g.d)})</button>`}<button data-a="au" data-m="h">▶ Hỏi đáp (${mmss(l.au.h.d)})</button></div>${tools()}${l.i ? `<p class="lead">${esc(l.i)}</p>` : ''}
   ${l.qs.map(q => `<article class="card gq ${on && auQ === q.n ? 'now' : ''}" id="g-${q.n}"><p class="kick">${nm(by(q.n))}</p><h3>${esc(by(q.n).t)}</h3>${sau(q)}<p class="meo"><b>Mẹo nhớ:</b> ${esc(q.m)}</p><div class="chips">${q.k.map(k => `<b class="kw">${esc(k)}</b>`).join('')}</div>${q.s ? '' : `<details><summary>Lời giảng</summary><p>${esc(q.g)}</p></details>`}<div class="row"><button data-a="aq" data-n="${q.n}">▶ Nghe câu này</button><button class="txt" data-a="go" data-go="cau:${q.n}">Đáp án đầy đủ</button></div>${rateBtns('xh', q.n)}</article>`).join('')}
   <div class="row"><button class="pri" data-a="gdone" data-i="${i}">${i < D.giang.length - 1 ? `Xong bài ${i + 1}, sang bài ${i + 2}` : 'Xong bài cuối, đi bốc thăm'}</button></div>
-  <div class="dock aud" ${on ? '' : 'hidden'} id="aud"><button class="pri" data-a="pp" id="pp" aria-label="Phát hoặc dừng">▶</button><button data-a="sk" data-v="-1" aria-label="Câu trước">◂◂</button><button data-a="sk" data-v="1" aria-label="Câu sau">▸▸</button><span id="aut" class="sm"></span><button data-a="sp" id="sp" aria-label="Tốc độ đọc">${UI.sp || 1}x</button></div></div>`;
+  <div class="dock aud" ${on ? '' : 'hidden'} id="aud"><div class="aud-t"><input type="range" id="aur" min="0" max="100" step="1" value="0" aria-label="Kéo để tua"><span id="aut" class="sm"></span></div><button data-a="sk" data-v="-1" aria-label="Câu trước" title="Câu trước">|◂</button><button data-a="s10" data-v="-10" aria-label="Lùi 10 giây">−10s</button><button class="pri" data-a="pp" id="pp" aria-label="Phát hoặc dừng">▶</button><button data-a="s10" data-v="10" aria-label="Tới 10 giây">+10s</button><button data-a="sk" data-v="1" aria-label="Câu sau" title="Câu sau">▸|</button><button data-a="sp" id="sp" aria-label="Tốc độ đọc">${UI.sp || 1}x</button></div></div>`;
   auShow();
 }
 const sau = q => q.s ? `<details class="sau" ${UI.mask ? '' : 'open'}><summary>Bài giảng</summary>${q.s.p.map((p, j) => `<p id="m-${q.n}-${j}">${esc(p).replace(/\{/g, '<b>').replace(/\}/g, '</b>')}</p>`).join('')}</details><div class="nho" id="m-${q.n}-r"><b>Cần nhớ</b><ul>${q.s.r.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div><details class="hoi" id="m-${q.n}-h"><summary><b>Nếu cô hỏi thêm:</b> ${esc(q.s.h)}</summary><p>${esc(q.s.d)}</p></details>` : '';
@@ -396,6 +396,7 @@ function auShow() {
   if (route() !== 'hoc-gap' || !$('#aud')) return;
   const on = auL === (UI.gl || 0); $('#aud').hidden = !on; if (!on) return;
   $('#pp').textContent = AU.paused ? '▶' : '❚❚'; $('#aut').textContent = `${auMode[auM]} ${mmss(AU.currentTime)} / ${mmss(D.giang[auL].au[auM].d)}`;
+  const r = $('#aur'); r.max = D.giang[auL].au[auM].d; r.value = AU.currentTime; r.setAttribute('aria-valuetext', mmss(AU.currentTime));
   const c = auCue().findLast(x => x[1] <= AU.currentTime + .05), n = c ? c[0] : 0;
   if (n !== auQ) { auQ = n; $$('.gq').forEach(x => x.classList.toggle('now', x.id === 'g-' + n)); if (n && !AU.paused) $('#g-' + n)?.scrollIntoView({block: 'start', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'}); }
   const pc = (D.giang[auL].au[auM].m || []).findLast(x => x[1] <= AU.currentTime + .05), pid = pc && +pc[0].split('-')[0] === n ? pc[0] : '';
@@ -406,14 +407,18 @@ function auShow() {
   }
 }
 function auPlay(m, at) {
-  const i = UI.gl || 0; if (auL !== i || auM !== m) { auL = i; auM = m; AU.src = `audio/${m}${i + 1}.mp3?v=9`; }
+  const i = UI.gl || 0; if (auL !== i || auM !== m) { auL = i; auM = m; AU.src = `audio/${m}${i + 1}.mp3?v=10`; }
   auQ = -1; if (!!UI.mask !== (m === 'h')) { UI.mask = m === 'h'; saveUI(); render(true); }
   AU.currentTime = at; AU.defaultPlaybackRate = AU.playbackRate = UI.sp || 1;
   if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({title: `Bài ${i + 1}. ${D.giang[i].t}`, artist: auMode[m], album: 'Xã hội học đại cương'});
   AU.play().catch(e => { const t = $('#aut'); if (t && e.name !== 'AbortError') t.textContent = 'Chưa phát được, hãy bấm lại nút phát.'; }); auShow();
 }
 const glTo = i => { UI.gl = i; UI.mask = false; saveUI(); render(true); $('#gh').scrollIntoView(); };
+const seek = t => { if (auL < 0) return; AU.currentTime = Math.max(0, Math.min(D.giang[auL].au[auM].d - 1, t)); auShow(); };
+addEventListener('input', e => { if (e.target.id === 'aur') seek(+e.target.value); });
+if ('mediaSession' in navigator) for (const [k, v] of [['seekbackward', -10], ['seekforward', 10]]) try { navigator.mediaSession.setActionHandler(k, () => seek(AU.currentTime + v)); } catch {}
 const GA = {
+  s10: d => seek(AU.currentTime + +d.v),
   gl: d => glTo(+d.i), au: d => auPlay(d.m, 0), aq: d => { const a = D.giang[UI.gl || 0].au, m = a.s ? 's' : 'g'; auPlay(m, a[m].c.find(x => x[0] === +d.n)[1]); },
   pp: () => { if (AU.paused) AU.play().catch(() => {}); else AU.pause(); },
   sp: () => { const l = [1, 1.25, 1.5, .85]; UI.sp = l[(l.indexOf(UI.sp || 1) + 1) % 4]; AU.defaultPlaybackRate = AU.playbackRate = UI.sp; saveUI(); $('#sp').textContent = UI.sp + 'x'; },
@@ -492,7 +497,7 @@ let dk = today().getTime(); document.addEventListener('visibilitychange', () => 
 
 (async () => {
   try {
-    const f = async n => { const r = await fetch(`data/${n}.json?v=9`); if (!r.ok) throw r.status; return r.json(); };
+    const f = async n => { const r = await fetch(`data/${n}.json?v=10`); if (!r.ok) throw r.status; return r.json(); };
     const [xh, cs, kh, tl, th, giang] = await Promise.all(['xh', 'cs', 'kh', 'tl', 'th', 'giang'].map(f)); xh.clusters.forEach(c => { c.qs = c.qs.filter(q => !BO.includes(q.n)); }); xh.clusters = [...xh.clusters.filter(c => c.qs.length), ...th.clusters]; xh.guide = th.guide; D = {xh, cs, kh, tl, giang};
     load(); render(); connect();
   } catch (e) { app.innerHTML = '<p class="in load">Không tải được tài liệu ôn. Hãy tải lại trang.</p>'; console.error(e); }
