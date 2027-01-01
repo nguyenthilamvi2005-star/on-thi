@@ -32,9 +32,14 @@ Khi `config.js` còn là `null`, web vẫn dùng được nhưng tiến độ ch
 - `lotrinh.js`: xếp từng việc vào giờ rảnh theo môn, ngày thi, giờ bận, số giờ tối đa mỗi ngày; dời việc bị lỡ
 - `hinh.js`: hình minh họa trong bài giảng, tự vẽ bằng SVG
 - `data/hoc_<môn>.json`, `audio/hoc/`: bài giảng ở trang Học, gồm lời giảng, mốc thời gian và giọng đọc
+- `data/luyen.json`: câu trắc nghiệm nào thuộc đoạn giảng nào, các ô điền từ khóa và dàn ý của 9 câu tự luận
 - `data/`, `img/`: nội dung ôn thi
 - `vendor/firebase.js`: thư viện Firebase đóng gói sẵn
 
 Khi sửa `app.js` hoặc `style.css`, tăng số `?v=` trong `index.html` để trình duyệt tải bản mới.
 
 Giọng đọc trong `audio/` tạo bằng Piper, giọng `vi_VN-vais1000-medium`, dữ liệu VAIS-1000 (CC BY 4.0).
+
+## Cách hẹn ôn lại trắc nghiệm
+
+Câu sai quay lại sau 3 câu rồi hỏi lại hôm sau. Hôm sau đúng và chắc thì hẹn ba ngày sau, đúng lần nữa thì tính là vững. Câu đoán trúng cũng hẹn hôm sau. Ngày hẹn không vượt quá ngày trước buổi thi.
