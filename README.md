@@ -1,6 +1,6 @@
 # Ôn thi cuối kỳ
 
-Web tĩnh ôn thi 3 môn (Xã hội học đã thi xong, đang ẩn bằng `AN` trong `app.js`). Mỗi người tự lập lộ trình (môn, ngày thi, số giờ mỗi ngày) và lưu tiến độ riêng.
+Web tĩnh ôn thi 3 môn (Xã hội học đã thi xong, đang ẩn bằng `AN` trong `app.js`). Mỗi người tự lập lộ trình (môn, ngày thi, giờ bận trong tuần, số giờ mỗi ngày) và lưu tiến độ riêng.
 
 ## 1. Bật web
 
@@ -28,8 +28,8 @@ Khi `config.js` còn là `null`, web vẫn dùng được nhưng tiến độ ch
 ## Các tệp
 
 - `app.js`, `style.css`, `index.html`: giao diện
-- `tranh.js`: tranh hoa và biểu tượng
-- `lotrinh.js`: chia lịch theo môn, ngày thi, số giờ
+- `tranh.js`: tranh gấu, thỏ và biểu tượng, tự vẽ bằng SVG
+- `lotrinh.js`: xếp từng việc vào giờ rảnh theo môn, ngày thi, giờ bận, số giờ tối đa mỗi ngày; dời việc bị lỡ
 - `data/`, `img/`: nội dung ôn thi
 - `vendor/firebase.js`: thư viện Firebase đóng gói sẵn
 
