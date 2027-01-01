@@ -14,14 +14,14 @@
       D.cs.qs.forEach(q => p('h' + q.n, 1, `Học câu ${q.n}: ${q.t.length > 90 ? q.t.slice(0, 88).replace(/\s\S*$/, '') + '…' : q.t.replace(/\.$/, '')}`, 'bai:' + q.n));
       D.cs.qs.forEach(q => p('v' + q.n, .75, `Viết tính giờ câu ${q.n}, chấm theo dàn ý`, 'bai:' + q.n)); p('on', 1, 'Viết nhanh dàn ý cả 9 câu, mỗi câu 5 phút', 'on:cs');
     } else {
-      const n = D[s].ch.map((_, c) => D[s].q.filter(q => q.c === c).length), th = s === 'kh' ? [] : [[1, .5], [2, 1.5], [3, 1], [4, .75], [5, 1.5]];
+      const n = D[s].ch.map((_, c) => D[s].q.filter(q => q.c === c).length), bo = s === 'kh' || s === 'tl';
       const ly = (i, x) => p('l' + i, x[1], `Đọc lý thuyết ${D[s].th[x[0] - 1].t.replace(/^(Chương|Phụ)/, m => m.toLowerCase())}`, `on:${s}:${x[0]}`);
-      /* Câu hỏi Khoa học nhận thức xếp theo 4 bộ trộn chương, nên đọc hết lý thuyết trước. */
+      /* Câu hỏi xếp theo bộ, trộn chương, nên đọc hết lý thuyết trước. */
       if (s === 'kh') [[0, 1, .5], [1, 2, 1.5], [3, 3, 1], [4, 4, .5], [5, 5, .25]].forEach(([i, ...x]) => ly(i, x));
+      if (s === 'tl') { [[0, 1, .5], [1, 2, 1.5], [2, 3, 1], [3, 4, .75], [4, 5, 1.5]].forEach(([i, ...x]) => ly(i, x)); p('k', 1, 'Học bảng 100 khái niệm, chìa khóa của 400 câu Bộ 3', 'on:tl:6'); }
       D[s].ch.forEach((c, i) => {
         const nm = c.split('. ')[0];
-        if (th[i]) ly(i, th[i]);
-        const k = Math.ceil(n[i] / 30); for (let j = 0; j < k; j++) p(`${s === 'kh' ? 'b' : 'q'}${i}.${j}`, n[i] / k / 45, `Luyện ${s === 'kh' ? 'trắc nghiệm ' + nm.toLowerCase() : 'câu hỏi ' + nm}${k > 1 ? `, phần ${j + 1}/${k}` : ''} (${Math.floor(n[i] * (j + 1) / k) - Math.floor(n[i] * j / k)} câu)`, `tn:${s}:${i}`);
+        const k = Math.ceil(n[i] / (s === 'tl' && i > 1 ? 60 : 30)); for (let j = 0; j < k; j++) p(`${bo ? 'b' : 'q'}${i}.${j}`, n[i] / k / (s === 'tl' && i > 1 ? 80 : 45), `Luyện ${bo ? 'trắc nghiệm ' + c.replace(/^Bộ/, 'bộ').replace(/^(bộ [12])\..*/, '$1') : 'câu hỏi ' + nm}${k > 1 ? `, phần ${j + 1}/${k}` : ''} (${Math.floor(n[i] * (j + 1) / k) - Math.floor(n[i] * j / k)} câu)`, `tn:${s}:${i}`);
       });
       if (s === 'kh') { p('d1', 1.25, 'Làm đề thi thử số 1, xem lại câu sai', 'de:0'); p('d2', 1.25, 'Làm đề thi thử số 2, mục tiêu từ 45/50 câu', 'de:1'); } else p('d1', 1.25, 'Làm đề ngẫu nhiên 50 câu, xem lại câu sai', 'de:tl');
       p('s', .5, 'Làm lại các câu từng sai', 'sai:' + s); p('o', .5, 'Đọc trang tổng ôn', `on:${s}:0`);
