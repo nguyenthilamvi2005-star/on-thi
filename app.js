@@ -226,6 +226,7 @@ const FA = {
     if (!d || d < N.d) m.textContent = 'Chọn hôm nay hoặc một ngày sắp tới.'; else if (a == null || b - a < 30) m.textContent = 'Giờ kết thúc phải sau giờ bắt đầu ít nhất 30 phút. Học tới nửa đêm thì nhập 00:00.';
     else if (d === N.d && b - Math.max(a, N.m) < 30) m.textContent = 'Khoảng giờ này hôm nay đã qua hoặc sắp hết.'; else xepRn({d, a, b});
   },
+  dahoc: d => { UI.daHoc = [...(UI.daHoc || []), d.k]; saveUI(); render(true); },
   chua: d => {
     const t = TASKS.find(x => x.id === d.k), c = get('cfg', 'o'), N = now(); if (!t) return; put('plan', t.id, null);
     if (c.ban) { const o = {...c, rn: rnCon(c), start: c.start < N.d ? N.d : c.start}, {l} = build(o), x = l.find(y => y.id === t.id || y.id.startsWith(t.id + '~')); put('cfg', 'o', o); setTasks(l); UI.bq = ''; UI.bao = `Đã trả lại "${t.t}" và xếp lại lịch. ${x?.d ? `Việc này học lúc ${hm(x.a)} ${x.d === N.d ? 'hôm nay' : 'ngày ' + dm(x.d)}.` : 'Việc này chưa có chỗ, xem ở phần kế hoạch bên dưới.'}`; }
@@ -324,6 +325,8 @@ function vLich() {
   }).join('');
   const T0 = PLAN.find(p => left(p[0]) >= 0 && p[1].length), n = T0 ? left(T0[0]) : 0, lt = lo(), nt = keTiep(), xep = TASKS.filter(t => !t.d && !get('plan', t.id) && conThi(t));
   const daX = TASKS.filter(t => t.id.startsWith('g:') && SUB[t.s] && get('plan', t.id) && conThi(t));
+  /* phần lý thuyết đã tick từ hôm trước nhưng chưa nghe hết bài giảng: hỏi lại ngay đầu trang */
+  const ngo = daX.filter(t => { const m = /^g:(kh|tl|cs):[lh](\d+)(~\d+)?$/.exec(t.id); if (!m || tickDay(t.id) >= N.d || (UI.daHoc || []).includes(t.id)) return false; const l = m[1] === 'cs' ? [+m[2]] : m[1] === 'tl' ? bgTl(t) : KC.kh[+m[2] + 1]; return !!l && !l.every(n => bx(m[1], n)); });
   const logs = Object.entries(ST.log).filter(e => e[1][0]).sort((a, b) => b[0] - a[0]).slice(0, 5);
   const nn = nx ? left(SUB[nx].d) : -1, td = T0 ? T0[1] : [], dn = td.filter(t => get('plan', t.id)).length;
   const luc = !nt ? '' : nt.a == null ? (nt.d === N.d ? 'Hôm nay' : left(nt.d) === 1 ? 'Ngày mai' : 'Ngày ' + dm(nt.d)) : nt.d === N.d ? nt.a <= N.m ? `Đang tới giờ, học đến ${hm(het(nt))}` : `Lúc ${hm(nt.a)} hôm nay` : `${left(nt.d) === 1 ? 'Ngày mai' : 'Ngày ' + dm(nt.d)} lúc ${hm(nt.a)}`;
@@ -333,6 +336,7 @@ function vLich() {
   const g0 = new Date().getHours(), buoi = g0 < 11 ? 'buổi sáng' : g0 < 14 ? 'buổi trưa' : g0 < 18 ? 'buổi chiều' : 'buổi tối', pc = td.length ? Math.round(dn / td.length * 100) : 0, tong = td.reduce((a, t) => a + t.h, 0), xong = td.filter(t => get('plan', t.id)).reduce((a, t) => a + t.h, 0);
   app.innerHTML = `<div class="in pad home">${banner()}<div class="chao"><div><h1>Chào ${buoi}${ME?.displayName ? ', ' + esc(ME.displayName.split(' ').pop()) : ''}! ${T.sao}</h1><p>${nx ? nn ? `Còn <b>${nn} ngày</b> tới buổi thi ${SUB[nx].s}. Từng chút một là được.` : `Hôm nay thi ${SUB[nx].s}. Bình tĩnh và tự tin nhé.` : 'Bạn đã thi xong hết rồi. Nghỉ ngơi thật tốt nhé.'}</p></div>${T.may}</div>
   ${UI.bao ? `<p class="nhac ok" role="status">${esc(UI.bao)}</p>` : ''}
+  ${ngo.length ? `<section class="nhac ngo"><h2>Bạn đã học ${ngo.length > 1 ? 'các phần' : 'phần'} này chưa?</h2><p>Web đang ghi là đã xong nên không xếp vào lịch, nhưng bạn chưa nghe hết bài giảng của phần này.</p>${ngo.map(t => `<div class="dax"><span><b>${esc(t.t)}</b><small>${SUB[t.s].s} · tick ngày ${dm(tickDay(t.id))}</small></span><span class="row"><button class="pri" data-a="chua" data-k="${esc(t.id)}">Chưa học, xếp lại lịch</button><button data-a="dahoc" data-k="${esc(t.id)}">Đã học rồi</button></span></div>`).join('')}</section>` : ''}
   ${UI.rn && nx ? rnHTML() : ''}
   ${!O.ban && nx && !UI.rn ? '<section class="nhac"><p><b>Lịch của bạn chưa có giờ cụ thể.</b> Cho web biết giờ bận trong tuần để xếp từng việc vào lúc bạn rảnh.</p><div class="row"><button class="pri" data-a="form">Chọn giờ bận</button></div></section>' : ''}
   ${doi && !UI.rn ? `<section class="nhac"><p><b>Bạn lỡ ${lt.length} việc${lt.every(t => t.d === N.d) ? ' hôm nay' : ''}.</b> ${d0 ? `Xếp lại từ ${hm(d0.a)} ${d0.d === N.d ? 'hôm nay' : left(d0.d) === 1 ? 'ngày mai' : 'ngày ' + dm(d0.d)}?${doi.con.length ? ` Có ${doi.con.length} việc không còn chỗ trống.` : ''}` : 'Các khoảng trống đã hết, nên xếp lại cả lịch.'}</p><div class="row">${d0 ? '<button class="pri" data-a="doilo">Xếp lại việc bị lỡ</button>' : ''}<button ${d0 ? '' : 'class="pri" '}data-a="redo-plan">Xếp lại cả lịch</button><button class="txt" data-a="boqua">Bỏ qua</button></div></section>` : ''}
@@ -752,7 +756,7 @@ const KC = {kh: {1: [1, 2], 2: [3, 4, 5], 3: [6, 7], 4: [8]}, tl: {1: [1], 2: [5
 const CB = {tl: [1, 3, 2, 3, 2, 2, 6, 5, 4, 5]}, chuong = (s, n) => s === 'tl' ? CB.tl[n - 1] : +Object.keys(KC.kh).find(c => KC.kh[c].includes(n)); /* bài giảng → phần lý thuyết */
 let hT = 0, hS = -1, hSrc = '', hDay = false, hLuu = 0, hXep = null, hLoi = false, hGo = null, hTam = false; /* hTam: đang nghe lại một đoạn, không ghi đè chỗ học dở */
 const bai = () => { const [s, n] = (UI.bai || '').split(':'); return DH[s]?.find(x => x.n === +n); }, bk = () => 'h:' + UI.bai, bx = (s, n) => get('nhap', `x:${s}:${n}`);
-async function napHoc(s) { if (DH[s] || !BG[s]) return; try { const r = await fetch(`data/hoc_${s}.json?v=20`); if (!r.ok) throw r.status; DH[s] = await r.json(); } catch (e) { DH[s] = null; hLoi = true; console.warn(e); } if (route() === 'hoc') render(); }
+async function napHoc(s) { if (DH[s] || !BG[s]) return; try { const r = await fetch(`data/hoc_${s}.json?v=21`); if (!r.ok) throw r.status; DH[s] = await r.json(); } catch (e) { DH[s] = null; hLoi = true; console.warn(e); } if (route() === 'hoc') render(); }
 const phut = d => Math.max(1, Math.round(d / 60)) + ' phút';
 function vBaiGiang() {
   const m = (UI.bai || '').split(':')[0], s = m && BG[m] ? m : BG[UI.hs] ? UI.hs : SUB[UI.hs] ? UI.hs : ORDER.find(x => BG[x] && left(SUB[x].d) >= 0) || Object.keys(BG)[0];
@@ -927,7 +931,7 @@ let dk = today().getTime(); document.addEventListener('visibilitychange', () => 
 
 (async () => {
   try {
-    const f = async n => { const r = await fetch(`data/${n}.json?v=20`); if (!r.ok) throw r.status; return r.json(); };
+    const f = async n => { const r = await fetch(`data/${n}.json?v=21`); if (!r.ok) throw r.status; return r.json(); };
     const [cs, kh, tl, ly, the] = await Promise.all(['cs', 'kh', 'tl', 'luyen', 'the'].map(f)); D = {cs, kh, tl, ly, the};
     if (SUB.xh) { const [xh, th, giang] = await Promise.all(['xh', 'th', 'giang'].map(f)); xh.clusters.forEach(c => { c.qs = c.qs.filter(q => !BO.includes(q.n)); }); xh.clusters = [...xh.clusters.filter(c => c.qs.length), ...th.clusters]; xh.guide = th.guide; Object.assign(D, {xh, giang}); }
     load(); render(); readMo(); connect();
