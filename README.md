@@ -30,6 +30,8 @@ Khi `config.js` còn là `null`, web vẫn dùng được nhưng tiến độ ch
 - `app.js`, `style.css`, `index.html`: giao diện
 - `tranh.js`: tranh gấu, thỏ và biểu tượng, tự vẽ bằng SVG
 - `lotrinh.js`: xếp từng việc vào giờ rảnh theo môn, ngày thi, giờ bận, số giờ tối đa mỗi ngày; dời việc bị lỡ
+- `hinh.js`: hình minh họa trong bài giảng, tự vẽ bằng SVG
+- `data/hoc_<môn>.json`, `audio/hoc/`: bài giảng ở trang Học, gồm lời giảng, mốc thời gian và giọng đọc
 - `data/`, `img/`: nội dung ôn thi
 - `vendor/firebase.js`: thư viện Firebase đóng gói sẵn
 
