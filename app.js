@@ -91,8 +91,8 @@ async function connect() {
 }
 document.addEventListener('click', e => { if (e.target.id === 'in' || e.target.dataset?.a === 'login') login(); if (e.target.id === 'out') logout(); });
 document.addEventListener('visibilitychange', () => { if (document.hidden && dirty.size) { clearTimeout(timer); flush(); } });
-const busy = () => (route() === 'hoc' && !!UI.bai) || (route() === 'lich' && (UI.edit || UI.form)) || (route() === 'trac-nghiem' && UI.quiz) || (route() === 'tu-luan' && UI.es) || (route() === 'van-dap' && (UI.draw || UI.hoc || $('details[open]'))) || !!document.activeElement?.matches('textarea, select, input:not([type=checkbox]):not([type=radio])');
-let CHO = false; /* có dữ liệu mới từ máy khác nhưng người dùng đang gõ: vẽ lại khi gõ xong */
+const busy = () => (route() === 'hoc' && !!UI.bai) || (route() === 'lich' && (UI.edit || UI.form || TRG)) || (route() === 'trac-nghiem' && UI.quiz) || (route() === 'tu-luan' && UI.es) || (route() === 'van-dap' && (UI.draw || UI.hoc || $('details[open]'))) || !!document.activeElement?.matches('textarea, select, input:not([type=checkbox]):not([type=radio])');
+let TRG = false; let CHO = false; /* có dữ liệu mới từ máy khác nhưng người dùng đang gõ: vẽ lại khi gõ xong */
 addEventListener('focusout', () => setTimeout(() => { if (CHO && !busy()) { CHO = false; render(true); } }, 200));
 
 /* ---------- lộ trình riêng ---------- */
@@ -205,6 +205,31 @@ function rnHTML() {
   const z = UI.rn, co = rnCon(get('cfg', 'o')).some(x => x.d === z.d);
   return `<section class="nhac rn" id="rn"><h2>Giờ học riêng cho một ngày</h2><p>Chỉ đổi đúng ngày này rồi xếp lại các việc chưa làm. Việc đã tick được giữ nguyên.</p><div class="row"><label>Ngày <input type="date" id="rnd" value="${z.d}" min="${iso(today())}"></label><label>Rảnh từ <input type="time" id="rna" value="${ti(z.a)}"></label><label>đến <input type="time" id="rnb" value="${ti(z.b)}"></label></div><p class="sm mut" id="rnt"></p><p class="sm" id="rnm" role="alert"></p><div class="row"><button class="pri" data-a="rngo">Xếp lại lịch</button>${co ? '<button data-a="rnxoa">Bỏ giờ riêng ngày này</button>' : ''}<button data-a="rnx">Hủy</button></div></section>`;
 }
+/* những ngày sắp tới không xếp được việc nào vì bận kín hoặc đang để nghỉ */
+function trongNgay() {
+  const o = get('cfg', 'o'); if (!o?.ban) return []; const e = Object.values(o.subs).sort().pop(), r = []; 
+  for (let d = addDay(iso(today()), 1); d < e; d = addDay(d, 1)) if (!Object.values(o.subs).includes(d) && !TASKS.some(t => t.d === d) && freeDay(o, d) < 30) r.push(d);
+  return r;
+}
+const vsTrong = (o, w) => o.rest?.includes(w) ? 'đang để là ngày nghỉ' : 'đang bận ' + tobBan(o.ban[w] || [], 0, 0).filter(x => x[1] > x[0]).map(([a, b]) => `${hm(a)}–${b === 1440 ? '24:00' : hm(b)}`).join(', ');
+function trongHTML() {
+  const o = get('cfg', 'o'), l = trongNgay(), k = l.join(); if (!l.length || UI.boTrong === k) return '';
+  const W = TUAN.filter(w => l.some(d => day(d).getDay() === w));
+  return `<section class="nhac trg" id="trg"><h2>${l.length} ngày sắp tới chưa có giờ học</h2><p>Các ngày ${l.map(dm).join(', ')} đang bận kín hoặc để nghỉ, nên web không xếp được việc nào. Chọn ngày và giờ bạn học được, web sẽ xếp lại cả lịch.</p>${W.map(w => `<div class="trr"><label><input type="checkbox" value="${w}" checked><span><b>${w ? WD[w] : 'Chủ nhật'}</b><small>${vsTrong(o, w)}</small></span></label><span class="row"><label>từ <input type="time" data-t="a" value="19:00" aria-label="${WD[w]} học từ"></label><label>đến <input type="time" data-t="b" value="22:00" aria-label="${WD[w]} học đến"></label></span></div>`).join('')}<p class="sm" id="trm" role="alert"></p><div class="row"><button class="pri" data-a="trgo">Thêm giờ học và xếp lại lịch</button><button class="txt" data-a="trbo" data-k="${k}">Để trống các ngày này</button></div></section>`;
+}
+function trGo() {
+  const c = get('cfg', 'o'), o = {...c, ban: copy(c.ban), rest: [...(c.rest || [])], rn: rnCon(c), start: c.start < iso(today()) ? iso(today()) : c.start}; let n = 0;
+  for (const r of $$('.trr')) {
+    const x = $('input[type=checkbox]', r); if (!x.checked) continue; const w = +x.value, a = pm($('[data-t=a]', r).value), b = pm($('[data-t=b]', r).value) || 1440;
+    if (a == null || b - a < 30) { $('#trm').textContent = `${w ? WD[w] : 'Chủ nhật'}: giờ kết thúc phải sau giờ bắt đầu ít nhất 30 phút.`; return; }
+    /* ngày đang để nghỉ thì chỉ mở đúng khung giờ vừa chọn */
+    if (o.rest.includes(w)) { o.rest = o.rest.filter(z => z !== w); o.ban[w] = [...(a > 0 ? [[0, a, 'Không học']] : []), ...(b < 1440 ? [[b, 1440, 'Không học']] : [])]; }
+    else o.ban[w] = bo(o.ban[w] || [], a, b);
+    if (o.ngu) o.ngu = [o.ngu[0] > 720 && b > o.ngu[0] ? (b === 1440 ? 0 : b) : o.ngu[0], Math.min(o.ngu[1], a)]; n++;
+  }
+  if (!n) { $('#trm').textContent = 'Chọn ít nhất một ngày.'; return; }
+  const {l, p} = build(o); put('cfg', 'o', o); setTasks(l); UI.bq = ''; const con = trongNgay(); UI.boTrong = con.join(); UI.bao = `Đã thêm giờ học và xếp lại lịch.${con.length ? ` Các ngày ${con.map(dm).join(', ')} vẫn để trống.` : ' Ngày nào cũng có việc hoặc còn giờ trống.'}${p.m ? ` Còn thiếu chỗ cho ${p.miss.length} việc (${hrs(p.m / 60)}).` : ''}`; saveUI(); render();
+}
 let GY = null;
 const moi = () => { luoi(); check(); };
 /* các nút trong phần lộ trình */
@@ -227,12 +252,13 @@ const FA = {
     else if (d === N.d && b - Math.max(a, N.m) < 30) m.textContent = 'Khoảng giờ này hôm nay đã qua hoặc sắp hết.'; else xepRn({d, a, b});
   },
   dahoc: d => { UI.daHoc = [...(UI.daHoc || []), d.k]; saveUI(); render(true); },
+  trgo: () => trGo(), trbo: d => { UI.boTrong = d.k; saveUI(); render(true); },
   chua: d => {
     const t = TASKS.find(x => x.id === d.k), c = get('cfg', 'o'), N = now(); if (!t) return; put('plan', t.id, null);
     if (c.ban) { const o = {...c, rn: rnCon(c), start: c.start < N.d ? N.d : c.start}, {l} = build(o), x = l.find(y => y.id === t.id || y.id.startsWith(t.id + '~')); put('cfg', 'o', o); setTasks(l); UI.bq = ''; UI.bao = `Đã trả lại "${t.t}" và xếp lại lịch. ${x?.d ? `Việc này học lúc ${hm(x.a)} ${x.d === N.d ? 'hôm nay' : 'ngày ' + dm(x.d)}.` : 'Việc này chưa có chỗ, xem ở phần kế hoạch bên dưới.'}`; }
     else UI.bao = `Đã bỏ dấu tick của "${t.t}".`; saveUI(); render();
   },
-  'redo-plan': () => { const c = get('cfg', 'o'); if (!c.ban) { F = null; UI.form = true; saveUI(); render(); return; } const o = {...c, start: iso(today())}, {l} = build(o); put('cfg', 'o', o); setTasks(l); render(); },
+  'redo-plan': () => { const c = get('cfg', 'o'); if (!c.ban) { F = null; UI.form = true; saveUI(); render(); return; } const o = {...c, start: iso(today())}, {l, p} = build(o); put('cfg', 'o', o); setTasks(l); UI.bq = ''; UI.bao = 'Đã xếp lại các việc chưa làm, bắt đầu từ bây giờ.' + (p.m ? ` Còn thiếu chỗ cho ${p.miss.length} việc (${hrs(p.m / 60)}).` : ''); saveUI(); render(); },
   doilo: () => { const r = shiftLate(get('cfg', 'o'), TASKS, lo(), now()), m = new Map(r.ok.map(t => [t.id, t])); setTasks(TASKS.map(t => m.get(t.id) || t)); UI.bq = ''; UI.bao = `Đã dời ${r.ok.length} việc vào giờ rảnh.` + (r.con.length ? ` Còn ${r.con.length} việc chưa có chỗ, nên bấm "Xếp lại cả lịch".` : ''); saveUI(); render(true); },
   tmgo: () => { const t = UI.tm || {len: +$('#tml').value, left: +$('#tml').value * 60}, x = tmLeft(); try { ACX ||= new AudioContext(); ACX.resume(); } catch {} UI.tm = t.end ? {len: t.len, left: Math.ceil(x)} : {len: t.len, end: Date.now() + (x || t.len * 60) * 1000}; document.title = TEN; saveUI(); veTm(); },
   boqua: () => { UI.bq = iso(today()) + lo().length; saveUI(); render(true); }, ics: () => taiIcs()
@@ -308,7 +334,7 @@ const keTiep = () => { const n = now(); return TASKS.filter(t => t.d && !get('pl
 let MOC = ''; const moment = () => { const k = keTiep(), n = now(); return [iso(today()), lo().length, k?.id, k && k.d === n.d && k.a <= n.m].join(); };
 const viSao = t => { const k = t.id.split(':')[2] || '', n = SUB[t.s] ? left(SUB[t.s].d) : 0; return (t.id.startsWith('r:') ? 'Ôn đúng lúc sắp quên thì nhớ lâu hơn.' : /^[lhk]/.test(k) ? 'Phần mới, cần hiểu trước, chưa phải thuộc ngay.' : /^v/.test(k) ? 'Tập viết như lúc thi thật.' : /^b/.test(k) ? 'Tự nhớ lại qua câu hỏi giúp nhớ lâu hơn đọc lại.' : /^d/.test(k) ? 'Thử sức để biết còn yếu chỗ nào.' : k === 's' ? 'Câu từng sai là chỗ dễ lấy lại điểm nhất.' : '') + (n > 0 ? ` ${SUB[t.s].s} còn ${n} ngày.` : ''); };
 /* việc "Học câu n" mở bài giảng trước, buổi 2 mở bài mẫu */
-const gOf = t => { const m = /^g:cs:h(\d)(~1)?$/.exec(t.id); const k = {'g:kh:l0': 1, 'g:kh:l0~1': 2, 'g:kh:l1': 3, 'g:kh:l1~1': 4, 'g:kh:l3': 6, 'g:kh:l3~1': 7, 'g:kh:l4': 8}[t.id]; if (t.id === 'g:tl:k') return 'the:tl'; const l = bgTl(t); return m ? 'hoc:cs:' + m[1] : k ? 'hoc:kh:' + k : l ? 'hoc:tl:' + (l.find(n => !get('nhap', 'x:tl:' + n)) || l[0]) : t.g; };
+const gOf = t => { const m = /^g:cs:h(\d)(~1)?$/.exec(t.id); const k = {'g:kh:l0': 1, 'g:kh:l0~1': 2, 'g:kh:l1': 3, 'g:kh:l1~1': 4, 'g:kh:l3': 6, 'g:kh:l3~1': 7, 'g:kh:l4': 8}[t.id]; if (t.id === 'g:tl:k') return 'the:tl'; if (t.id.endsWith(':cuoi') && SUB[t.s]) return 'ba:' + t.s; const l = bgTl(t); return m ? 'hoc:cs:' + m[1] : k ? 'hoc:kh:' + k : l ? 'hoc:tl:' + (l.find(n => !get('nhap', 'x:tl:' + n)) || l[0]) : t.g; };
 const bgTl = t => { const m = /^g:tl:l(\d)(~\d)?$/.exec(t.id); return m && [[1], [5, 6, 3], [2, 4, 7], [9], [8, 10]][m[1]]; };
 const taskHTML = (t, p = 'a') => {
   const on = !!get('plan', t.id), id = esc(t.id);
@@ -336,26 +362,28 @@ function vLich() {
   const g0 = new Date().getHours(), buoi = g0 < 11 ? 'buổi sáng' : g0 < 14 ? 'buổi trưa' : g0 < 18 ? 'buổi chiều' : 'buổi tối', pc = td.length ? Math.round(dn / td.length * 100) : 0, tong = td.reduce((a, t) => a + t.h, 0), xong = td.filter(t => get('plan', t.id)).reduce((a, t) => a + t.h, 0);
   app.innerHTML = `<div class="in pad home">${banner()}<div class="chao"><div><h1>Chào ${buoi}${ME?.displayName ? ', ' + esc(ME.displayName.split(' ').pop()) : ''}! ${T.sao}</h1><p>${nx ? nn ? `Còn <b>${nn} ngày</b> tới buổi thi ${SUB[nx].s}. Từng chút một là được.` : `Hôm nay thi ${SUB[nx].s}. Bình tĩnh và tự tin nhé.` : 'Bạn đã thi xong hết rồi. Nghỉ ngơi thật tốt nhé.'}</p></div>${T.may}</div>
   ${UI.bao ? `<p class="nhac ok" role="status">${esc(UI.bao)}</p>` : ''}
+  ${nx && nn === 0 && !(O.gio?.[nx] <= N.m) ? `<section class="nhac"><p><b>Hôm nay thi ${SUB[nx].s}${O.gio?.[nx] != null ? ' lúc ' + hm(O.gio[nx]) : ''}.</b> Chỉ đọc lại những gì đã học.</p><button class="pri" data-a="go" data-go="ba:${nx}">Mở trang 30 phút trước giờ thi</button></section>` : ''}
   ${ngo.length ? `<section class="nhac ngo"><h2>Bạn đã học ${ngo.length > 1 ? 'các phần' : 'phần'} này chưa?</h2><p>Web đang ghi là đã xong nên không xếp vào lịch, nhưng bạn chưa nghe hết bài giảng của phần này.</p>${ngo.map(t => `<div class="dax"><span><b>${esc(t.t)}</b><small>${SUB[t.s].s} · tick ngày ${dm(tickDay(t.id))}</small></span><span class="row"><button class="pri" data-a="chua" data-k="${esc(t.id)}">Chưa học, xếp lại lịch</button><button data-a="dahoc" data-k="${esc(t.id)}">Đã học rồi</button></span></div>`).join('')}</section>` : ''}
+  ${nx && !UI.rn ? trongHTML() : ''}
   ${UI.rn && nx ? rnHTML() : ''}
   ${!O.ban && nx && !UI.rn ? '<section class="nhac"><p><b>Lịch của bạn chưa có giờ cụ thể.</b> Cho web biết giờ bận trong tuần để xếp từng việc vào lúc bạn rảnh.</p><div class="row"><button class="pri" data-a="form">Chọn giờ bận</button></div></section>' : ''}
   ${doi && !UI.rn ? `<section class="nhac"><p><b>Bạn lỡ ${lt.length} việc${lt.every(t => t.d === N.d) ? ' hôm nay' : ''}.</b> ${d0 ? `Xếp lại từ ${hm(d0.a)} ${d0.d === N.d ? 'hôm nay' : left(d0.d) === 1 ? 'ngày mai' : 'ngày ' + dm(d0.d)}?${doi.con.length ? ` Có ${doi.con.length} việc không còn chỗ trống.` : ''}` : 'Các khoảng trống đã hết, nên xếp lại cả lịch.'}</p><div class="row">${d0 ? '<button class="pri" data-a="doilo">Xếp lại việc bị lỡ</button>' : ''}<button ${d0 ? '' : 'class="pri" '}data-a="redo-plan">Xếp lại cả lịch</button><button class="txt" data-a="boqua">Bỏ qua</button></div></section>` : ''}
   <div class="h1r"><section class="card bay"><div><p class="nhan">Bây giờ học gì</p>${nt ? `<h2>${esc(nt.t)}</h2><p><b>${luc}</b>, ${hrs(nt.h)}. ${viSao(nt)}</p><div class="row">${gOf(nt) ? `<button class="pri" data-a="go" data-go="${esc(gOf(nt))}">Học tiếp</button>` : ''}<button data-a="tolich">Xem cả lịch</button></div>` : `<h2>${nx ? 'Đã hết việc trong lịch' : 'Nghỉ ngơi thật tốt nhé'}</h2><div class="row"><button data-a="tolich">Xem cả lịch</button></div>`}</div>${T.hoc}</section>
   <section class="card vong"><h2>${n === 0 ? 'Hôm nay' : T0 ? 'Ngày ' + dm(T0[0]) : 'Hôm nay'}</h2><div class="ring" id="ring" style="--p:${pc}"><b id="hpb">${pc}%</b></div><p><span id="hpt">${dn}/${td.length} việc</span><small id="hph">${hrs(xong)} trên ${hrs(tong)}</small></p></section>
   <section class="card tam"><span class="tai"></span><span class="tai"></span>${T.mat}<h2>Hẹn giờ tập trung</h2><b id="tmr" role="timer">25:00</b><div class="row"><button class="pri" data-a="tmgo" id="tmgo">Bắt đầu</button><select id="tml" aria-label="Thời lượng">${[[25, '25 phút'], [45, '45 phút'], [5, 'Nghỉ 5 phút'], [10, 'Nghỉ 10 phút']].map(([v, t]) => `<option value="${v}" ${v === (UI.tm?.len || 25) ? 'selected' : ''}>${t}</option>`).join('')}</select></div><p class="sm mut" id="tms" role="status"></p></section></div>
-  <div class="two"><section class="card kh"><div class="row sp"><h2>${!T0 ? 'Đã xong lịch ôn' : n === 0 ? 'Kế hoạch hôm nay' : n === 1 ? 'Kế hoạch ngày mai' : 'Kế hoạch ngày ' + dm(T0[0])}</h2>${T.no}</div>${nx ? `<p class="rnl">${rR ? `Giờ học riêng ngày này: ${hm(rR.a)}–${rR.b === 1440 ? '24:00' : hm(rR.b)}. ` : ''}<button class="txt" data-a="rn">${rR ? 'Đổi' : 'Hôm nay rảnh hoặc bận khác mọi khi?'}</button></p>` : ''}${ngay}
+  <div class="two"><section class="card kh"><div class="row sp"><h2>${!T0 ? 'Đã xong lịch ôn' : n === 0 ? 'Kế hoạch hôm nay' : n === 1 ? 'Kế hoạch ngày mai' : 'Kế hoạch ngày ' + dm(T0[0])}</h2>${T.no}</div>${nx ? `<p class="rnl">${rR ? `Giờ học riêng ngày này: ${hm(rR.a)}–${rR.b === 1440 ? '24:00' : hm(rR.b)}. ` : ''}<button class="txt" data-a="rn">${rR ? 'Đổi' : 'Hôm nay rảnh hoặc bận khác mọi khi?'}</button>${O.ban ? ' <button class="txt" data-a="redo-plan">Xếp lại lịch</button>' : ''}</p>` : ''}${ngay}
   ${lt.filter(t => t.d < N.d).length ? `<details class="tl"><summary><span></span><span>Việc bị lỡ từ hôm trước (${lt.filter(t => t.d < N.d).length})</span></summary>${lt.filter(t => t.d < N.d).map(t => taskHTML(t, 'c')).join('')}</details>` : ''}
   ${daX.length ? `<details class="tl"><summary><span></span><span>Việc web đang ghi là đã xong (${daX.length})</span></summary><p class="sm mut">Việc nào thật ra chưa học thì bấm "Chưa học", web sẽ xếp lại lịch.</p>${daX.map(t => `<div class="dax"><span>${esc(t.t)}<small>${SUB[t.s].s} · tick ngày ${dm(tickDay(t.id))}</small></span><button data-a="chua" data-k="${esc(t.id)}" aria-label="Chưa học: ${esc(t.t)}">Chưa học</button></div>`).join('')}</details>` : ''}
   ${xep.length ? `<h3>Chưa có chỗ trong lịch (${xep.length} việc, ${hrs(xep.reduce((a, t) => a + t.h, 0))})</h3><p class="sm mut">Giờ rảnh không đủ cho các việc này. Tăng giờ học, bớt giờ bận, hoặc bấm "Sửa từng việc" để tự chọn ngày.</p><details class="tl"><summary><span></span><span>Xem các việc này</span></summary>${xep.map(t => taskHTML(t, 'c')).join('')}</details><button data-a="form" style="margin-top:12px">Tìm thêm chỗ</button>` : ''}</section>
-  <div class="side"><section class="card cd"><h2 class="hd">Lịch thi và tiến độ</h2>${cd}</section>
+  <div class="side"><section class="card cd"><h2 class="hd">Lịch thi và tiến độ</h2>${cd}<button class="txt" data-a="go" data-go="tiendo">Xem điểm yếu và mức sẵn sàng</button></section>
   <section class="card chu"><h2>Cần chú ý</h2>${T.tho}
   ${(x => x ? `<div class="stat"><b>10</b><span>thẻ nhớ ${SUB[x].s}, hợp lúc chỉ rảnh 5 đến 10 phút<br><button class="txt" data-a="go" data-go="the:${x}">Lật 10 thẻ</button></span></div>` : '')(ORDER.find(x => D.the[x] && left(SUB[x].d) >= 0))}
   ${['kh', 'tl'].filter(s => ORDER.includes(s)).map(s => `<div class="stat"><b>${denHan(s).length}</b><span>câu ${SUB[s].s} cần ôn lại hôm nay<br><button class="txt" data-a="go" data-go="thong:${s}">Luyện thông minh</button></span></div>`).join('')}
   ${logs.length ? `<h3>Lượt thi gần đây</h3>${logs.map(([k, [v]]) => { const t = new Date(+k); return `<p class="sm">${t.getDate()}/${t.getMonth() + 1} · ${esc(v.t)}: <b>${+v.r}/${+v.n}</b></p>`; }).join('')}` : ''}</section>
   <section class="card giay">${T.kep}<h2><label for="gchu">Ghi chú nhanh</label></h2><textarea id="gchu" maxlength="2000" placeholder="Chỗ chưa hiểu, câu cần hỏi lại giảng viên…">${esc(get('nhap', 'gchu') || '')}</textarea></section></div></div>
   <section class="card" id="ca-lich"><div class="row sp"><h2>Cả đợt thi</h2><div class="row"><button data-a="edit" aria-pressed="${!!UI.edit}">${UI.edit ? 'Xong' : 'Sửa từng việc'}</button><button data-a="form">Đổi giờ bận, ngày thi</button></div></div>
-  ${TASKS.some(t => t.a != null && t.d >= N.d) ? `<details class="tl"><summary><span></span><span>Nhắc học bằng lịch điện thoại</span></summary><div class="body"><p>Tải tệp lịch rồi mở trên điện thoại. Mỗi việc được nhắc trước 10 phút, và 21:00 mỗi ngày có một lời nhắc kiểm tra việc trong ngày.</p><ul><li><b>iPhone:</b> mở tệp vừa tải, chọn thêm tất cả vào Lịch. Nên tạo một lịch riêng tên "Ôn thi" để sau này dễ xóa.</li><li><b>Android hoặc Google Lịch:</b> mở calendar.google.com trên máy tính, vào Cài đặt, mục Nhập và xuất, rồi chọn tệp này.</li></ul><p class="sm mut">Lịch điện thoại không biết bạn đã học xong hay chưa. Khi đổi kế hoạch, hãy xóa các sự kiện cũ rồi tải lại. Một số ứng dụng, như Google Lịch, có thể dùng giờ nhắc mặc định của bạn thay cho 10 phút.</p><button class="pri" data-a="ics">Tải tệp lịch</button></div></details>` : ''}
-  ${UI.edit ? `<form id="add" class="task ed"><input type="text" id="at" maxlength="300" placeholder="Thêm việc của bạn" aria-label="Việc mới" required><input type="date" id="ad" aria-label="Ngày học" value="${T0 ? T0[0] : iso(today())}" required><input type="time" id="aa" aria-label="Giờ bắt đầu"><label class="mn"><input type="number" id="ah" min="5" max="600" step="5" value="30" aria-label="Số phút"> phút</label><button class="pri">Thêm</button></form>${xep.length ? `<h3>Chưa có chỗ</h3>${xep.map(t => taskHTML(t)).join('')}` : ''}` : ''}${PLAN.map(([d, l]) => { const e = ORDER.filter(s => SUB[s].d === d), k = left(d); const dn = l.filter(t => get('plan', t.id)).length; return `<details class="day ${k < 0 ? 'past' : k === 0 ? 'now' : ''}" ${UI.edit && k >= 0 || (T0 && d === T0[0]) ? 'open' : ''}><summary><b>${dm(d)}</b><span>${k === 0 ? 'Hôm nay' : WD[day(d).getDay()]}${l.length ? `<small>${l.length} việc · ${hrs(l.reduce((a, t) => a + t.h, 0))}</small>` : ''}</span>${e.length ? `<em class="ex">Thi ${e.map(s => SUB[s].s).join(', ')}</em>` : l.length ? `<em>${dn}/${l.length}</em>` : ''}</summary><div class="body">${e.map(s => `<p class="exam">Thi ${SUB[s].t}, ${SUB[s].f.toLowerCase()}</p>`).join('')}${l.map(t => taskHTML(t)).join('')}</div></details>`; }).join('')}</section></div>`;
+  ${TASKS.some(t => t.a != null && t.d >= N.d) ? `<details class="tl"><summary><span></span><span>Nhắc học bằng lịch điện thoại</span></summary><div class="body"><p>Tải tệp lịch rồi mở trên điện thoại. Mỗi việc được nhắc trước 10 phút, và 21:00 mỗi ngày có một lời nhắc kiểm tra việc trong ngày.</p><ul><li><b>iPhone:</b> mở tệp vừa tải, chọn thêm tất cả vào Lịch. Nên tạo một lịch riêng tên "Ôn thi" để sau này dễ xóa.</li><li><b>Android hoặc Google Lịch:</b> mở calendar.google.com trên máy tính, vào Cài đặt, mục Nhập và xuất, rồi chọn tệp này.</li></ul><p class="sm mut">Lịch điện thoại không biết bạn đã học xong hay chưa. Khi đổi kế hoạch, hãy xóa các sự kiện cũ rồi tải lại. Một số ứng dụng, như Google Lịch, có thể dùng giờ nhắc mặc định của bạn thay cho 10 phút.</p><div class="row"><button class="pri" data-a="ics">Tải tệp lịch</button><button data-a="go" data-go="tiendo">Cài đặt nhắc học</button></div></div></details>` : ''}
+  ${UI.edit ? `<form id="add" class="task ed"><input type="text" id="at" maxlength="300" placeholder="Thêm việc của bạn" aria-label="Việc mới" required><input type="date" id="ad" aria-label="Ngày học" value="${T0 ? T0[0] : iso(today())}" required><input type="time" id="aa" aria-label="Giờ bắt đầu"><label class="mn"><input type="number" id="ah" min="5" max="600" step="5" value="30" aria-label="Số phút"> phút</label><button class="pri">Thêm</button></form>${xep.length ? `<h3>Chưa có chỗ</h3>${xep.map(t => taskHTML(t)).join('')}` : ''}` : ''}${[...PLAN, ...trongNgay().map(d => [d, null])].sort((x, y) => x[0] < y[0] ? -1 : 1).map(([d, l]) => { if (!l) return `<div class="day trong"><b>${dm(d)}</b><span>${WD[day(d).getDay()]}<small>Chưa có giờ học, ${vsTrong(O, day(d).getDay())}</small></span></div>`; const e = ORDER.filter(s => SUB[s].d === d), k = left(d); const dn = l.filter(t => get('plan', t.id)).length; return `<details class="day ${k < 0 ? 'past' : k === 0 ? 'now' : ''}" ${UI.edit && k >= 0 || (T0 && d === T0[0]) ? 'open' : ''}><summary><b>${dm(d)}</b><span>${k === 0 ? 'Hôm nay' : WD[day(d).getDay()]}${l.length ? `<small>${l.length} việc · ${hrs(l.reduce((a, t) => a + t.h, 0))}</small>` : ''}</span>${e.length ? `<em class="ex">Thi ${e.map(s => SUB[s].s).join(', ')}</em>` : l.length ? `<em>${dn}/${l.length}</em>` : ''}</summary><div class="body">${e.map(s => `<p class="exam">Thi ${SUB[s].t}, ${SUB[s].f.toLowerCase()}</p>`).join('')}${l.map(t => taskHTML(t)).join('')}</div></details>`; }).join('')}</section></div>`;
   rnTuan();
 }
 /* ---------- hẹn giờ tập trung ---------- */
@@ -384,7 +412,7 @@ function icsText() {
 function taiIcs() { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([icsText()], {type: 'text/calendar;charset=utf-8'})); a.download = 'lich-on-thi.ics'; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 6e4); }
 /* link trong lịch điện thoại, dạng #mo/tn:tl:6, mở thẳng bài cần học */
 function readMo() { const m = /^#mo\/([\w:]+)$/.exec(decodeURIComponent(location.hash)); if (!m) return false; MO = m[1]; history.replaceState(null, '', '#lich'); openMo(); return true; }
-function openMo() { const g = MO, [a, b] = g.split(':'); if (!FB && window.FIREBASE_CONFIG) setTimeout(() => { MO = ''; }, 8000); else MO = ''; if (!g) return; if (a === 'ranh') { const m = Math.min(1410, Math.max(0, +b || 0)); moRn(m); return nav('lich'); } if (UI.quiz && !UI.quiz.done && UI.quiz.mode === 'thi') return nav('trac-nghiem'); if (!({on: 1, bai: 1, hoc: 1, tn: 1, sai: 1, de: 1, thong: 1, the: 1})[a] || (a !== 'bai' && a !== 'de' && !SUB[b])) return render(); go(g); }
+function openMo() { const g = MO, [a, b] = g.split(':'); if (!FB && window.FIREBASE_CONFIG) setTimeout(() => { MO = ''; }, 8000); else MO = ''; if (!g) return; if (a === 'ranh') { const m = Math.min(1410, Math.max(0, +b || 0)); moRn(m); return nav('lich'); } if (UI.quiz && !UI.quiz.done && UI.quiz.mode === 'thi') return nav('trac-nghiem'); if (!({on: 1, bai: 1, hoc: 1, tn: 1, sai: 1, de: 1, thong: 1, the: 1, ba: 1, cd: 1, kt: 1, tiendo: 1})[a] || (a !== 'bai' && a !== 'de' && a !== 'tiendo' && !SUB[b])) return render(); go(g); }
 function go(g) {
   const [a, b, c, e] = g.split(':');
   if (a === 'vd') learn(+b);
@@ -392,7 +420,8 @@ function go(g) {
   if (a === 'cau') { UI.hoc = +b; nav('van-dap'); }
   if (a === 'boc') { UI.hoc = 0; UI.scope = b === 'yeu' ? 'yeu' : 'all'; doDraw(); nav('van-dap'); }
   if (a === 'the') startThe(b); if (a === 'kt') kiemBai(b, +c);
-  if (a === 'on') { UI.the = null; UI.on = b; UI.onI = +(c || 0); nav('on-nhanh'); }
+  if (a === 'ba' && BG[b]) { UI.the = null; UI.ba = b; nav('on-nhanh'); } if (a === 'tiendo') nav('tien-do'); if (a === 'lich') nav('lich'); if (a === 'tn0') nav('trac-nghiem');
+  if (a === 'on') { UI.the = null; UI.ba = null; UI.on = b; UI.onI = +(c || 0); nav('on-nhanh'); }
   if (a === 'hoc') { UI.bai = BG[b] && c ? `${b}:${c}` : ''; UI.hs = b; hGo = e ? +e : null; hTam = false; nav('hoc'); }
   if (a === 'bai') { UI.es = +b; UI.tab = tabMo(+b); UI.cham = false; UI.wend = 0; nav('tu-luan'); }
   if (a === 'tn') startChapter(b, +c);
@@ -682,6 +711,7 @@ function theHTML(s) {
 }
 function vNhanh() {
   if (UI.the && D.the[UI.the.s] && SUB[UI.the.s]) return vThe();
+  if (UI.ba && DH && BG[UI.ba] && SUB[UI.ba]) return vBa();
   const s = UI.on || ORDER.find(x => left(SUB[x].d) >= 0) || ALL[0], i = UI.onI || 0; let tabs = [], b = '';
   if (s === 'xh') {
     const weak = allXh().filter(q => !q.old && get('xh', q.n) !== 2), k = D.xh.clusters[i - 1], qs = k ? k.qs : weak;
@@ -690,7 +720,7 @@ function vNhanh() {
   }
   else if (s === 'cs') b = D.cs.qs.map(q => `<section style="margin-bottom:34px"><h2>Câu ${q.n}. ${esc(q.t)}</h2><p class="key" style="max-width:760px">${esc(q.key)}</p>${doc(q.ol)}</section>`).join('');
   else { tabs = ['Tổng ôn', ...D[s].th.map(t => t.t.split('. ')[0].replace('CHƯƠNG', 'Chương').replace(' lý thuyết', '')), 'Bẫy hay gặp']; b = i > D[s].th.length ? `<h2>Bẫy hay gặp trong đề</h2><p class="sm mut">Gom từ cuối các bài giảng, là phần soạn thêm dựa trên tài liệu.</p>${D.the.bay[s].map(([t, l]) => `<h3>${esc(t)}</h3><div class="doc"><ul>${l.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}` : i ? `<h2>${esc(D[s].th[i - 1].t)}</h2>${KC[s]?.[i] ? `<div class="row">${KC[s][i].map(n => `<button data-a="go" data-go="hoc:${s}:${n}">Nghe bài giảng ${n}</button>`).join('')}</div>` : ''}` + doc(D[s].th[i - 1].b) : D[s].sum.map(x => `<h2 style="margin-top:22px">${esc(x.t)}</h2>${doc(x.b)}`).join(''); }
-  app.innerHTML = `<div class="in pad"><h1>Ôn nhanh</h1><div class="tabs" role="group" aria-label="Môn">${ALL.map(x => `<button data-a="on" data-v="${x}" aria-pressed="${x === s}">${SUB[x].s}</button>`).join('')}</div>${D.the[s] ? theHTML(s) : ''}<h2 class="dmn">Đọc trước giờ thi</h2>${tabs.length ? `<div class="tabs" role="group" aria-label="Phần">${tabs.map((t, k) => `<button data-a="oni" data-i="${k}" aria-pressed="${k === i}">${esc(t)}</button>`).join('')}</div>` : ''}<div class="card">${tools()}${b}</div></div>`;
+  app.innerHTML = `<div class="in pad"><h1>Ôn nhanh</h1><div class="tabs" role="group" aria-label="Môn">${ALL.map(x => `<button data-a="on" data-v="${x}" aria-pressed="${x === s}">${SUB[x].s}</button>`).join('')}</div>${D.the[s] ? theHTML(s) : ''}<h2 class="dmn">Đọc trước giờ thi</h2>${BG[s] ? `<section class="card ba0"><p><b>30 phút trước giờ thi.</b> Một trang gom ý cần nhớ, câu bạn từng sai và thẻ chưa thuộc.</p><button data-a="ba" data-v="${s}">Mở trang này</button></section>` : ''}${tabs.length ? `<div class="tabs" role="group" aria-label="Phần">${tabs.map((t, k) => `<button data-a="oni" data-i="${k}" aria-pressed="${k === i}">${esc(t)}</button>`).join('')}</div>` : ''}<div class="card">${tools()}${b}</div></div>`;
 }
 
 /* ---------- HỌC GẤP: nghe giảng từ khóa môn Xã hội học ---------- */
@@ -756,7 +786,7 @@ const KC = {kh: {1: [1, 2], 2: [3, 4, 5], 3: [6, 7], 4: [8]}, tl: {1: [1], 2: [5
 const CB = {tl: [1, 3, 2, 3, 2, 2, 6, 5, 4, 5]}, chuong = (s, n) => s === 'tl' ? CB.tl[n - 1] : +Object.keys(KC.kh).find(c => KC.kh[c].includes(n)); /* bài giảng → phần lý thuyết */
 let hT = 0, hS = -1, hSrc = '', hDay = false, hLuu = 0, hXep = null, hLoi = false, hGo = null, hTam = false; /* hTam: đang nghe lại một đoạn, không ghi đè chỗ học dở */
 const bai = () => { const [s, n] = (UI.bai || '').split(':'); return DH[s]?.find(x => x.n === +n); }, bk = () => 'h:' + UI.bai, bx = (s, n) => get('nhap', `x:${s}:${n}`);
-async function napHoc(s) { if (DH[s] || !BG[s]) return; try { const r = await fetch(`data/hoc_${s}.json?v=21`); if (!r.ok) throw r.status; DH[s] = await r.json(); } catch (e) { DH[s] = null; hLoi = true; console.warn(e); } if (route() === 'hoc') render(); }
+async function napHoc(s) { if (DH[s] || !BG[s]) return; try { const r = await fetch(`data/hoc_${s}.json?v=22`); if (!r.ok) throw r.status; DH[s] = await r.json(); } catch (e) { DH[s] = null; hLoi = true; console.warn(e); } if (route() === 'hoc' || (route() === 'on-nhanh' && UI.ba)) render(); }
 const phut = d => Math.max(1, Math.round(d / 60)) + ' phút';
 function vBaiGiang() {
   const m = (UI.bai || '').split(':')[0], s = m && BG[m] ? m : BG[UI.hs] ? UI.hs : SUB[UI.hs] ? UI.hs : ORDER.find(x => BG[x] && left(SUB[x].d) >= 0) || Object.keys(BG)[0];
@@ -858,23 +888,114 @@ addEventListener('keydown', e => { if (route() !== 'hoc' || !bai() || e.ctrlKey 
 addEventListener('pagehide', () => { if (!HA.paused) hLuuT(); });
 
 /* ---------- điều hướng và sự kiện ---------- */
-const V = {'lich': vLich, 'hoc': vBaiGiang, 'van-dap': vVan, 'trac-nghiem': vTrac, 'tu-luan': vLuan, 'on-nhanh': vNhanh, 'hoc-gap': vGap}; if (!SUB.xh) { delete V['van-dap']; delete V['hoc-gap']; }
+/* ---------- 30 PHÚT TRƯỚC GIỜ THI ---------- */
+const saiBai = (s, n) => { const q = cauBai(s, n).filter(x => get(s, x)); return [q.filter(x => !vung(s, x)).length, q.length]; };
+function vBa() {
+  const s = UI.ba, O = get('cfg', 'o'), g = O?.gio?.[s], N = now(), nay = left(SUB[s].d) === 0;
+  if (!DH[s] && !hLoi) { napHoc(s); app.innerHTML = '<p class="in load">Đang mở bài…</p>'; return; }
+  const tl = s === 'cs', B = (DH[s] || []).map(x => { const c = x.sc.find(c => c.k === 'nho'), [a, n] = tl ? [get('cs', x.n) === 0 ? 2 : get('cs', x.n) === 1 ? 1 : 0, 2] : saiBai(s, x.n); return {x, c, yeu: n && a / n >= .3 ? a / n : 0}; }).filter(b => b.c).sort((a, b) => b.yeu - a.yeu || a.x.n - b.x.n);
+  const sai = tl ? [] : D[s].q.map(q => [q, get(s, q.n)]).filter(([, x]) => x && (x.w > 0 || x.st === 0)).sort(([, a], [, b]) => a.l - b.l || b.w - a.w), LM = 25;
+  const the = theL(s).filter(x => theS(s, x.i) && theS(s, x.i).v < 2).slice(0, 20);
+  app.innerHTML = `<div class="in pad ba"><div class="row"><button class="txt" data-a="bax">Về Ôn nhanh</button></div><h1>30 phút trước giờ thi</h1><p class="lead">${SUB[s].t}. ${nay && g != null && g > N.m ? `Còn ${hrs((g - N.m) / 60)} tới giờ thi, ${g - N.m > 15 ? `dừng đọc lúc ${hm(g - 15)}` : 'gấp tài liệu lại và thở chậm vài hơi'}.` : 'Chỉ đọc những gì đã học, không mở phần mới.'}</p>
+  <div class="tabs" role="group" aria-label="Môn">${ALL.filter(x => x !== 'xh').map(x => `<button data-a="ba" data-v="${x}" aria-pressed="${x === s}">${SUB[x].s}</button>`).join('')}</div>
+  <section class="card"><h2>1. Ý cần nhớ <small>12 phút</small></h2><p class="sm mut">Phần bạn còn hay sai nằm trên cùng. Lấy từ mục Cần nhớ cuối các bài giảng; câu mẹo là phần soạn thêm.</p>${B.length ? B.map(({x, c, yeu}) => `<h3>${tl ? 'Câu' : 'Bài'} ${x.n}. ${esc(x.t)}${yeu ? ' <span class="tag r1">Hay sai</span>' : ''}</h3><ul>${c.it.map(i => `<li>${esc(i[0])}</li>`).join('')}</ul>${c.m ? `<p class="meo"><b>Mẹo:</b> ${esc(c.m)}</p>` : ''}`).join('') : '<p>Chưa tải được phần này. Kiểm tra mạng rồi mở lại trang.</p>'}</section>
+  ${tl ? `<section class="card"><h2>2. Lỗi hay mất điểm <small>8 phút</small></h2><ul class="loi9">${D.cs.qs.map(q => `<li><b>Câu ${q.n}:</b> ${esc(q.err.replace(/<[^>]+>/g, ''))}</li>`).join('')}</ul></section>`
+  : `<section class="card"><h2>2. Câu bạn từng sai <small>10 phút</small></h2>${sai.length ? `<p class="sm mut">${sai.length > LM ? `${LM} câu cần xem nhất trong ${sai.length} câu từng sai hoặc đoán.` : `${sai.length} câu từng sai hoặc đoán.`} Đọc câu hỏi, tự trả lời rồi nhìn đáp án.</p>${sai.slice(0, LM).map(([q, x]) => `<div class="hd2"><p>${esc(q.s)}</p><p class="da"><b>Đáp án:</b> ${esc(q.o[q.a])}${q.w ? ' <span class="tag r1">File khác giáo trình</span>' : ''}</p></div>`).join('')}` : '<p>Chưa có câu nào sai. Làm một lượt trắc nghiệm trước ngày thi để phần này có nội dung.</p>'}</section>`}
+  ${the.length ? `<section class="card"><h2>3. Thẻ chưa thuộc <small>5 phút</small></h2><ul>${the.map(x => `<li><b>${esc(x.f)}:</b> ${esc(x.b)}</li>`).join('')}</ul></section>` : ''}
+  ${D.the.bay[s] ? `<details class="tl card"><summary><span></span><span>Còn thời gian thì đọc: bẫy hay gặp trong đề</span></summary><div class="body"><ul>${D.the.bay[s].flatMap(x => x[1]).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></details>` : ''}
+  <section class="card"><h2>Khi vào phòng thi</h2><p class="sm mut">Lời khuyên chung, soạn thêm.</p><ul>${(tl ? ['Đọc đề hai lần, gạch chân từng động từ: phân tích, so sánh, giải thích. Mỗi động từ là một phần bài.', 'Dành 5 phút viết dàn ý ra nháp trước khi viết bài.', 'Câu đầu tiên là định nghĩa. Mỗi ý lớn có cơ chế và một ví dụ.', 'Quên một ý thì chừa vài dòng trống, viết tiếp phần sau rồi quay lại.', 'Để 5 phút cuối soát số liệu, đơn vị và phần còn thiếu.'] : ['Đọc kỹ các chữ "không", "sai", "ngoại trừ" trước khi nhìn đáp án.', 'Làm hết câu chắc trước, đánh dấu câu phân vân rồi quay lại.', 'Loại hai phương án sai rõ nhất rồi mới chọn.', 'Chỉ đổi đáp án khi nhớ ra lý do cụ thể.', 'Soát để không bỏ trống câu nào, trừ khi đề có trừ điểm câu sai.']).map(x => `<li>${x}</li>`).join('')}</ul></section></div>`;
+}
+
+/* ---------- TIẾN ĐỘ ---------- */
+/* mức sẵn sàng chỉ tính phần đã vững, không tính phần mới làm qua */
+function san(s) {
+  if (s === 'cs') { const k = D.cs.qs.reduce((a, q) => a + (get('cs', q.n) === 2 ? 5 : (bx('cs', q.n) ? 1 : 0) + BUOC.filter(b => bd(q.n)[b[0]]).length), 0); return {v: k, N: 45, dv: 'bước', t: `${k}/45 bước của 9 câu`}; }
+  if (s === 'tl') { const q = D.tl.q.filter(x => x.c < 2).filter(x => vung('tl', x.n)).length, k = D.tl.kn.filter((_, i) => knT(i) === 3).length, n = D.tl.q.filter(x => x.c < 2).length; return {v: q + k, N: n + D.tl.kn.length, dv: 'mục', t: `${k}/${D.tl.kn.length} khái niệm và ${q}/${n} câu Bộ 1, 2`}; }
+  const v = D[s].q.filter(q => vung(s, q.n)).length; return {v, N: D[s].q.length, dv: 'câu', t: `${v}/${D[s].q.length} câu đã vững`};
+}
+/* điểm yếu: bài có nhiều câu sai hoặc đoán, môn thi gần được đẩy lên; chưa đủ thì gợi ý bài chưa học */
+function diemYeu() {
+  const L = ORDER.filter(s => left(SUB[s].d) >= 0), o = [], ten = (s, n) => s === 'cs' ? D.cs.qs[n - 1].t : (s === 'kh' ? D.ly.bai : D.ly.tb)[n - 1];
+  L.forEach(s => {
+    const gan = 10 / (left(SUB[s].d) + 5);
+    if (s === 'cs') D.cs.qs.forEach(q => { const r = get('cs', q.n); if (r === 0 || r === 1) o.push({s, n: q.n, d: (r ? .4 : .8) * gan, t: `Câu ${q.n}. ${ten(s, q.n)}`, l: `Bạn tự chấm ${RATE[r]}`, go: 'hoc:cs:' + q.n, g2: 'bai:' + q.n, b2: 'Tập viết'}); });
+    else (s === 'kh' ? D.ly.bai : D.ly.tb).forEach((t, i) => { const [a, n] = saiBai(s, i + 1); if (a && a / n >= .15) o.push({s, n: i + 1, d: a / (n + 2) * gan, t: `Bài ${i + 1}. ${t}`, l: `${a} trong ${n} câu đã làm còn sai hoặc đoán`, go: `hoc:${s}:${i + 1}`, g2: `cd:${s}:${i + 1}`, b2: 'Luyện câu hỏi'}); });
+  });
+  o.sort((a, b) => b.d - a.d); const r = o.slice(0, 3), co = new Set(r.map(x => x.s + x.n)), nn = {cs: 9, kh: D.ly.bai.length, tl: D.ly.tb.length};
+  const moi = L.map(s => Array.from({length: nn[s]}, (_, i) => i + 1).filter(n => !bx(s, n) && !co.has(s + n)).map(n => ({s, n, moi: 1, t: `${s === 'cs' ? 'Câu' : 'Bài'} ${n}. ${ten(s, n)}`, l: 'Chưa nghe bài giảng', go: `hoc:${s}:${n}`})));
+  for (let i = 0; r.length < 3 && moi.some(l => l[i]); i++) moi.forEach(l => l[i] && r.length < 3 && r.push(l[i]));
+  return r;
+}
+const GK = '<p class="sm mut">';
+function vTien() {
+  const N = iso(today()), W = Array.from({length: 7}, (_, i) => cong(i - 6)), gio = Object.fromEntries(W.map(d => [d, 0]));
+  TASKS.forEach(t => { const d = tickDay(t.id); if (d in gio) gio[d] += t.h; }); const mx = Math.max(1, ...Object.values(gio)), tong = Object.values(gio).reduce((a, b) => a + b, 0);
+  const yeu = diemYeu(), chac = yeu.some(x => !x.moi), lg = Object.entries(ST.log).filter(e => e[1][0] && (!e[1][0].s || SUB[e[1][0].s])).sort((a, b) => b[0] - a[0]).slice(0, 8);
+  const gn = h => h ? h < 1 ? Math.round(h * 60) + 'p' : (Math.round(h * 10) / 10 + '').replace('.', ',') + 'g' : '';
+  app.innerHTML = `<div class="in pad tien"><h1>Tiến độ</h1>
+  ${ORDER.length ? '' : '<section class="card"><p>Bạn chưa lập lịch ôn. Lập lịch xong, trang này sẽ cho biết phần nào còn yếu.</p><button class="pri" data-a="go" data-go="lich">Lập lịch ôn</button></section>'}
+  ${yeu.length ? `<section class="card"><h2>${chac ? 'Nên học lại trước' : 'Nên bắt đầu từ đây'}</h2>${chac ? '' : GK + 'Chưa đủ câu đã làm để biết bạn yếu chỗ nào. Làm vài lượt trắc nghiệm, phần này sẽ chỉ ra điểm yếu.</p>'}<ol class="yeu">${yeu.map((x, i) => `<li><span><b>${esc(x.t)}</b><small>${SUB[x.s].s} · ${x.l}</small></span><span class="row"><button ${i ? '' : 'class="pri" '}data-a="go" data-go="${x.go}">${x.moi ? 'Học bài này' : 'Học lại'}</button>${x.g2 ? `<button data-a="go" data-go="${x.g2}">${x.b2}</button>` : ''}</span></li>`).join('')}</ol></section>` : ''}
+  <section class="card"><h2>Mức sẵn sàng</h2><div class="sans">${ORDER.map(s => { const a = san(s), p = Math.round(a.v / a.N * 100), n = left(SUB[s].d), can = Math.ceil(a.N * .9) - a.v, ng = Math.max(1, n); return `<div class="sa m-${s}"><div class="row sp"><b>${esc(SUB[s].s)}</b><span class="mut">${n > 0 ? `còn ${n} ngày` : n ? 'đã thi' : 'thi hôm nay'}</span></div><p class="so2">${p}%</p><div class="bar" role="img" aria-label="Sẵn sàng ${p}%"><i style="width:${p}%"></i></div><p>${a.t}</p>${n > 0 ? `<p class="sm mut">${can > 0 ? `Muốn tới 90% trước ngày thi: thêm khoảng ${Math.ceil(can / ng)} ${a.dv} mỗi ngày.` : 'Đã đạt 90%, chỉ cần ôn giữ nhịp.'}</p>` : ''}</div>`; }).join('')}</div>
+  <details class="tl"><summary><span></span><span>Cách tính</span></summary><div class="body"><p>Đây là ước lượng để biết nên dồn sức vào đâu, không phải dự đoán điểm thi.</p><ul><li><b>Khoa học nhận thức:</b> số câu đã vững trên 277 câu. Câu đoán trúng không tính là vững.</li><li><b>Sinh lý thần kinh:</b> mỗi câu có 5 bước là nghe giảng, xếp ý, điền từ khóa, dàn ý từ trí nhớ và viết cả bài. Câu bạn tự chấm Thuộc được tính đủ 5 bước.</li><li><b>Nhân cách:</b> 81 câu của Bộ 1 và 2, cộng 100 khái niệm của Bộ 3. Một khái niệm chỉ tính khi đúng cả câu định nghĩa và câu ví dụ.</li></ul></div></details></section>
+  <div class="two"><section class="card"><h2>Giờ học 7 ngày qua</h2>${GK}Tổng ${hrs(Math.round(tong * 12) / 12)}, tính theo việc bạn đã tick trong lịch.</p><div class="cot" role="img" aria-label="${W.map(d => `${dm(d)}: ${hrs(gio[d])}`).join(', ')}">${W.map(d => `<div title="${d === N ? 'Hôm nay' : WD[day(d).getDay()] + ', ' + dm(d)}: ${hrs(gio[d])}"><span>${gn(gio[d])}</span><i style="height:${gio[d] / mx * 120}px"></i><small>${d === N ? 'Nay' : dm(d)}</small></div>`).join('')}</div></section>
+  <section class="card"><h2>Kết quả thi thử</h2>${lg.length ? `<ul class="tt">${lg.map(([k, [v]]) => { const t = new Date(+k), p = v.r / v.n * 10; return `<li><span>${esc(v.t)}<small>${v.s ? SUB[v.s].s + ' · ' : ''}${t.getDate()}/${t.getMonth() + 1}</small></span><b>${+v.r}/${+v.n}</b><span class="tag ${p >= 9 ? 'r2' : 'r1'}">${p.toFixed(1).replace('.', ',')} điểm</span></li>`; }).join('')}</ul>` : '<p>Chưa có lượt thi thử nào. Nên làm đề đầu tiên khi đã nghe hết bài giảng của môn.</p><button data-a="go" data-go="tn0">Xem đề thi thử</button>'}</section></div>
+  ${nhacHTML()}</div>`;
+}
+
+/* ---------- NHẮC ĐẾN GIỜ HỌC ---------- */
+/* chỉ chạy khi web đang mở; cài đặt bật tắt theo từng máy, giờ yên lặng theo tài khoản */
+const NK = 'onthi-nhac', nd = () => { try { return JSON.parse(localStorage.getItem(NK)) || {}; } catch { return {}; } }, ndLuu = o => { try { localStorage.setItem(NK, JSON.stringify(o)); } catch {} };
+const coNh = 'Notification' in window, yen = () => get('cfg', 'nhac') || [1350, 420];
+const trongYen = m => { const [a, b] = yen(); return a === b ? false : a < b ? m >= a && m < b : m >= a || m < b; };
+const swR = () => navigator.serviceWorker ? navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).catch(() => null) : Promise.resolve(null);
+async function bao(tag, t, body, g) {
+  const o = {body, tag, icon: 'icon-192.png', lang: 'vi', data: {go: g}}, r = await Promise.race([swR(), new Promise(z => setTimeout(z, 4000))]);
+  try { if (r) return await r.showNotification(t, o); const n = new Notification(t, o); n.onclick = () => { focus(); location.hash = '#mo/' + g; n.close(); }; } catch (e) { console.warn(e); }
+}
+let cham = Date.now(); ['pointerdown', 'keydown'].forEach(e => addEventListener(e, () => { cham = Date.now(); }, {passive: true}));
+/* tối đa 3 lời nhắc mỗi ngày: lúc bắt đầu một khung học, và khi một việc đã qua giờ mà chưa tick */
+function nhacNho() {
+  const o = nd(), N = now(); if (!o.on || !coNh || Notification.permission !== 'granted' || trongYen(N.m)) return;
+  const ids = o.d === N.d ? o.ids || [] : []; if (ids.length >= 3) return;
+  const T = TASKS.filter(t => t.d === N.d && t.a != null && conThi(t)), ch = T.filter(t => !get('plan', t.id));
+  const a = ch.find(t => t.a <= N.m && N.m < t.a + 10 && !ids.includes('a' + t.id) && !T.some(x => x !== t && het(x) <= t.a && het(x) > t.a - 20));
+  const b = !a && !HA.paused ? null : !a && Date.now() - cham > 9e5 && !ids.some(i => i[0] === 'b') && ch.find(t => het(t) + 15 <= N.m && N.m < het(t) + 60);
+  const x = a || b; if (!x) return; ndLuu({...o, d: N.d, ids: [...ids, (a ? 'a' : 'b') + x.id]});
+  if (a) bao('hoc', 'Đến giờ học rồi', `${hm(a.a)} · ${SUB[a.s] ? SUB[a.s].s + ': ' : ''}${a.t}`, gOf(a) || 'lich'); else bao('hoc', 'Việc này chưa tick', `${b.t}. Học xong rồi thì tick, chưa kịp thì mở web để dời sang giờ khác.`, 'lich');
+}
+setInterval(nhacNho, 20000); if (nd().on) swR();
+navigator.serviceWorker?.addEventListener('message', e => { if (typeof e.data?.go === 'string' && /^[\w:]+$/.test(e.data.go)) location.hash = '#mo/' + e.data.go; });
+function nhacHTML() {
+  const q = coNh ? Notification.permission : '', on = nd().on && q === 'granted', [a, b] = yen(), ip = /iPhone|iPad/.test(navigator.userAgent);
+  return `<section class="card" id="nhac"><h2>Nhắc học</h2><h3>Khi web đang mở</h3><p>Báo lúc bắt đầu khung học và khi một việc qua giờ mà chưa tick, tối đa 3 lần mỗi ngày. Để web mở ở một tab là được, không cần nhìn vào.</p>
+  ${!coNh ? `<p class="tip">${ip ? 'iPhone chỉ cho web báo khi bạn thêm web vào Màn hình chính: bấm nút Chia sẻ trong Safari, chọn Thêm vào MH chính, rồi mở web từ biểu tượng đó.' : 'Trình duyệt này không hỗ trợ thông báo. Hãy mở web bằng Chrome hoặc Edge.'}</p>` : q === 'denied' ? '<p class="tip">Trình duyệt đang chặn thông báo của web này. Bấm biểu tượng bên trái thanh địa chỉ, cho phép Thông báo rồi tải lại trang.</p>'
+  : `<div class="row"><button ${on ? '' : 'class="pri" '}data-a="nhbat">${on ? 'Tắt nhắc trên máy này' : 'Bật nhắc trên máy này'}</button>${on ? '<button data-a="nhthu">Gửi thử</button>' : ''}</div>`}<p class="sm" id="nhm" role="status"></p>
+  <div class="row yl"><span>Giờ yên lặng</span><label>từ <input type="time" id="yla" value="${ti(a)}"></label><label>đến <input type="time" id="ylb" value="${ti(b)}"></label></div>
+  <h3>Khi web đã đóng</h3><p>Web đã đóng thì không tự báo được. Hãy tải lịch học vào lịch điện thoại, mỗi việc sẽ được nhắc trước 10 phút. Xếp lại lịch thì cần tải lại.</p><button data-a="ics" ${TASKS.some(t => t.a != null && t.d >= iso(today())) ? '' : 'disabled'}>Tải tệp lịch</button></section>`;
+}
+const HN = {
+  ba: d => { UI.ba = d.v; UI.the = null; saveUI(); render(); }, bax: () => { UI.ba = null; saveUI(); render(); },
+  nhbat: async () => { const o = nd(); if (o.on && Notification.permission === 'granted') { ndLuu({...o, on: false}); render(true); return; } let q = Notification.permission; if (q === 'default') q = await Notification.requestPermission(); ndLuu({...o, on: q === 'granted'}); if (q === 'granted') swR(); render(true); if ($('#nhm')) $('#nhm').textContent = q === 'granted' ? 'Đã bật. Bấm Gửi thử để xem thông báo hiện thế nào.' : 'Trình duyệt chưa cho phép thông báo.'; },
+  nhthu: async () => { await bao('thu', 'Nhắc học đã bật', 'Tới giờ học, bạn sẽ nhận thông báo như thế này.', 'lich'); if ($('#nhm')) $('#nhm').textContent = 'Đã gửi. Nếu không thấy, kiểm tra chế độ Không làm phiền của máy.'; }
+};
+
+const V = {'lich': vLich, 'tien-do': vTien, 'hoc': vBaiGiang, 'van-dap': vVan, 'trac-nghiem': vTrac, 'tu-luan': vLuan, 'on-nhanh': vNhanh, 'hoc-gap': vGap}; if (!SUB.xh) { delete V['van-dap']; delete V['hoc-gap']; }
 const route = () => { const h = location.hash.slice(1); return V[h] ? h : 'lich'; };
 function render(keep) {
   const y = scrollY, r = route(); clearInterval(clock);
   $$('#nav a').forEach(a => a.getAttribute('href') === '#' + r ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   app.classList.toggle('mask', !!UI.mask && r !== 'lich' && r !== 'trac-nghiem'); app.style.setProperty('--fs', 16.5 + (UI.fs || 0) * 1.5 + 'px');
-  if (r !== 'hoc') HA.pause(); V[r](); veTm(); scrollTo(0, keep ? y : 0);
+  TRG = false; if (r !== 'hoc') HA.pause(); V[r](); veTm(); scrollTo(0, keep ? y : 0);
   $$('.tabs [aria-pressed=true]').forEach(b => { const p = b.parentNode; p.scrollLeft = b.offsetLeft - p.offsetLeft - 16; });
 }
 let skip = false;
 function nav(r) { if (route() !== r || !location.hash) { skip = true; location.hash = r; } saveUI(); render(); }
 addEventListener('hashchange', () => { if (readMo()) return; if (skip) { skip = false; return; } render(); });
-$('#nav').addEventListener('click', e => { const a = e.target.closest('a'); if (a && a.hasAttribute('aria-current')) { const r = route(); if (r === 'van-dap') UI.hoc = 0; if (r === 'tu-luan') UI.es = 0; if (r === 'hoc') UI.bai = ''; if (r === 'on-nhanh') UI.the = null; if (r === 'trac-nghiem' && UI.quiz?.done) UI.quiz = null; saveUI(); render(); } });
+$('#nav').addEventListener('click', e => { const a = e.target.closest('a'); if (a && a.hasAttribute('aria-current')) { const r = route(); if (r === 'van-dap') UI.hoc = 0; if (r === 'tu-luan') UI.es = 0; if (r === 'hoc') UI.bai = ''; if (r === 'on-nhanh') { UI.the = null; UI.ba = null; } if (r === 'trac-nghiem' && UI.quiz?.done) UI.quiz = null; saveUI(); render(); } });
 app.addEventListener('click', e => {
   const w = e.target.closest('.mask .kw'); if (w) { w.classList.toggle('on'); return; }
   const b = e.target.closest('[data-a]'); if (!b || b.type === 'checkbox') return; const d = b.dataset, z = UI.quiz;
-  if (GA[d.a]) return GA[d.a](d); if (HB[d.a]) return HB[d.a](d); if (HL[d.a]) return HL[d.a](d); if (HT[d.a]) return HT[d.a](d);
+  if (GA[d.a]) return GA[d.a](d); if (HB[d.a]) return HB[d.a](d); if (HL[d.a]) return HL[d.a](d); if (HT[d.a]) return HT[d.a](d); if (HN[d.a]) return HN[d.a](d);
   ({
     form: () => { F = null; UI.form = true; UI.edit = false; saveUI(); render(); }, formx: () => { F = null; UI.form = false; saveUI(); render(); }, ...FA, edit: () => { UI.edit = !UI.edit; saveUI(); render(true); },
     del: () => { setTasks(TASKS.filter(t => t.id !== d.k)); render(true); },
@@ -909,10 +1030,11 @@ app.addEventListener('change', e => {
   if (d.a === 'tick') { put('plan', d.k, t.checked ? 1 : null); $$(`[data-a=tick]`).filter(x => x.dataset.k === d.k).forEach(x => { x.checked = t.checked; $('span', x.nextElementSibling).className = t.checked ? 'done' : ''; }); if ($('#ring')) { const l = PLAN.find(p => left(p[0]) >= 0 && p[1].length)?.[1] || [], x = l.filter(x => get('plan', x.id)), pc = l.length ? Math.round(x.length / l.length * 100) : 0; $('#ring').style.setProperty('--p', pc); $('#hpb').textContent = pc + '%'; $('#hpt').textContent = `${x.length}/${l.length} việc`; $('#hph').textContent = `${hrs(x.reduce((a, t) => a + t.h, 0))} trên ${hrs(l.reduce((a, t) => a + t.h, 0))}`; } }
   if (d.a === 'gt') { put('xh', d.k, t.checked ? 1 : null); $('span', t.nextElementSibling).className = t.checked ? 'done' : ''; }
   if (d.a === 'ck') { const k = d.g + UI.es, o = {...get('nhap', k)}; o[d.i] = t.checked; put('nhap', k, o); const c = $$(`[data-g=${d.g}]`), e = $(`[data-ckn=${d.g}]`); if (e) e.textContent = `${c.filter(x => x.checked).length}/${c.length} ý`; }
+  if (t.id === 'yla' || t.id === 'ylb') { const a = pm($('#yla').value), b = pm($('#ylb').value); if (a != null && b != null) put('cfg', 'nhac', [a, b]); }
   if (t.id === 'tml') { UI.tm = {len: +t.value, left: +t.value * 60}; saveUI(); veTm(); } if (t.id === 'hsp') { UI.hsp = +t.value; HA.defaultPlaybackRate = HA.playbackRate = UI.hsp; saveUI(); } if (t.id === 'htd') { UI.htd = t.checked; saveUI(); } if (t.id === 'scope') { UI.scope = t.value; saveUI(); } if (t.id === 'cnt-q') { UI.cnt = +t.value; saveUI(); render(true); } if (t.id === 'mins') { UI.mins = +t.value; saveUI(); if (!UI.wend) $('[data-a=wclock]').textContent = `Bắt đầu ${UI.mins} phút`; }
 });
 app.addEventListener('input', e => {
-  const t = e.target;
+  const t = e.target; if (t.closest('#trg')) TRG = true;
   if (t.id === 'gchu') put('nhap', 'gchu', t.value);
   if (t.id === 'find') { UI.find = t.value; list(); }
   if (t.id === 'nhap') { put('nhap', t.dataset.k, t.value); $('#wc').textContent = words(t.value) + ' chữ'; }
@@ -931,7 +1053,7 @@ let dk = today().getTime(); document.addEventListener('visibilitychange', () => 
 
 (async () => {
   try {
-    const f = async n => { const r = await fetch(`data/${n}.json?v=21`); if (!r.ok) throw r.status; return r.json(); };
+    const f = async n => { const r = await fetch(`data/${n}.json?v=22`); if (!r.ok) throw r.status; return r.json(); };
     const [cs, kh, tl, ly, the] = await Promise.all(['cs', 'kh', 'tl', 'luyen', 'the'].map(f)); D = {cs, kh, tl, ly, the};
     if (SUB.xh) { const [xh, th, giang] = await Promise.all(['xh', 'th', 'giang'].map(f)); xh.clusters.forEach(c => { c.qs = c.qs.filter(q => !BO.includes(q.n)); }); xh.clusters = [...xh.clusters.filter(c => c.qs.length), ...th.clusters]; xh.guide = th.guide; Object.assign(D, {xh, giang}); }
     load(); render(); readMo(); connect();

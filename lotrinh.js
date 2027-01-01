@@ -144,5 +144,5 @@
     }
     return {ok, con: q};
   }
-  root.planWork = (s, D) => work(s, D, () => false); root.makePlan = makePlan; root.shiftLate = shift; root.addDay = add; if (typeof module !== 'undefined') module.exports = {makePlan, shift, free, add, wd};
+  root.planWork = (s, D) => work(s, D, () => false); root.makePlan = makePlan; root.shiftLate = shift; root.addDay = add; root.freeDay = (o, d) => size(free(o, d)); if (typeof module !== 'undefined') module.exports = {makePlan, shift, free, add, wd};
 })(typeof window === 'undefined' ? globalThis : window);
