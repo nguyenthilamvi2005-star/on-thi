@@ -281,11 +281,12 @@ const keTiep = () => { const n = now(); return TASKS.filter(t => t.d && !get('pl
 let MOC = ''; const moment = () => { const k = keTiep(), n = now(); return [iso(today()), lo().length, k?.id, k && k.d === n.d && k.a <= n.m].join(); };
 const viSao = t => { const k = t.id.split(':')[2] || '', n = SUB[t.s] ? left(SUB[t.s].d) : 0; return (t.id.startsWith('r:') ? 'Ôn đúng lúc sắp quên thì nhớ lâu hơn.' : /^[lhk]/.test(k) ? 'Phần mới, cần hiểu trước, chưa phải thuộc ngay.' : /^v/.test(k) ? 'Tập viết như lúc thi thật.' : /^b/.test(k) ? 'Tự nhớ lại qua câu hỏi giúp nhớ lâu hơn đọc lại.' : /^d/.test(k) ? 'Thử sức để biết còn yếu chỗ nào.' : k === 's' ? 'Câu từng sai là chỗ dễ lấy lại điểm nhất.' : '') + (n > 0 ? ` ${SUB[t.s].s} còn ${n} ngày.` : ''); };
 /* việc "Học câu n" mở bài giảng trước, buổi 2 mở bài mẫu */
-const gOf = t => { const m = /^g:cs:h(\d)(~1)?$/.exec(t.id); const k = {'g:kh:l0': 1, 'g:kh:l0~1': 2, 'g:kh:l1': 3, 'g:kh:l1~1': 4, 'g:kh:l3': 6, 'g:kh:l3~1': 7, 'g:kh:l4': 8}[t.id]; return m ? 'hoc:cs:' + m[1] : k ? 'hoc:kh:' + k : t.g; };
+const gOf = t => { const m = /^g:cs:h(\d)(~1)?$/.exec(t.id); const k = {'g:kh:l0': 1, 'g:kh:l0~1': 2, 'g:kh:l1': 3, 'g:kh:l1~1': 4, 'g:kh:l3': 6, 'g:kh:l3~1': 7, 'g:kh:l4': 8}[t.id]; if (t.id === 'g:tl:k') return 'the:tl'; const l = bgTl(t); return m ? 'hoc:cs:' + m[1] : k ? 'hoc:kh:' + k : l ? 'hoc:tl:' + (l.find(n => !get('nhap', 'x:tl:' + n)) || l[0]) : t.g; };
+const bgTl = t => { const m = /^g:tl:l(\d)(~\d)?$/.exec(t.id); return m && [[1], [5, 6, 3], [2, 4, 7], [9], [8, 10]][m[1]]; };
 const taskHTML = (t, p = 'a') => {
   const on = !!get('plan', t.id), id = esc(t.id);
   if (p === 'a' && UI.edit) return `<div class="task ed"><input type="text" maxlength="300" data-a="ed" data-f="t" data-k="${id}" aria-label="Nội dung việc" value="${esc(t.t)}"><input type="date" data-a="ed" data-f="d" data-k="${id}" aria-label="Ngày học" value="${esc(t.d)}"><input type="time" data-a="ed" data-f="a" data-k="${id}" aria-label="Giờ bắt đầu" value="${t.a != null ? ti(t.a) : ''}"><label class="mn"><input type="number" min="5" max="600" step="5" data-a="ed" data-f="h" data-k="${id}" aria-label="Số phút" value="${Math.round(t.h * 60)}"> phút</label><button data-a="del" data-k="${id}">Xóa</button></div>`;
-  return `<div class="task"><input type="checkbox" id="${p}-${id}" data-a="tick" data-k="${id}" ${on ? 'checked' : ''}><label for="${p}-${id}">${t.a != null && p !== 'c' ? `<b class="gio">${hm(t.a)}</b>` : ''}<i class="cham m-${SUB[t.s] ? t.s : 'x'}"></i><span class="nd"><span class="${on ? 'done' : ''}">${esc(t.t)}</span><small>${p === 'c' && t.d ? dm(t.d) + ' · ' : ''}${SUB[t.s] ? SUB[t.s].s + ' · ' : ''}${hrs(t.h)}${t.a != null && p !== 'c' ? ', xong lúc ' + hm(het(t)) : ''}</small></span></label>${gOf(t) ? `<button data-a="go" data-go="${esc(gOf(t))}">Mở</button>` : ''}</div>`;
+  return `<div class="task"><input type="checkbox" id="${p}-${id}" data-a="tick" data-k="${id}" ${on ? 'checked' : ''}><label for="${p}-${id}">${t.a != null && p !== 'c' ? `<b class="gio">${hm(t.a)}</b>` : ''}<i class="cham m-${SUB[t.s] ? t.s : 'x'}"></i><span class="nd"><span class="${on ? 'done' : ''}">${esc(t.t)}</span><small>${p === 'c' && t.d ? dm(t.d) + ' · ' : ''}${SUB[t.s] ? SUB[t.s].s + ' · ' : ''}${bgTl(t) ? 'bài giảng ' + bgTl(t).join(', ') + ' · ' : ''}${hrs(t.h)}${t.a != null && p !== 'c' ? ', xong lúc ' + hm(het(t)) : ''}</small></span></label>${gOf(t) ? `<button data-a="go" data-go="${esc(gOf(t))}">Mở</button>` : ''}</div>`;
 };
 function vLich() {
   if (UI.wait) { app.innerHTML = '<p class="in load">Đang tải lộ trình của bạn…</p>'; return; }
@@ -315,6 +316,7 @@ function vLich() {
   ${xep.length ? `<h3>Chưa có chỗ trong lịch (${xep.length} việc, ${hrs(xep.reduce((a, t) => a + t.h, 0))})</h3><p class="sm mut">Giờ rảnh không đủ cho các việc này. Tăng giờ học, bớt giờ bận, hoặc bấm "Sửa từng việc" để tự chọn ngày.</p><details class="tl"><summary><span></span><span>Xem các việc này</span></summary>${xep.map(t => taskHTML(t, 'c')).join('')}</details><button data-a="form" style="margin-top:12px">Tìm thêm chỗ</button>` : ''}</section>
   <div class="side"><section class="card cd"><h2 class="hd">Lịch thi và tiến độ</h2>${cd}</section>
   <section class="card chu"><h2>Cần chú ý</h2>${T.tho}
+  ${(x => x ? `<div class="stat"><b>10</b><span>thẻ nhớ ${SUB[x].s}, hợp lúc chỉ rảnh 5 đến 10 phút<br><button class="txt" data-a="go" data-go="the:${x}">Lật 10 thẻ</button></span></div>` : '')(ORDER.find(x => D.the[x] && left(SUB[x].d) >= 0))}
   ${['kh', 'tl'].filter(s => ORDER.includes(s)).map(s => `<div class="stat"><b>${denHan(s).length}</b><span>câu ${SUB[s].s} cần ôn lại hôm nay<br><button class="txt" data-a="go" data-go="thong:${s}">Luyện thông minh</button></span></div>`).join('')}
   ${logs.length ? `<h3>Lượt thi gần đây</h3>${logs.map(([k, [v]]) => { const t = new Date(+k); return `<p class="sm">${t.getDate()}/${t.getMonth() + 1} · ${esc(v.t)}: <b>${+v.r}/${+v.n}</b></p>`; }).join('')}` : ''}</section>
   <section class="card giay">${T.kep}<h2><label for="gchu">Ghi chú nhanh</label></h2><textarea id="gchu" maxlength="2000" placeholder="Chỗ chưa hiểu, câu cần hỏi lại giảng viên…">${esc(get('nhap', 'gchu') || '')}</textarea></section></div></div>
@@ -348,20 +350,21 @@ function icsText() {
 function taiIcs() { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([icsText()], {type: 'text/calendar;charset=utf-8'})); a.download = 'lich-on-thi.ics'; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 6e4); }
 /* link trong lịch điện thoại, dạng #mo/tn:tl:6, mở thẳng bài cần học */
 function readMo() { const m = /^#mo\/([\w:]+)$/.exec(decodeURIComponent(location.hash)); if (!m) return false; MO = m[1]; history.replaceState(null, '', '#lich'); openMo(); return true; }
-function openMo() { const g = MO, [a, b] = g.split(':'); if (!FB && window.FIREBASE_CONFIG) setTimeout(() => { MO = ''; }, 8000); else MO = ''; if (!g) return; if (UI.quiz && !UI.quiz.done && UI.quiz.mode === 'thi') return nav('trac-nghiem'); if (!({on: 1, bai: 1, hoc: 1, tn: 1, sai: 1, de: 1, thong: 1})[a] || (a !== 'bai' && a !== 'de' && !SUB[b])) return render(); go(g); }
+function openMo() { const g = MO, [a, b] = g.split(':'); if (!FB && window.FIREBASE_CONFIG) setTimeout(() => { MO = ''; }, 8000); else MO = ''; if (!g) return; if (UI.quiz && !UI.quiz.done && UI.quiz.mode === 'thi') return nav('trac-nghiem'); if (!({on: 1, bai: 1, hoc: 1, tn: 1, sai: 1, de: 1, thong: 1, the: 1})[a] || (a !== 'bai' && a !== 'de' && !SUB[b])) return render(); go(g); }
 function go(g) {
   const [a, b, c, e] = g.split(':');
   if (a === 'vd') learn(+b);
   if (a === 'gap') nav('hoc-gap');
   if (a === 'cau') { UI.hoc = +b; nav('van-dap'); }
   if (a === 'boc') { UI.hoc = 0; UI.scope = b === 'yeu' ? 'yeu' : 'all'; doDraw(); nav('van-dap'); }
-  if (a === 'on') { UI.on = b; UI.onI = +(c || 0); nav('on-nhanh'); }
+  if (a === 'the') startThe(b); if (a === 'kt') kiemBai(b, +c);
+  if (a === 'on') { UI.the = null; UI.on = b; UI.onI = +(c || 0); nav('on-nhanh'); }
   if (a === 'hoc') { UI.bai = BG[b] && c ? `${b}:${c}` : ''; UI.hs = b; hGo = e ? +e : null; hTam = false; nav('hoc'); }
   if (a === 'bai') { UI.es = +b; UI.tab = tabMo(+b); UI.cham = false; UI.wend = 0; nav('tu-luan'); }
   if (a === 'tn') startChapter(b, +c);
   if (a === 'sai') wrong(b).length ? startQuiz(b, shuffle(wrong(b)).slice(0, 50), 'Câu từng sai, ' + SUB[b].s, 'luyen') : thong(b);
   if (a === 'thong') thong(b);
-  if (a === 'cd') startNhom(b, D[b].q.filter(x => nhom(b, x.n) === +c), `Bài ${c}, ${SUB[b].s}`, 'luyen');
+  if (a === 'cd') startNhom(b, D[b].q.filter(x => D.ly[b][x.n][0] === +c), `Bài ${c}, ${SUB[b].s}`, 'luyen');
   if (a === 'kn') { const l = b === 'yeu' ? yeuKn() : [+b]; if (l.length) startKn(l); }
   if (a === 'de') b === 'tl' || b === 'kh' ? mock(b) : startQuiz('kh', D.kh.exams[+b], 'Đề thi thử số ' + (+b + 1), 'thi');
 }
@@ -472,6 +475,7 @@ function nham(z, q, o) {
   const k = KT[gon(q.o[o])]; return k ? `<p class="nham"><b>Chỗ nhầm:</b> ý bạn chọn là của <b>${esc(k.k)}</b>, tức là ${esc(k.d.replace(/\.$/, ''))}.</p>` : '';
 }
 const thanh = (a, b, n) => `<div class="pb"><i style="width:${a / n * 100}%"></i><u style="width:${b / n * 100}%"></u></div>`;
+const baiHTML = (s, B) => B.map((t, i) => { const q = cauBai(s, i + 1), g = q.filter(x => vung(s, x)).length, b = q.filter(x => get(s, x)).length - g; return q.length ? `<div class="ch"><div><b>Bài ${i + 1}. ${esc(t)}</b><div class="sm mut">${g} vững, ${b} cần ôn, trên ${q.length} câu</div></div><button data-a="go" data-go="cd:${s}:${i + 1}" aria-label="Luyện câu hỏi bài ${i + 1}">Luyện</button>${thanh(g, b, q.length)}</div>` : ''; }).join('');
 function vTrac() {
   if (UI.quiz) return UI.quiz.done ? vDone() : vQuiz();
   const MN = ['kh', 'tl'], s = MN.includes(UI.ts) ? UI.ts : MN.find(x => ORDER.includes(x) && left(SUB[x].d) >= 0) || 'kh', m = UI.mode || 'luyen', Q = D[s].q, c = chia(s), w = wrong(s), V = Q.filter(q => vung(s, q.n)).length, L = Q.filter(q => get(s, q.n)).length, on = L - V;
@@ -482,9 +486,10 @@ function vTrac() {
   <section class="card vt"><div class="row sp"><h2>Mức vững</h2><b class="so-v">${V}/${Q.length}</b></div>${thanh(V, on, Q.length)}<p class="chu-g"><span class="v">Vững ${V}</span><span class="o">Cần ôn lại ${on}</span><span>Chưa làm ${Q.length - L}</span></p>${c.a > c.on ? `<p class="sm mut">Hôm nay có ${c.a} câu đến hạn ôn. Làm thêm lượt nữa nếu còn sức.</p>` : ''}</section>
   <div class="hai"><section class="card"><h2>Thi thử</h2><p class="mut">Mỗi câu 1 phút, chấm ở cuối, có phân tích phần còn yếu.</p><div class="row">${s === 'kh' ? '<button data-a="go" data-go="de:0">Đề thi thử số 1</button><button data-a="go" data-go="de:1">Đề thi thử số 2</button>' : ''}<button data-a="go" data-go="de:${s}">Đề ngẫu nhiên 50 câu</button></div>${lg.length ? `<h3>Lần thi gần đây</h3>${lg.map(([k, [v]]) => { const t = new Date(+k); return `<p class="sm">${t.getDate()}/${t.getMonth() + 1} · ${esc(v.t)}: <b>${+v.r}/${+v.n}</b></p>`; }).join('')}` : ''}</section>
   <section class="card"><h2>Câu từng sai</h2><p class="mut">${w.length ? 'Các câu lần gần nhất bạn trả lời sai.' : 'Hiện không có câu nào đang sai.'}</p><button data-a="go" data-go="sai:${s}" ${w.length ? '' : 'disabled'}>Làm lại câu sai (${w.length})</button></section></div>
-  ${s === 'kh' ? `<section class="card"><h2>Luyện theo bài giảng</h2><p class="mut">Nghe xong bài nào thì làm câu hỏi của bài đó.</p>${D.ly.bai.map((t, i) => { const q = Q.filter(x => nhom(s, x.n) === i + 1), g = q.filter(x => vung(s, x.n)).length, b = q.filter(x => get(s, x.n)).length - g; return `<div class="ch"><div><b>Bài ${i + 1}. ${esc(t)}</b><div class="sm mut">${g} vững, ${b} cần ôn, trên ${q.length} câu</div></div><button data-a="go" data-go="cd:kh:${i + 1}" aria-label="Luyện câu hỏi bài ${i + 1}">Luyện</button>${thanh(g, b, q.length)}</div>`; }).join('')}</section>`
+  ${s === 'kh' ? `<section class="card"><h2>Luyện theo bài giảng</h2><p class="mut">Nghe xong bài nào thì làm câu hỏi của bài đó.</p>${baiHTML('kh', D.ly.bai)}</section>`
   : `<section class="card"><div class="row sp"><h2>100 khái niệm</h2><b class="so-v">${D.tl.kn.filter((_, i) => knT(i) === 3).length}/100 vững</b></div><p class="mut">Một khái niệm chỉ tính là vững khi bạn đúng cả câu định nghĩa và câu ví dụ. Bấm vào khái niệm để làm 4 câu của nó.</p>${yeuKn().length ? `<button data-a="go" data-go="kn:yeu">Luyện ${yeuKn().length} khái niệm yếu nhất</button>` : ''}
-  ${D.tl.ch.slice(2).map((t, g) => { const l = D.tl.kn.map((k, i) => [k, i]).filter(x => x[0].g === g), d = l.filter(x => knT(x[1]) === 3).length; return `<details class="tl" data-kg="${g}" ${UI.kg === g ? 'open' : ''}><summary><span></span><span>${esc(t.replace(/^Bộ 3\.\d\. /, ''))}</span><em>${d}/${l.length}</em></summary><div class="kns">${l.map(([k, i]) => `<button class="kn k${knT(i)}" data-a="go" data-go="kn:${i}"><b>${esc(k.k)}</b><small>${KN[knT(i)]}</small></button>`).join('')}</div></details>`; }).join('')}</section>`}
+  ${D.tl.ch.slice(2).map((t, g) => { const l = D.tl.kn.map((k, i) => [k, i]).filter(x => x[0].g === g), d = l.filter(x => knT(x[1]) === 3).length; return `<details class="tl" data-kg="${g}" ${UI.kg === g ? 'open' : ''}><summary><span></span><span>${esc(t.replace(/^Bộ 3\.\d\. /, ''))}</span><em>${d}/${l.length}</em></summary><div class="kns">${l.map(([k, i]) => `<button class="kn k${knT(i)}" data-a="go" data-go="kn:${i}"><b>${esc(k.k)}</b><small>${KN[knT(i)]}</small></button>`).join('')}</div></details>`; }).join('')}</section>
+  <section class="card"><details class="tl"><summary><span></span><span>Luyện theo bài giảng</span></summary>${baiHTML('tl', D.ly.tb)}</details></section>`}
   <section class="card"><details class="tl bo" ${UI.bo ? 'open' : ''}><summary><span></span><span>Làm theo bộ câu trong tài liệu</span></summary><div class="row set2"><span>Cách làm</span><button data-a="mode" data-v="luyen" aria-pressed="${m === 'luyen'}">Luyện, xem đáp án ngay</button><button data-a="mode" data-v="thi" aria-pressed="${m === 'thi'}">Thi, chấm ở cuối</button></div>
   ${D[s].ch.map((c, i) => { const q = Q.filter(x => x.c === i), g = q.filter(x => vung(s, x.n)).length, b = q.filter(x => get(s, x.n)).length - g; return `<div class="ch"><div><b>${esc(c)}</b><div class="sm mut">${g} vững, ${b} cần ôn, trên ${q.length} câu</div></div><button data-a="chap" data-s="${s}" data-c="${i}" aria-label="Làm ${esc(c)}">Làm</button>${thanh(g, b, q.length)}</div>`; }).join('')}</details></section>
   <div class="row"><label for="cnt-q">Số câu mỗi lượt</label>${sel}</div></div>`;
@@ -492,11 +497,11 @@ function vTrac() {
 const qOf = (s, n) => D[s].q[n % 1000 - 1];
 function vQuiz() {
   const z = UI.quiz, i = z.i, q = qOf(z.s, z.ids[i]), a = z.ans[i], luyen = z.mode === 'luyen', show = luyen && a != null, N = z.ids.length, dn = z.ans.filter(x => x != null).length, rep = z.rep?.[i], x = get(z.s, q.n), cuoi = i === N - 1;
-  const hoi = show && a === q.a && !rep && z.cd && z.cd[i] == null, g = D.ly.kh[z.ids[i]], ng = show && z.s === 'kh' && g?.[1] != null && (a !== q.a || z.cd?.[i] === 0);
+  const hoi = show && a === q.a && !rep && z.cd && z.cd[i] == null, g = D.ly[z.s][z.ids[i]], ng = show && g?.[1] != null && (a !== q.a || z.cd?.[i] === 0);
   app.innerHTML = `<div class="in pad"><div class="quiz"><div class="row sp"><button class="txt" data-a="quit">Thoát</button><span class="mut">${esc(z.t)}</span>${z.end ? '<span class="clock" id="qclock"></span>' : `<b>${i + 1}/${N}</b>`}</div><div class="prog"><i style="width:${dn / N * 100}%"></i></div>
   ${rep ? '<p class="nhan lai">Câu này bạn vừa sai, thử lại nhé</p>' : ''}<p class="qs" id="qs" tabindex="-1">${i + 1}. ${esc(q.s)}</p>
   ${z.ord[i].map((o, k) => `<button class="opt ${show ? (o === q.a ? 'good' : o === a ? 'bad' : '') : o === a ? 'sel' : ''}" data-a="pick" data-o="${o}" ${show ? 'disabled' : ''}><b>${'ABCD'[k]}</b><span>${esc(q.o[o])}</span>${show && o === q.a ? '<i>Đúng</i>' : show && o === a ? '<i>Bạn chọn</i>' : ''}</button>`).join('')}
-  ${show ? `<div class="exp" role="status"><b>${a === q.a ? 'Đúng.' : 'Chưa đúng.'}</b> ${q.w ? '<b class="warn">Đáp án trong file khác giáo trình, xem kỹ:</b> ' : ''}${esc(q.e)}${nham(z, q, a)}${a !== q.a ? `<p class="sm mut hl">${x?.w > 1 ? `Bạn đã sai câu này ${x.w} lần. ` : ''}${z.ids.indexOf(q.n, i + 1) > 0 ? 'Câu này sẽ quay lại sau vài câu, rồi ngày mai.' : 'Câu này sẽ được hỏi lại ngày mai.'}</p>` : ''}${ng ? `<button data-a="go" data-go="hoc:kh:${g[0]}:${g[1]}">Nghe lại đoạn giảng, bài ${g[0]}</button>` : ''}</div>` : ''}
+  ${show ? `<div class="exp" role="status"><b>${a === q.a ? 'Đúng.' : 'Chưa đúng.'}</b> ${q.w ? '<b class="warn">Đáp án trong file khác giáo trình, xem kỹ:</b> ' : ''}${esc(q.e)}${nham(z, q, a)}${a !== q.a ? `<p class="sm mut hl">${x?.w > 1 ? `Bạn đã sai câu này ${x.w} lần. ` : ''}${z.ids.indexOf(q.n, i + 1) > 0 ? 'Câu này sẽ quay lại sau vài câu, rồi ngày mai.' : 'Câu này sẽ được hỏi lại ngày mai.'}</p>` : ''}${ng ? `<button data-a="go" data-go="hoc:${z.s}:${g[0]}:${g[1]}">Nghe lại đoạn giảng, bài ${g[0]}</button>` : ''}</div>` : ''}
   ${hoi ? `<p class="hoi-c" id="hoic"><b>Bạn chắc hay đoán?</b> Câu đoán sẽ được hỏi lại ngày mai.</p><div class="row cd2" id="tiep"><button data-a="doan">Mình đoán</button><button class="pri" data-a="chac">Mình chắc, ${cuoi ? 'xem kết quả' : 'câu sau'}</button></div>${i ? '<button class="txt" data-a="prev">Câu trước</button>' : ''}`
   : `<div class="row sp dh" id="tiep" style="margin-top:16px"><button data-a="prev" ${i ? '' : 'disabled'}>Câu trước</button>${z.mode === 'thi' && z.co ? `<button data-a="co" aria-pressed="${!!z.co[i]}">${z.co[i] ? 'Đã đánh dấu đoán' : 'Đánh dấu đoán'}</button>` : ''}${!cuoi ? `<button class="pri" data-a="next">Câu sau</button>` : `<button class="pri" data-a="end">Xem kết quả</button>`}</div>`}
   ${z.mode === 'thi' ? `<div class="grid">${z.ids.map((_, i) => `<button data-a="jump" data-i="${i}" class="${z.ans[i] != null ? 'has' : ''} ${z.co?.[i] ? 'co' : ''} ${i === z.i ? 'cur' : ''}" aria-label="Câu ${i + 1}${z.ans[i] != null ? ', đã làm' : ''}${z.co?.[i] ? ', đánh dấu đoán' : ''}">${i + 1}${z.co?.[i] ? '?' : ''}</button>`).join('')}</div><div class="row" style="margin-top:18px"><button data-a="end" class="yel">Nộp bài (${dn}/${N} câu đã làm)</button></div><p id="warn" role="status" class="sm"></p>` : '<p class="sm mut kbd" style="margin-top:20px">Trên máy tính: phím A–D để chọn, Enter là chắc và sang câu, phím 0 là đoán.</p>'}</div></div>`;
@@ -598,7 +603,51 @@ const HL = {
 };
 
 /* ---------- ÔN NHANH ---------- */
+/* thẻ nhớ: nhap "t:<môn>:<thẻ>" = {v: 0 chưa, 1 tạm, 2 thuộc; d: ngày hẹn; h: ngày chấm} */
+const THE = {}, theG = s => [...(s === 'tl' ? D.tl.ch.slice(2).map(t => t.replace(/^Bộ 3\.\d\. /, '')) : []), ...D.the[s].g];
+const theL = s => THE[s] ||= [...(s === 'tl' ? D.tl.kn.map((k, i) => ({i, g: k.g, f: k.k, b: k.d, v: k.v, l: D.the.lan[i], kn: 1})) : []), ...D.the[s].c.map(([g, f, b, l], i) => s === 'tl' ? {i: 100 + i, g: g + 8, f, b, l} : {i, g, f, b, l})];
+const theS = (s, i) => get('nhap', `t:${s}:${i}`);
+const theDem = (s, g) => { const c = {moi: 0, den: 0, thuoc: 0, n: 0}, t = iso(today()); theL(s).forEach(x => { if (g != null && x.g !== g) return; c.n++; const k = theS(s, x.i); if (!k) c.moi++; else { if (k.d <= t) c.den++; if (k.v === 2) c.thuoc++; } }); return c; };
+function startThe(s, g) {
+  if (!D.the[s]) return; const t = iso(today()), A = theL(s).filter(x => g == null || x.g === g), K = x => theS(s, x.i), den = A.filter(x => K(x) && K(x).d <= t).sort((a, b) => K(a).v - K(b).v), moi = A.filter(x => !K(x)), cu = A.filter(x => K(x) && K(x).d > t).sort((a, b) => K(a).v - K(b).v || (K(a).d < K(b).d ? -1 : 1));
+  const on = den.slice(0, moi.length ? 6 : 10), l = [...on, ...moi.slice(0, 10 - on.length)]; l.push(...[...den.slice(on.length), ...cu].slice(0, 10 - l.length));
+  UI.on = s; UI.the = {s, g: g ?? null, l: shuffle(l.map(x => x.i)), i: 0, up: false, kq: {}}; nav('on-nhanh'); $('#the')?.focus({preventScroll: true});
+}
+function theCham(v) {
+  const z = UI.the, i = z.l[z.i], o = theS(z.s, i), t = iso(today()); if (!z.up) return;
+  /* đã chấm thấp hơn trong ngày thì vẫn hẹn hôm sau */
+  const d = v < 2 || (o?.h === t && o.v < 2) ? hen(z.s, 1) : o?.h === t ? o.d : hen(z.s, o?.v === 2 ? 7 : 3);
+  put('nhap', `t:${z.s}:${i}`, {v, d, h: t}); if (z.kq[i] == null) z.kq[i] = v;
+  if (!v && z.l.filter(x => x === i).length < 3) z.l.splice(Math.min(z.l.length, z.i + 4), 0, i);
+  z.i++; z.up = false; saveUI(); render(); (($('#the') || $('#thx')))?.focus({preventScroll: true});
+}
+function theLat() { const z = UI.the; if (!z || z.i >= z.l.length) return; z.up = !z.up; saveUI(); render(true); $(z.up ? '#thb' : '#the')?.focus({preventScroll: true}); if (z.up) $('.thr').scrollIntoView({block: 'nearest'}); }
+function vThe() {
+  const z = UI.the, s = z.s, N = z.l.length, ra = '<button class="txt" data-a="thex">Thoát</button>';
+  if (z.i >= N) {
+    const k = Object.entries(z.kq), c = [0, 1, 2].map(v => k.filter(x => x[1] === v).length), yeu = k.filter(([i, v]) => v < 2 && s === 'tl' && i < 100).map(x => +x[0]), d = theDem(s, z.g);
+    app.innerHTML = `<div class="in pad"><div class="quiz"><p class="mut">Thẻ nhớ, ${esc(SUB[s].s)}</p><h1 class="score" id="thx" tabindex="-1">${c[2]}<small>/${k.length} thẻ nhớ ngay lần đầu</small></h1><p>${c[0] + c[1] ? `${c[0] + c[1]} thẻ chưa chắc sẽ quay lại ngày mai.` : 'Bạn nhớ hết các thẻ trong lượt này.'} ${z.g == null ? 'Cả môn' : 'Nhóm này'} đã thuộc ${d.thuoc}/${d.n} thẻ.</p><div class="row" style="margin-top:18px"><button class="pri" data-a="the" data-v="${s}" ${z.g == null ? '' : `data-g="${z.g}"`}>Lật 10 thẻ nữa</button>${yeu.length ? `<button data-a="theq">Làm câu hỏi của ${yeu.length} khái niệm chưa chắc</button>` : ''}<button data-a="thex">Về Ôn nhanh</button></div></div></div>`; return;
+  }
+  const x = theL(s).find(c => c.i === z.l[z.i]), vd = UI.thd === 'v' && x.v, lai = z.l.indexOf(x.i) < z.i;
+  app.innerHTML = `<div class="in pad"><div class="quiz"><div class="row sp">${ra}<span class="mut">${esc(theG(s)[x.g])}</span><b>${z.i + 1}/${N}</b></div><div class="prog"><i style="width:${z.i / N * 100}%"></i></div>
+  ${lai ? '<p class="nhan lai">Thẻ này bạn vừa quên, thử lại nhé</p>' : ''}
+  ${z.up ? `<div class="thc lung" id="thb" tabindex="-1"><h2>${esc(x.f)}</h2><p class="thd">${esc(x.b)}</p>${x.v ? `<p><b>Ví dụ:</b> ${esc(x.v)}</p>` : ''}${x.l ? `<p class="lan"><b>${x.kn ? 'Dễ nhầm với' : 'Chú ý'}:</b> ${esc(x.l)}</p>` : ''}</div><p class="hoi-c"><b>Bạn nhớ được đến đâu?</b></p><div class="thr">${[['Chưa', 'quên hoặc sai'], ['Tạm', 'nhớ một phần'], ['Thuộc', 'nói được ngay']].map(([t, m], v) => `<button class="r${v}" data-a="thev" data-v="${v}"><b>${t}</b><small>${m}</small></button>`).join('')}</div>`
+  : `<button class="thc" id="the" data-a="thel"><small>${vd ? 'Ví dụ này là khái niệm nào?' : x.kn ? 'Khái niệm này nghĩa là gì?' : 'Nói thành tiếng rồi lật'}</small><span class="${vd || x.f.length > 46 ? 'dai' : ''}">${esc(vd ? x.v : x.f)}</span><em>Bấm để lật thẻ</em></button>`}
+  <p class="sm mut kbd" style="margin-top:18px">Trên máy tính: phím cách để lật, phím 1, 2, 3 để chấm.</p></div></div>`;
+}
+const HT = {
+  the: d => startThe(d.v, d.g == null ? undefined : +d.g), thel: theLat, thev: d => theCham(+d.v), thex: () => { UI.the = null; saveUI(); render(); },
+  theq: () => { const l = Object.entries(UI.the.kq).filter(([i, v]) => v < 2 && i < 100).map(x => +x[0]); UI.the = null; if (l.length) startQuiz('tl', shuffle(l.flatMap(i => D.tl.kn[i].n)), l.length > 1 ? `${l.length} khái niệm chưa chắc` : D.tl.kn[l[0]].k, 'luyen'); },
+  thd: d => { UI.thd = d.v; saveUI(); render(true); }
+};
+addEventListener('keydown', e => { if (route() !== 'on-nhanh' || !UI.the || e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input,select,textarea,a')) return; if ((e.key === ' ' || e.key === 'Enter') && !e.target.closest('button:not(#the)')) { e.preventDefault(); if (!e.repeat) theLat(); } else if (UI.the.up && '123'.includes(e.key)) theCham(+e.key - 1); });
+function theHTML(s) {
+  const c = theDem(s), on = Math.min(c.den, c.moi ? 6 : 10), moi = Math.min(c.moi, 10 - on), G = theG(s);
+  return `<section class="card tiep thn"><div><p class="nhan">Thẻ nhớ</p><h2>${on ? `${on} thẻ cần ôn lại` : ''}${on && moi ? ', ' : ''}${moi ? `${moi} thẻ mới` : ''}${!on && !moi ? 'Lật lại 10 thẻ đã học' : ''}</h2><p class="mut">Đã thuộc ${c.thuoc}/${c.n} thẻ. Mỗi lượt 10 thẻ, khoảng 5 phút.</p>${s === 'tl' ? `<div class="row set2"><span>Mặt trước</span><button data-a="thd" data-v="f" aria-pressed="${UI.thd !== 'v'}">Tên khái niệm</button><button data-a="thd" data-v="v" aria-pressed="${UI.thd === 'v'}">Ví dụ</button></div>` : ''}<div class="row"><button class="pri" data-a="the" data-v="${s}">Lật 10 thẻ</button></div></div>${T.tho}</section>
+  <details class="tl card thg"><summary><span></span><span>Chọn nhóm thẻ</span><em>${G.length} nhóm</em></summary>${G.map((t, g) => { const d = theDem(s, g); return `<div class="ch"><div><b>${esc(t)}</b><div class="sm mut">Thuộc ${d.thuoc}/${d.n} thẻ${d.den ? `, ${d.den} thẻ cần ôn` : ''}</div></div><button data-a="the" data-v="${s}" data-g="${g}" aria-label="Lật thẻ nhóm ${esc(t)}">Lật</button>${thanh(d.thuoc, d.n - d.moi - d.thuoc, d.n)}</div>`; }).join('')}</details>`;
+}
 function vNhanh() {
+  if (UI.the && D.the[UI.the.s] && SUB[UI.the.s]) return vThe();
   const s = UI.on || ORDER.find(x => left(SUB[x].d) >= 0) || ALL[0], i = UI.onI || 0; let tabs = [], b = '';
   if (s === 'xh') {
     const weak = allXh().filter(q => !q.old && get('xh', q.n) !== 2), k = D.xh.clusters[i - 1], qs = k ? k.qs : weak;
@@ -606,8 +655,8 @@ function vNhanh() {
     b = i > D.xh.clusters.length ? `<h2>Cách làm câu tình huống</h2>${doc(D.xh.guide)}` : `<h2>${k ? `${ck(k)}. ${esc(k.name)}` : 'Các câu chưa thuộc'}</h2>${k?.note ? `<p class="sm mut">${k.note}</p>` : ''}${qs.map(q => `<section class="rev"><h2 style="font-size:20px">${nm(q)}. ${esc(q.t)}${q.tag ? ` <span class="sm mut">[${esc(q.tag)}]</span>` : ''}</h2>${de(q)}${doc(q.b)}${rateBtns('xh', q.n)}</section>`).join('') || '<p>Bạn đã thuộc hết các câu.</p>'}`;
   }
   else if (s === 'cs') b = D.cs.qs.map(q => `<section style="margin-bottom:34px"><h2>Câu ${q.n}. ${esc(q.t)}</h2><p class="key" style="max-width:760px">${esc(q.key)}</p>${doc(q.ol)}</section>`).join('');
-  else { tabs = ['Tổng ôn', ...D[s].th.map(t => t.t.split('. ')[0].replace('CHƯƠNG', 'Chương').replace(' lý thuyết', ''))]; b = i ? `<h2>${esc(D[s].th[i - 1].t)}</h2>${s === 'kh' && KC[i] ? `<div class="row">${KC[i].map(n => `<button data-a="go" data-go="hoc:kh:${n}">Nghe bài giảng ${n}</button>`).join('')}</div>` : ''}` + doc(D[s].th[i - 1].b) : D[s].sum.map(x => `<h2 style="margin-top:22px">${esc(x.t)}</h2>${doc(x.b)}`).join(''); }
-  app.innerHTML = `<div class="in pad"><h1>Ôn nhanh</h1><div class="tabs" role="group" aria-label="Môn">${ALL.map(x => `<button data-a="on" data-v="${x}" aria-pressed="${x === s}">${SUB[x].s}</button>`).join('')}</div>${tabs.length ? `<div class="tabs" role="group" aria-label="Phần" style="margin-top:-8px">${tabs.map((t, k) => `<button data-a="oni" data-i="${k}" aria-pressed="${k === i}">${esc(t)}</button>`).join('')}</div>` : ''}<div class="card">${tools()}${b}</div></div>`;
+  else { tabs = ['Tổng ôn', ...D[s].th.map(t => t.t.split('. ')[0].replace('CHƯƠNG', 'Chương').replace(' lý thuyết', '')), 'Bẫy hay gặp']; b = i > D[s].th.length ? `<h2>Bẫy hay gặp trong đề</h2><p class="sm mut">Gom từ cuối các bài giảng, là phần soạn thêm dựa trên tài liệu.</p>${D.the.bay[s].map(([t, l]) => `<h3>${esc(t)}</h3><div class="doc"><ul>${l.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}` : i ? `<h2>${esc(D[s].th[i - 1].t)}</h2>${KC[s]?.[i] ? `<div class="row">${KC[s][i].map(n => `<button data-a="go" data-go="hoc:${s}:${n}">Nghe bài giảng ${n}</button>`).join('')}</div>` : ''}` + doc(D[s].th[i - 1].b) : D[s].sum.map(x => `<h2 style="margin-top:22px">${esc(x.t)}</h2>${doc(x.b)}`).join(''); }
+  app.innerHTML = `<div class="in pad"><h1>Ôn nhanh</h1><div class="tabs" role="group" aria-label="Môn">${ALL.map(x => `<button data-a="on" data-v="${x}" aria-pressed="${x === s}">${SUB[x].s}</button>`).join('')}</div>${D.the[s] ? theHTML(s) : ''}<h2 class="dmn">Đọc trước giờ thi</h2>${tabs.length ? `<div class="tabs" role="group" aria-label="Phần">${tabs.map((t, k) => `<button data-a="oni" data-i="${k}" aria-pressed="${k === i}">${esc(t)}</button>`).join('')}</div>` : ''}<div class="card">${tools()}${b}</div></div>`;
 }
 
 /* ---------- HỌC GẤP: nghe giảng từ khóa môn Xã hội học ---------- */
@@ -668,11 +717,12 @@ const GA = {
 ['timeupdate', 'play', 'pause', 'ended'].forEach(e => AU.addEventListener(e, auShow));
 
 /* ---------- HỌC: bài giảng có hình, chữ hiện theo lời ---------- */
-const HA = new Audio(); HA.preload = 'metadata'; const DH = {}; const BG = {cs: 1, kh: 1}; /* môn đã có bài giảng */
-const KC = {1: [1, 2], 2: [3, 4, 5], 3: [6, 7], 4: [8]}; /* chương lý thuyết KHNT → các bài giảng */
+const HA = new Audio(); HA.preload = 'metadata'; const DH = {}; const BG = {cs: 1, kh: 1, tl: 1}; /* môn đã có bài giảng */
+const KC = {kh: {1: [1, 2], 2: [3, 4, 5], 3: [6, 7], 4: [8]}, tl: {1: [1], 2: [5, 6, 3], 3: [1, 2, 4], 4: [9], 5: [10, 8], 6: [7]}}; /* phần lý thuyết → các bài giảng */
+const CB = {tl: [1, 3, 2, 3, 2, 2, 6, 5, 4, 5]}, chuong = (s, n) => s === 'tl' ? CB.tl[n - 1] : +Object.keys(KC.kh).find(c => KC.kh[c].includes(n)); /* bài giảng → phần lý thuyết */
 let hT = 0, hS = -1, hSrc = '', hDay = false, hLuu = 0, hXep = null, hLoi = false, hGo = null, hTam = false; /* hTam: đang nghe lại một đoạn, không ghi đè chỗ học dở */
 const bai = () => { const [s, n] = (UI.bai || '').split(':'); return DH[s]?.find(x => x.n === +n); }, bk = () => 'h:' + UI.bai, bx = (s, n) => get('nhap', `x:${s}:${n}`);
-async function napHoc(s) { if (DH[s] || !BG[s]) return; try { const r = await fetch(`data/hoc_${s}.json?v=17`); if (!r.ok) throw r.status; DH[s] = await r.json(); } catch (e) { DH[s] = null; hLoi = true; console.warn(e); } if (route() === 'hoc') render(); }
+async function napHoc(s) { if (DH[s] || !BG[s]) return; try { const r = await fetch(`data/hoc_${s}.json?v=18`); if (!r.ok) throw r.status; DH[s] = await r.json(); } catch (e) { DH[s] = null; hLoi = true; console.warn(e); } if (route() === 'hoc') render(); }
 const phut = d => Math.max(1, Math.round(d / 60)) + ' phút';
 function vBaiGiang() {
   const m = (UI.bai || '').split(':')[0], s = m && BG[m] ? m : BG[UI.hs] ? UI.hs : SUB[UI.hs] ? UI.hs : ORDER.find(x => BG[x] && left(SUB[x].d) >= 0) || Object.keys(BG)[0];
@@ -685,6 +735,17 @@ function vBaiGiang() {
   <div class="dsb">${l.map(x => { const p = get('nhap', `h:${s}:${x.n}`) || 0, ok = bx(s, x.n); return `<button class="card m-${s}" data-a="hb" data-v="${s}:${x.n}"><span class="so">${ok ? '✓' : x.n}</span><span><b>${esc(x.t)}</b><small>${phut(x.d)}${ok ? ' · đã học' : p > 5 ? ` · dừng ở ${mmss(p)}` : ''}</small><span class="bar"><i style="width:${ok ? 100 : Math.round(p / x.d * 100)}%"></i></span></span></button>`; }).join('')}</div>`
   : BG[s] ? `<section class="card"><h2>Chưa tải được bài giảng</h2><p>Kiểm tra mạng rồi thử lại.</p><button class="pri" data-a="hlai">Tải lại</button></section>` : `<section class="card"><h2>Bài giảng ${esc(SUB[s].s)} chưa có</h2><p>Môn này sẽ được thêm bài giảng sau. Bây giờ bạn đọc lý thuyết từng chương trước nhé.</p><button class="pri" data-a="go" data-go="on:${s}:1">Đọc lý thuyết</button></section>`}</div>`;
 }
+/* kiểm tra ngay: 5 câu của bài vừa nghe, mỗi khái niệm một câu, câu chưa làm đi trước */
+const cauBai = (s, n) => D[s].q.map(q => q.n).filter(q => D.ly[s][q][0] === n);
+function kiemBai(s, n) {
+  const nh = {}; if (s === 'tl') D.tl.kn.forEach((k, i) => k.n.forEach(q => { nh[q] = i; }));
+  const co = new Set(), l = shuffle(cauBai(s, n)).sort((a, b) => (get(s, a) ? vung(s, a) ? 2 : 0 : 1) - (get(s, b) ? vung(s, b) ? 2 : 0 : 1)).filter(q => { const k = nh[q] ?? 'q' + q; return co.has(k) ? false : co.add(k); });
+  startQuiz(s, l.slice(0, 5), `Kiểm tra bài ${n}, ${SUB[s].s}`, 'luyen');
+}
+function ktHTML(s, n) {
+  const l = cauBai(s, n), v = l.filter(q => vung(s, q)).length;
+  return l.length ? `<section class="card" id="kt"><h2>Kiểm tra ngay</h2><p>${l.length > 5 ? `Bài này có ${l.length} câu trong bộ đề, bạn đang vững ${v} câu. Làm thử 5 câu khi vừa nghe xong.` : `Bài này có ${l.length} câu trong bộ đề.`}</p><div class="row"><button class="pri" data-a="go" data-go="kt:${s}:${n}">Làm ${Math.min(5, l.length)} câu</button>${l.length > 5 ? `<button data-a="go" data-go="cd:${s}:${n}">Luyện cả bài</button>` : ''}</div></section>` : `<section class="card" id="kt"><h2>Kiểm tra ngay</h2><p>Bộ câu hỏi bạn gửi không có câu nào về bài này. Nội dung lấy từ giáo trình, nên học sau các bài khác.</p></section>`;
+}
 function vBai() {
   const b = bai(), [s, n] = UI.bai.split(':');
   if (hSrc !== UI.bai) { HA.pause(); hSrc = UI.bai; HA.src = `audio/hoc/${s}${n}.mp3?v=${b.d}`; hT = Math.min(get('nhap', bk()) || 0, b.d - 3); HA.currentTime = hT; hDay = hT < 1; hLoi = false; }
@@ -696,8 +757,9 @@ function vBai() {
   <div class="row dkp"><label>Tốc độ <select id="hsp">${[[.85, 'Chậm hơn'], [1, 'Bình thường'], [1.15, 'Nhanh vừa'], [1.3, 'Nhanh'], [1.5, 'Rất nhanh']].map(([v, t]) => `<option value="${v}" ${v === (UI.hsp || 1) ? 'selected' : ''}>${t}</option>`).join('')}</select></label><label><input type="checkbox" id="htd" ${UI.htd === false ? '' : 'checked'}> Dừng ở câu hỏi để tôi tự trả lời</label>${document.fullscreenEnabled ? '<button class="txt" data-a="hto">Toàn màn hình</button>' : ''}</div>
   ${b.dy?.length ? '<section class="card" id="xep"></section>' : ''}
   <details class="card loi" id="loi"><summary><b>Đọc lời giảng</b></summary><p class="sm mut">Bấm vào câu nào để nghe từ câu đó.</p><div class="doc">${b.sc.map((c, i) => `<h3>${esc(c.h)}</h3>${c.p.map(p => `<p>${p.map(([t, x, k]) => `<span data-a="hq" data-v="${t}" ${k ? 'class="k"' : ''}>${esc(x)}</span>`).join(' ')}</p>`).join('')}${c.k === 'nho' || c.k === 'viet' || c.k === 'bay' ? `<ul>${c.it.map(x => `<li>${esc(x[0])}</li>`).join('')}</ul>${c.m ? `<p><b>Mẹo nhớ:</b> ${esc(c.m)}</p>` : ''}${c.a ? `<p>${esc(c.a)}</p>` : ''}` : ''}`).join('')}</div></details>
-  <p class="sm mut">Ví dụ đời thường, hình ảnh so sánh, câu hỏi và mẹo nhớ là phần giảng thêm, không có trong tài liệu. ${s === 'cs' ? `Khi viết bài, dùng nội dung ở <button class="txt" data-a="go" data-go="bai:${n}">bài mẫu câu ${n}</button>.` : `Nội dung nguyên văn ở <button class="txt" data-a="go" data-go="on:kh:${Object.keys(KC).find(c => KC[c].includes(+n))}">lý thuyết chương ${Object.keys(KC).find(c => KC[c].includes(+n))}</button>.`}</p>
-  <div class="row">${DH[s].some(x => x.n === +n - 1) ? `<button data-a="hb" data-v="${s}:${+n - 1}">Bài trước</button>` : ''}${DH[s].some(x => x.n === +n + 1) ? `<button data-a="hb" data-v="${s}:${+n + 1}">Bài ${+n + 1}</button>` : ''}${s === 'kh' ? '<a class="btn" href="#trac-nghiem">Làm trắc nghiệm</a>' : ''}</div></div>`;
+  <p class="sm mut">Ví dụ đời thường, hình ảnh so sánh, câu hỏi và mẹo nhớ là phần giảng thêm, không có trong tài liệu. ${s === 'cs' ? `Khi viết bài, dùng nội dung ở <button class="txt" data-a="go" data-go="bai:${n}">bài mẫu câu ${n}</button>.` : `Nội dung nguyên văn ở <button class="txt" data-a="go" data-go="on:${s}:${chuong(s, +n)}">${chuong(s, +n) === 6 ? 'bảng 100 khái niệm' : 'lý thuyết chương ' + chuong(s, +n)}</button>${s === 'tl' && +n < 9 && +n !== 7 ? ' và <button class="txt" data-a="go" data-go="on:tl:6">bảng 100 khái niệm</button>' : ''}.`}</p>
+  ${s === 'cs' ? '' : ktHTML(s, +n)}
+  <div class="row">${DH[s].some(x => x.n === +n - 1) ? `<button data-a="hb" data-v="${s}:${+n - 1}">Bài trước</button>` : ''}${DH[s].some(x => x.n === +n + 1) ? `<button data-a="hb" data-v="${s}:${+n + 1}">Bài ${+n + 1}</button>` : ''}</div></div>`;
   veXep(); hv();
 }
 /* dựng một cảnh */
@@ -743,7 +805,7 @@ HA.addEventListener('pause', () => { if (hT < (bai()?.d || 0) - 2) hLuuT(); hv()
 HA.addEventListener('ended', () => {
   const b = bai(); if (!b) return; const [s, n] = UI.bai.split(':'); put('nhap', 'x:' + UI.bai, 1); put('nhap', bk(), 0); hT = b.d - .5;
   const t = s === 'cs' && TASKS.find(t => (t.id === 'g:cs:h' + n || t.id === `g:cs:h${n}~1`) && !get('plan', t.id)); if (t) put('plan', t.id, 1);
-  hv(); if ($('#hm')) $('#hm').textContent = 'Xong bài này rồi.' + (t ? ' Việc này trong Lịch thi đã được tick.' : ''); if ($('#xep')) $('#xep').scrollIntoView({block: 'nearest'});
+  hv(); if ($('#hm')) $('#hm').textContent = 'Xong bài này rồi.' + (t ? ' Việc này trong Lịch thi đã được tick.' : ''); if (route() === 'hoc') ($('#xep') || $('#kt'))?.scrollIntoView({block: 'nearest'});
 });
 /* tự xếp lại dàn ý */
 const xepO = () => route() === 'tu-luan' ? {n: UI.es, dy: D.ly.cs[UI.es].dy, tl: 1, key: 't' + UI.es} : {n: bai().n, dy: bai().dy, key: UI.bai};
@@ -753,7 +815,7 @@ function veXep() {
 }
 const HB = {
   hs: d => { UI.hs = d.v; UI.bai = ''; hLoi = false; saveUI(); render(); }, hb: d => { hTam = false; if (hSrc === d.v) hSrc = ''; UI.bai = d.v; UI.hs = d.v.split(':')[0]; saveUI(); render(); }, hra: () => { UI.bai = ''; saveUI(); render(); }, hlai: () => { hLoi = false; delete DH[UI.hs || 'cs']; render(); },
-  hp: () => { if (HA.paused) hPhat(); else HA.pause(); }, h10: d => hTua(hT + +d.v), hc: d => hCanh(+d.v), hq: d => { hTua(+d.v); hPhat(); }, hda: () => { const c = bai().sc[hS]; hTua(c.ta); hPhat(); },
+  hp: () => { if (HA.paused) hPhat(); else { HA.pause(); if (hT < bai().d - 2) hLuuT(); } }, h10: d => hTua(hT + +d.v), hc: d => hCanh(+d.v), hq: d => { hTua(+d.v); hPhat(); }, hda: () => { const c = bai().sc[hS]; hTua(c.ta); hPhat(); },
   hto: () => { if (document.fullscreenElement) document.exitFullscreen(); else $('#san').requestFullscreen().catch(() => {}); }, hx0: () => { hXep = null; veXep(); },
   hx: d => { const j = +d.i; if (j === hXep.k) { hXep.k++; hXep.w = -1; } else { hXep.w = j; hXep.sai++; } if (hXep.k === xepO().dy.length && (route() === 'tu-luan' || bai()?.m === 'cs' || (UI.bai || '').startsWith('cs:'))) { xongB(xepO().n, 'xep'); veBuoc(); } veXep(); $('#xep button')?.focus({preventScroll: true}); }
 };
@@ -774,11 +836,11 @@ function render(keep) {
 let skip = false;
 function nav(r) { if (route() !== r || !location.hash) { skip = true; location.hash = r; } saveUI(); render(); }
 addEventListener('hashchange', () => { if (readMo()) return; if (skip) { skip = false; return; } render(); });
-$('#nav').addEventListener('click', e => { const a = e.target.closest('a'); if (a && a.hasAttribute('aria-current')) { const r = route(); if (r === 'van-dap') UI.hoc = 0; if (r === 'tu-luan') UI.es = 0; if (r === 'hoc') UI.bai = ''; if (r === 'trac-nghiem' && UI.quiz?.done) UI.quiz = null; saveUI(); render(); } });
+$('#nav').addEventListener('click', e => { const a = e.target.closest('a'); if (a && a.hasAttribute('aria-current')) { const r = route(); if (r === 'van-dap') UI.hoc = 0; if (r === 'tu-luan') UI.es = 0; if (r === 'hoc') UI.bai = ''; if (r === 'on-nhanh') UI.the = null; if (r === 'trac-nghiem' && UI.quiz?.done) UI.quiz = null; saveUI(); render(); } });
 app.addEventListener('click', e => {
   const w = e.target.closest('.mask .kw'); if (w) { w.classList.toggle('on'); return; }
   const b = e.target.closest('[data-a]'); if (!b || b.type === 'checkbox') return; const d = b.dataset, z = UI.quiz;
-  if (GA[d.a]) return GA[d.a](d); if (HB[d.a]) return HB[d.a](d); if (HL[d.a]) return HL[d.a](d);
+  if (GA[d.a]) return GA[d.a](d); if (HB[d.a]) return HB[d.a](d); if (HL[d.a]) return HL[d.a](d); if (HT[d.a]) return HT[d.a](d);
   ({
     form: () => { F = null; UI.form = true; UI.edit = false; saveUI(); render(); }, formx: () => { F = null; UI.form = false; saveUI(); render(); }, ...FA, edit: () => { UI.edit = !UI.edit; saveUI(); render(true); },
     del: () => { setTasks(TASKS.filter(t => t.id !== d.k)); render(true); },
@@ -835,8 +897,8 @@ let dk = today().getTime(); document.addEventListener('visibilitychange', () => 
 
 (async () => {
   try {
-    const f = async n => { const r = await fetch(`data/${n}.json?v=17`); if (!r.ok) throw r.status; return r.json(); };
-    const [cs, kh, tl, ly] = await Promise.all(['cs', 'kh', 'tl', 'luyen'].map(f)); D = {cs, kh, tl, ly};
+    const f = async n => { const r = await fetch(`data/${n}.json?v=18`); if (!r.ok) throw r.status; return r.json(); };
+    const [cs, kh, tl, ly, the] = await Promise.all(['cs', 'kh', 'tl', 'luyen', 'the'].map(f)); D = {cs, kh, tl, ly, the};
     if (SUB.xh) { const [xh, th, giang] = await Promise.all(['xh', 'th', 'giang'].map(f)); xh.clusters.forEach(c => { c.qs = c.qs.filter(q => !BO.includes(q.n)); }); xh.clusters = [...xh.clusters.filter(c => c.qs.length), ...th.clusters]; xh.guide = th.guide; Object.assign(D, {xh, giang}); }
     load(); render(); readMo(); connect();
   } catch (e) { app.innerHTML = '<p class="in load">Không tải được tài liệu ôn. Hãy tải lại trang.</p>'; console.error(e); }

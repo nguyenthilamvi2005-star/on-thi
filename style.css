@@ -266,3 +266,13 @@ textarea.ngan{min-height:210px}.ckn{margin:12px 0}.tks{display:flex;flex-wrap:wr
 .kho[hidden]{display:none}#tiep{scroll-margin:20px 0 120px}.quiz .yel,.bt .yel{background:var(--yel);color:var(--on-yel);border-color:var(--link)}
 @media(max-width:999px){.kho{position:sticky;bottom:calc(74px + env(safe-area-inset-bottom));z-index:3;max-height:34vh;overflow-y:auto;border:1px solid var(--line);box-shadow:var(--sh)}.kho button{min-height:44px;padding:7px 13px}}
 @media(max-width:700px){.dh{flex-wrap:nowrap;gap:7px}.dh button{padding-inline:11px;font-size:15px}.cd2 button{padding-inline:12px}.tiep svg{width:120px}}
+
+/* thẻ nhớ */
+.thc{display:flex;flex-direction:column;justify-content:center;gap:14px;width:100%;min-height:300px;padding:28px;margin:14px 0 18px;border:2px solid var(--line);border-radius:26px;background:var(--card);color:var(--ink);text-align:center;white-space:normal;box-shadow:0 8px 24px light-dark(#8f72c722,#0004)}
+button.thc{align-items:center;cursor:pointer}.thc>small{font-size:16px;color:var(--mut)}.thc>span{font:700 38px/1.2 "Patrick Hand",sans-serif;text-wrap:balance}.thc>span.dai{font:600 21px/1.5 "Be Vietnam Pro",sans-serif}.thc>em{font-style:normal;font-size:15px;color:var(--link)}
+.thc.lung{text-align:left;justify-content:flex-start;gap:10px;animation:lat .22s ease-out}.thc.lung h2{margin:0;font-size:30px}.thc.lung p{margin:0;font-size:17px;line-height:1.6}.thc .thd{font-weight:600}.thc .lan{padding:12px 14px;border-radius:14px;background:var(--soft)}.thc:focus{outline:0}.thc:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.thr{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.thr button{display:flex;flex-direction:column;align-items:center;min-height:64px;padding:10px 6px;white-space:normal}.thr b{font-size:18px}.thr small{font-size:13.5px}
+.thg{padding-block:6px}.dmn{margin:26px 0 12px}@keyframes lat{from{opacity:0;transform:rotateX(12deg)}to{opacity:1;transform:none}}
+@media(max-width:700px){.thc{min-height:250px;padding:20px 18px}.thc>span{font-size:32px}.thc.lung h2{font-size:27px}}@media(prefers-reduced-motion:reduce){.thc.lung{animation:none}}
+.thr{scroll-margin-bottom:24px}@media(max-width:820px){.thr{scroll-margin-bottom:104px}.thc.lung{min-height:0}}
+.thr button{border-radius:20px}.thd::first-letter{text-transform:uppercase}@media(max-width:700px){#app .thn svg{display:none}}

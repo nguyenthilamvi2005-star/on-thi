@@ -33,6 +33,7 @@ Khi `config.js` còn là `null`, web vẫn dùng được nhưng tiến độ ch
 - `hinh.js`: hình minh họa trong bài giảng, tự vẽ bằng SVG
 - `data/hoc_<môn>.json`, `audio/hoc/`: bài giảng ở trang Học, gồm lời giảng, mốc thời gian và giọng đọc
 - `data/luyen.json`: câu trắc nghiệm nào thuộc đoạn giảng nào, các ô điền từ khóa và dàn ý của 9 câu tự luận
+- `data/the.json`: thẻ nhớ ba môn, ghi chú chỗ dễ nhầm và bẫy hay gặp. Thẻ chấm Chưa hoặc Tạm quay lại hôm sau, Thuộc thì sau 3 ngày rồi 7 ngày, luôn trước ngày thi
 - `data/`, `img/`: nội dung ôn thi
 - `vendor/firebase.js`: thư viện Firebase đóng gói sẵn
 

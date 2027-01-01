@@ -84,5 +84,19 @@ window.HINH = (() => {
   ${g(2, '<path d="M108 84V68H118V78H142V68H152V84L146 124H114Z" class="f"/><circle cx="130" cy="64" r="13" class="hor"/>' + t(92, 84, 'thụ thể', 'end'))}
   ${g(3, '<path d="M134 130L168 166" class="mt"/><circle cx="184" cy="178" r="11" class="ca"/>' + t(202, 176, 'cAMP', 'start'))}
   ${g(4, '<path d="M196 190L232 212M196 190L214 236M262 218L310 200M262 222L316 232M246 244L290 270" class="mt"/>' + [[240, 222], [216, 246], [322, 196], [330, 236], [302, 278], [356, 214], [362, 250], [340, 272]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="9" class="f"/>`).join(''))}`);
+  /* tảng băng ý thức */
+  o.bang = svg('buoc', `<path d="M0 126C60 116 120 136 180 126S300 116 360 126S450 134 480 126V360H0Z" class="te"/>
+  ${g(1, '<path d="M184 122L214 62L246 34L280 74L306 122Z" class="f sang"/>' + t(326, 76, 'Ý thức', 'start'))}
+  ${g(2, '<path d="M176 130H314L334 172H152Z" class="f"/>' + t(350, 160, 'Tiền ý thức', 'start'))}
+  ${g(3, '<path d="M150 178H336L372 232L332 302L246 342L160 306L112 236Z" class="f"/>' + t(242, 256, 'Vô thức'))}
+  <path d="M0 126C60 116 120 136 180 126S300 116 360 126S450 134 480 126" class="mang"/>`);
+  /* tháp nhu cầu */
+  o.thap = svg('buoc', ['Sinh lý', 'An toàn', 'Yêu thương', 'Tôn trọng', 'Tự thể hiện'].map((s, i) => { const y = 342 - i * 64, a = 206 - i * 40, b = a - 36; return g(i + 1, `<path d="M${240 - a} ${y}H${240 + a}L${240 + Math.max(b, 8)} ${y - 58}H${240 - Math.max(b, 8)}Z" class="f${i % 2 ? ' sang' : ''}"/>` + t(240, y - 22, s)); }).join(''));
+  /* ba góc của Bandura */
+  o.tamgiac = svg('mo', `<path d="M196 96L118 232M128 240L206 104M284 96L362 232M352 240L274 104M166 290H314M314 302H166" class="mt"/><path d="M111 218l7 14 13-8M193 116l13-12 7 15M349 224l13 8 7-14M267 119l7-15 13 12M302 281l12 9-12 9M178 293l-12 9 12 9" class="mt"/>
+  ${[[1, 240, 62, 'Cá nhân'], [2, 90, 292, 'Hành vi'], [3, 390, 292, 'Môi trường']].map(([k, x, y, s]) => g(k, `<rect x="${x - 76}" y="${y - 34}" width="152" height="68" rx="34" class="f"/>` + t(x, y + 6, s))).join('')}`);
+  /* bốn góc của Eysenck */
+  o.goc = svg('buoc', `<path d="M240 44V316M70 180H410" class="truc"/>${t(240, 30, 'Không ổn định')}${t(240, 342, 'Ổn định')}${t(6, 172, 'Hướng', 'start')}${t(6, 196, 'nội', 'start')}${t(474, 172, 'Hướng', 'end')}${t(474, 196, 'ngoại', 'end')}
+  ${[[1, 322, 112, 'Nóng nảy'], [2, 322, 248, 'Hăng hái'], [3, 158, 248, 'Bình thản'], [4, 158, 112, 'Ưu tư']].map(([k, x, y, s]) => g(k, `<rect x="${x - 68}" y="${y - 44}" width="136" height="88" rx="20" class="f"/>` + t(x, y + 6, s))).join('')}`);
   return o;
 })();
