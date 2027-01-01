@@ -787,7 +787,7 @@ const KC = {kh: {1: [1, 2], 2: [3, 4, 5], 3: [6, 7], 4: [8]}, tl: {1: [1], 2: [5
 const CB = {tl: [1, 3, 2, 3, 2, 2, 6, 5, 4, 5]}, chuong = (s, n) => s === 'tl' ? CB.tl[n - 1] : +Object.keys(KC.kh).find(c => KC.kh[c].includes(n)); /* bài giảng → phần lý thuyết */
 let hT = 0, hS = -1, hSrc = '', hDay = false, hLuu = 0, hXep = null, hLoi = false, hGo = null, hTam = false; /* hTam: đang nghe lại một đoạn, không ghi đè chỗ học dở */
 const bai = () => { const [s, n] = (UI.bai || '').split(':'); return DH[s]?.find(x => x.n === +n); }, bk = () => 'h:' + UI.bai, bx = (s, n) => get('nhap', `x:${s}:${n}`);
-async function napHoc(s) { if (DH[s] || !BG[s]) return; try { const r = await fetch(`data/hoc_${s}.json?v=24`); if (!r.ok) throw r.status; DH[s] = await r.json(); } catch (e) { DH[s] = null; hLoi = true; console.warn(e); } if (route() === 'hoc' || (route() === 'on-nhanh' && UI.ba)) render(); }
+async function napHoc(s) { if (DH[s] || !BG[s]) return; try { const r = await fetch(`data/hoc_${s}.json?v=25`); if (!r.ok) throw r.status; DH[s] = await r.json(); } catch (e) { DH[s] = null; hLoi = true; console.warn(e); } if (route() === 'hoc' || (route() === 'on-nhanh' && UI.ba)) render(); }
 const phut = d => Math.max(1, Math.round(d / 60)) + ' phút';
 function vBaiGiang() {
   const m = (UI.bai || '').split(':')[0], s = m && BG[m] ? m : BG[UI.hs] ? UI.hs : SUB[UI.hs] ? UI.hs : ORDER.find(x => BG[x] && left(SUB[x].d) >= 0) || Object.keys(BG)[0];
@@ -949,6 +949,12 @@ const NK = 'onthi-nhac', nd = () => { try { return JSON.parse(localStorage.getIt
 const coNh = 'Notification' in window, yen = () => get('cfg', 'nhac') || [1350, 420];
 const trongYen = m => { const [a, b] = yen(); return a === b ? false : a < b ? m >= a && m < b : m >= a || m < b; };
 const swR = () => navigator.serviceWorker ? navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).catch(() => null) : Promise.resolve(null);
+const nhanCuoi = async () => { try { const r = await (await caches.open('nhac')).match('nhan'); return r ? await r.json() : null; } catch { return null; } };
+async function veNhan() {
+  const x = $('#nhn'); if (!x) return; const v = await nhanCuoi(), d = v && new Date(v.l);
+  x.textContent = !v ? 'Máy này chưa nhận được tin nào từ máy chủ.' : `Máy này nhận tin gần nhất lúc ${hm(d.getHours() * 60 + d.getMinutes())} ngày ${dm(iso(d))}: “${v.t}”.${v.loi ? ' Trình duyệt không hiện được: ' + v.loi : ''}`;
+}
+setInterval(veNhan, 4000);
 async function bao(tag, t, body, g) {
   const o = {body, tag, icon: 'icon-192.png', lang: 'vi', data: {go: g}}, r = await Promise.race([swR(), new Promise(z => setTimeout(z, 4000))]);
   try { if (r) return await r.showNotification(t, o); const n = new Notification(t, o); n.onclick = () => { focus(); location.hash = '#mo/' + g; n.close(); }; } catch (e) { console.warn(e); }
@@ -959,7 +965,7 @@ const thietBi = () => Object.entries(ST.cfg).filter(([k, v]) => k.startsWith('tk
 let FM = null;
 async function layMa() {
   const r = await swR(); if (!r) throw {code: 'sw'};
-  if (!FM) { const m = await import('./vendor/fcm.js?v=24'); if (!await m.isSupported()) throw {code: 'khong'}; FM = {m, x: m.getMessaging(m.getApps().length ? m.getApp() : m.initializeApp(window.FIREBASE_CONFIG))}; }
+  if (!FM) { const m = await import('./vendor/fcm.js?v=25'); if (!await m.isSupported()) throw {code: 'khong'}; FM = {m, x: m.getMessaging(m.getApps().length ? m.getApp() : m.initializeApp(window.FIREBASE_CONFIG))}; }
   return FM.m.getToken(FM.x, {serviceWorkerRegistration: r});
 }
 function tatDay() { const o = nd(); if (o.id) put('cfg', 'tk:' + o.id, null); ndLuu({...o, uid: ''}); if (FM) FM.m.deleteToken(FM.x).catch(() => {}); }
@@ -994,7 +1000,7 @@ function nhacHTML() {
   const chan = !coNh || (co && !ho) ? `<p class="tip">${ip ? 'iPhone chỉ cho web báo khi bạn thêm web vào Màn hình chính: mở web bằng Safari, bấm nút Chia sẻ, chọn Thêm vào MH chính, rồi mở web từ biểu tượng đó và đăng nhập lại.' : 'Trình duyệt này không hỗ trợ thông báo. Hãy mở web bằng Chrome hoặc Edge.'}</p>` : q === 'denied' ? '<p class="tip">Trình duyệt đang chặn thông báo của web này. Bấm biểu tượng bên trái thanh địa chỉ, cho phép Thông báo rồi tải lại trang.</p>' : '';
   return `<section class="card" id="nhac"><h2>Nhắc học</h2>${chan}
   ${co ? `<h3>Cả khi web đã đóng</h3><p>Báo trước khi vào khung học, khi bạn có thể đã quên một việc, và buổi tối nếu còn việc chưa tick. Tối đa 3 lần mỗi ngày, có thể đến trễ vài phút tới vài chục phút.</p>
-  ${chan ? '' : !ME ? '<p>Bạn cần đăng nhập để web biết lịch của bạn.</p><button class="pri" data-a="login">Đăng nhập</button>' : `<div class="row"><button ${day ? '' : 'class="pri" '}data-a="nhday">${day ? 'Tắt trên thiết bị này' : 'Bật trên thiết bị này'}</button></div>${thietBi() ? `<p class="sm mut">Đang bật trên ${thietBi()} thiết bị.</p>` : ''}`}` : ''}
+  ${chan ? '' : !ME ? '<p>Bạn cần đăng nhập để web biết lịch của bạn.</p><button class="pri" data-a="login">Đăng nhập</button>' : `<div class="row"><button ${day ? '' : 'class="pri" '}data-a="nhday">${day ? 'Tắt trên thiết bị này' : 'Bật trên thiết bị này'}</button>${day ? '<button data-a="nhthu">Hiện thử ngay</button>' : ''}</div>${day ? '<p class="sm" id="nhn"></p>' : ''}${thietBi() ? `<p class="sm mut">Đang bật trên ${thietBi()} thiết bị.</p>` : ''}`}` : ''}
   <p class="sm" id="nhm" role="status"></p>
   ${day ? '' : `<h3>Khi web đang mở</h3><p>Báo đúng giờ bắt đầu khung học và khi một việc qua giờ mà chưa tick, tối đa 3 lần mỗi ngày. Chỉ cần để web mở ở một tab.</p>${chan ? '' : `<div class="row"><button ${on || co ? '' : 'class="pri" '}data-a="nhbat">${on ? 'Tắt nhắc trên máy này' : 'Bật nhắc trên máy này'}</button>${on ? '<button data-a="nhthu">Gửi thử</button>' : ''}</div>`}`}
   <div class="row yl"><span>Giờ yên lặng</span><label>từ <input type="time" id="yla" value="${ti(a)}"></label><label>đến <input type="time" id="ylb" value="${ti(b)}"></label></div>
@@ -1012,7 +1018,7 @@ const HN = {
     try { await batDay(); render(true); noi('Đã bật. Thông báo xác nhận sẽ đến trong khoảng 30 phút (từ 6:00 đến 24:00). Bạn có thể đóng web.'); }
     catch (e) { console.warn(e); render(true); noi('Chưa đăng ký được thiết bị này. Kiểm tra mạng rồi thử lại. Nếu dùng Brave hoặc tab ẩn danh, hãy chuyển sang Chrome hoặc Edge bình thường.'); }
   },
-  nhthu: async () => { await bao('thu', 'Nhắc học đã bật', 'Tới giờ học, bạn sẽ nhận thông báo như thế này.', 'lich'); if ($('#nhm')) $('#nhm').textContent = 'Đã gửi. Nếu không thấy, kiểm tra chế độ Không làm phiền của máy.'; }
+  nhthu: async () => { await bao('thu', 'Nhắc học đã bật', 'Tới giờ học, bạn sẽ nhận thông báo như thế này.', 'lich'); if ($('#nhm')) $('#nhm').textContent = 'Trình duyệt đã hiện một thông báo thử. Nếu bạn không thấy, Windows hoặc điện thoại đang ẩn thông báo của trình duyệt: kiểm tra chế độ Không làm phiền (Focus assist) và mục Thông báo trong phần Cài đặt của máy.'; }
 };
 
 const V = {'lich': vLich, 'tien-do': vTien, 'hoc': vBaiGiang, 'van-dap': vVan, 'trac-nghiem': vTrac, 'tu-luan': vLuan, 'on-nhanh': vNhanh, 'hoc-gap': vGap}; if (!SUB.xh) { delete V['van-dap']; delete V['hoc-gap']; }
@@ -1089,7 +1095,7 @@ let dk = today().getTime(); document.addEventListener('visibilitychange', () => 
 
 (async () => {
   try {
-    const f = async n => { const r = await fetch(`data/${n}.json?v=24`); if (!r.ok) throw r.status; return r.json(); };
+    const f = async n => { const r = await fetch(`data/${n}.json?v=25`); if (!r.ok) throw r.status; return r.json(); };
     const [cs, kh, tl, ly, the] = await Promise.all(['cs', 'kh', 'tl', 'luyen', 'the'].map(f)); D = {cs, kh, tl, ly, the};
     if (SUB.xh) { const [xh, th, giang] = await Promise.all(['xh', 'th', 'giang'].map(f)); xh.clusters.forEach(c => { c.qs = c.qs.filter(q => !BO.includes(q.n)); }); xh.clusters = [...xh.clusters.filter(c => c.qs.length), ...th.clusters]; xh.guide = th.guide; Object.assign(D, {xh, giang}); }
     load(); render(); readMo(); connect();
