@@ -226,6 +226,11 @@ const FA = {
     if (!d || d < N.d) m.textContent = 'Chọn hôm nay hoặc một ngày sắp tới.'; else if (a == null || b - a < 30) m.textContent = 'Giờ kết thúc phải sau giờ bắt đầu ít nhất 30 phút. Học tới nửa đêm thì nhập 00:00.';
     else if (d === N.d && b - Math.max(a, N.m) < 30) m.textContent = 'Khoảng giờ này hôm nay đã qua hoặc sắp hết.'; else xepRn({d, a, b});
   },
+  chua: d => {
+    const t = TASKS.find(x => x.id === d.k), c = get('cfg', 'o'), N = now(); if (!t) return; put('plan', t.id, null);
+    if (c.ban) { const o = {...c, rn: rnCon(c), start: c.start < N.d ? N.d : c.start}, {l} = build(o), x = l.find(y => y.id === t.id || y.id.startsWith(t.id + '~')); put('cfg', 'o', o); setTasks(l); UI.bq = ''; UI.bao = `Đã trả lại "${t.t}" và xếp lại lịch. ${x?.d ? `Việc này học lúc ${hm(x.a)} ${x.d === N.d ? 'hôm nay' : 'ngày ' + dm(x.d)}.` : 'Việc này chưa có chỗ, xem ở phần kế hoạch bên dưới.'}`; }
+    else UI.bao = `Đã bỏ dấu tick của "${t.t}".`; saveUI(); render();
+  },
   'redo-plan': () => { const c = get('cfg', 'o'); if (!c.ban) { F = null; UI.form = true; saveUI(); render(); return; } const o = {...c, start: iso(today())}, {l} = build(o); put('cfg', 'o', o); setTasks(l); render(); },
   doilo: () => { const r = shiftLate(get('cfg', 'o'), TASKS, lo(), now()), m = new Map(r.ok.map(t => [t.id, t])); setTasks(TASKS.map(t => m.get(t.id) || t)); UI.bq = ''; UI.bao = `Đã dời ${r.ok.length} việc vào giờ rảnh.` + (r.con.length ? ` Còn ${r.con.length} việc chưa có chỗ, nên bấm "Xếp lại cả lịch".` : ''); saveUI(); render(true); },
   tmgo: () => { const t = UI.tm || {len: +$('#tml').value, left: +$('#tml').value * 60}, x = tmLeft(); try { ACX ||= new AudioContext(); ACX.resume(); } catch {} UI.tm = t.end ? {len: t.len, left: Math.ceil(x)} : {len: t.len, end: Date.now() + (x || t.len * 60) * 1000}; document.title = TEN; saveUI(); veTm(); },
@@ -318,6 +323,7 @@ function vLich() {
     return `<div class="m-${s} ${s === nx ? 'next' : ''}"><span class="tile">${T.i[s]}</span><div><h2>${x.s}</h2><p>${WD[day(x.d).getDay()]}, ${dm(x.d)}${O.gio?.[s] != null ? ' lúc ' + hm(O.gio[s]) : ''} · ${x.f.split(',')[0]}</p></div><b>${n > 0 ? `${n}<small>ngày</small>` : `<small>${n ? 'Đã thi' : 'Hôm nay'}</small>`}</b><div class="bar"><i style="width:${a / b * 100}%"></i></div><p class="pt">${t}</p></div>`;
   }).join('');
   const T0 = PLAN.find(p => left(p[0]) >= 0 && p[1].length), n = T0 ? left(T0[0]) : 0, lt = lo(), nt = keTiep(), xep = TASKS.filter(t => !t.d && !get('plan', t.id) && conThi(t));
+  const daX = TASKS.filter(t => t.id.startsWith('g:') && SUB[t.s] && get('plan', t.id) && conThi(t));
   const logs = Object.entries(ST.log).filter(e => e[1][0]).sort((a, b) => b[0] - a[0]).slice(0, 5);
   const nn = nx ? left(SUB[nx].d) : -1, td = T0 ? T0[1] : [], dn = td.filter(t => get('plan', t.id)).length;
   const luc = !nt ? '' : nt.a == null ? (nt.d === N.d ? 'Hôm nay' : left(nt.d) === 1 ? 'Ngày mai' : 'Ngày ' + dm(nt.d)) : nt.d === N.d ? nt.a <= N.m ? `Đang tới giờ, học đến ${hm(het(nt))}` : `Lúc ${hm(nt.a)} hôm nay` : `${left(nt.d) === 1 ? 'Ngày mai' : 'Ngày ' + dm(nt.d)} lúc ${hm(nt.a)}`;
@@ -335,6 +341,7 @@ function vLich() {
   <section class="card tam"><span class="tai"></span><span class="tai"></span>${T.mat}<h2>Hẹn giờ tập trung</h2><b id="tmr" role="timer">25:00</b><div class="row"><button class="pri" data-a="tmgo" id="tmgo">Bắt đầu</button><select id="tml" aria-label="Thời lượng">${[[25, '25 phút'], [45, '45 phút'], [5, 'Nghỉ 5 phút'], [10, 'Nghỉ 10 phút']].map(([v, t]) => `<option value="${v}" ${v === (UI.tm?.len || 25) ? 'selected' : ''}>${t}</option>`).join('')}</select></div><p class="sm mut" id="tms" role="status"></p></section></div>
   <div class="two"><section class="card kh"><div class="row sp"><h2>${!T0 ? 'Đã xong lịch ôn' : n === 0 ? 'Kế hoạch hôm nay' : n === 1 ? 'Kế hoạch ngày mai' : 'Kế hoạch ngày ' + dm(T0[0])}</h2>${T.no}</div>${nx ? `<p class="rnl">${rR ? `Giờ học riêng ngày này: ${hm(rR.a)}–${rR.b === 1440 ? '24:00' : hm(rR.b)}. ` : ''}<button class="txt" data-a="rn">${rR ? 'Đổi' : 'Hôm nay rảnh hoặc bận khác mọi khi?'}</button></p>` : ''}${ngay}
   ${lt.filter(t => t.d < N.d).length ? `<details class="tl"><summary><span></span><span>Việc bị lỡ từ hôm trước (${lt.filter(t => t.d < N.d).length})</span></summary>${lt.filter(t => t.d < N.d).map(t => taskHTML(t, 'c')).join('')}</details>` : ''}
+  ${daX.length ? `<details class="tl"><summary><span></span><span>Việc web đang ghi là đã xong (${daX.length})</span></summary><p class="sm mut">Việc nào thật ra chưa học thì bấm "Chưa học", web sẽ xếp lại lịch.</p>${daX.map(t => `<div class="dax"><span>${esc(t.t)}<small>${SUB[t.s].s} · tick ngày ${dm(tickDay(t.id))}</small></span><button data-a="chua" data-k="${esc(t.id)}" aria-label="Chưa học: ${esc(t.t)}">Chưa học</button></div>`).join('')}</details>` : ''}
   ${xep.length ? `<h3>Chưa có chỗ trong lịch (${xep.length} việc, ${hrs(xep.reduce((a, t) => a + t.h, 0))})</h3><p class="sm mut">Giờ rảnh không đủ cho các việc này. Tăng giờ học, bớt giờ bận, hoặc bấm "Sửa từng việc" để tự chọn ngày.</p><details class="tl"><summary><span></span><span>Xem các việc này</span></summary>${xep.map(t => taskHTML(t, 'c')).join('')}</details><button data-a="form" style="margin-top:12px">Tìm thêm chỗ</button>` : ''}</section>
   <div class="side"><section class="card cd"><h2 class="hd">Lịch thi và tiến độ</h2>${cd}</section>
   <section class="card chu"><h2>Cần chú ý</h2>${T.tho}
@@ -745,7 +752,7 @@ const KC = {kh: {1: [1, 2], 2: [3, 4, 5], 3: [6, 7], 4: [8]}, tl: {1: [1], 2: [5
 const CB = {tl: [1, 3, 2, 3, 2, 2, 6, 5, 4, 5]}, chuong = (s, n) => s === 'tl' ? CB.tl[n - 1] : +Object.keys(KC.kh).find(c => KC.kh[c].includes(n)); /* bài giảng → phần lý thuyết */
 let hT = 0, hS = -1, hSrc = '', hDay = false, hLuu = 0, hXep = null, hLoi = false, hGo = null, hTam = false; /* hTam: đang nghe lại một đoạn, không ghi đè chỗ học dở */
 const bai = () => { const [s, n] = (UI.bai || '').split(':'); return DH[s]?.find(x => x.n === +n); }, bk = () => 'h:' + UI.bai, bx = (s, n) => get('nhap', `x:${s}:${n}`);
-async function napHoc(s) { if (DH[s] || !BG[s]) return; try { const r = await fetch(`data/hoc_${s}.json?v=19`); if (!r.ok) throw r.status; DH[s] = await r.json(); } catch (e) { DH[s] = null; hLoi = true; console.warn(e); } if (route() === 'hoc') render(); }
+async function napHoc(s) { if (DH[s] || !BG[s]) return; try { const r = await fetch(`data/hoc_${s}.json?v=20`); if (!r.ok) throw r.status; DH[s] = await r.json(); } catch (e) { DH[s] = null; hLoi = true; console.warn(e); } if (route() === 'hoc') render(); }
 const phut = d => Math.max(1, Math.round(d / 60)) + ' phút';
 function vBaiGiang() {
   const m = (UI.bai || '').split(':')[0], s = m && BG[m] ? m : BG[UI.hs] ? UI.hs : SUB[UI.hs] ? UI.hs : ORDER.find(x => BG[x] && left(SUB[x].d) >= 0) || Object.keys(BG)[0];
@@ -920,7 +927,7 @@ let dk = today().getTime(); document.addEventListener('visibilitychange', () => 
 
 (async () => {
   try {
-    const f = async n => { const r = await fetch(`data/${n}.json?v=19`); if (!r.ok) throw r.status; return r.json(); };
+    const f = async n => { const r = await fetch(`data/${n}.json?v=20`); if (!r.ok) throw r.status; return r.json(); };
     const [cs, kh, tl, ly, the] = await Promise.all(['cs', 'kh', 'tl', 'luyen', 'the'].map(f)); D = {cs, kh, tl, ly, the};
     if (SUB.xh) { const [xh, th, giang] = await Promise.all(['xh', 'th', 'giang'].map(f)); xh.clusters.forEach(c => { c.qs = c.qs.filter(q => !BO.includes(q.n)); }); xh.clusters = [...xh.clusters.filter(c => c.qs.length), ...th.clusters]; xh.guide = th.guide; Object.assign(D, {xh, giang}); }
     load(); render(); readMo(); connect();
