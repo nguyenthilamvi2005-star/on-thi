@@ -30,18 +30,20 @@
   }
   /* ---------- xếp việc vào giờ rảnh ----------
      o = {subs: {kh: '2027-01-11', …}, gio: {kh: 480}, hours (tối đa mỗi ngày), start, rest: [0..6], ngu: [giờ ngủ, giờ dậy],
-          ban: {thứ: [[từ, đến, tên], …]}, bng: [{d, a, b, t}], vao: 'sang' | 'chieu' | 'toi', core}. Giờ tính bằng phút từ 0:00. */
+          ban: {thứ: [[từ, đến, tên], …]}, bng: [{d, a, b, t}], rn: [{d, a, b}] (giờ rảnh riêng của một ngày, thay cho lịch tuần), vao: 'sang' | 'chieu' | 'toi', core}. Giờ tính bằng phút từ 0:00. */
   const WIN = {sang: [0, 720], chieu: [720, 1080], toi: [1080, 1440]}, GAN = {sang: ['sang', 'chieu', 'toi'], chieu: ['chieu', 'toi', 'sang'], toi: ['toi', 'chieu', 'sang']};
   const r5 = m => Math.max(5, Math.round(m / 5) * 5);
   const cut = (l, a, b) => l.flatMap(([x, y]) => b <= x || a >= y ? [[x, y]] : [[x, a], [b, y]].filter(([p, q]) => q - p >= 5));
   const size = l => l.reduce((n, [a, b]) => n + b - a, 0), mins = t => Math.round(t.h * 60);
+  const rieng = (o, d) => (o.rn || []).find(x => x.d === d);
+  const tuan = (o, d) => { const r = rieng(o, d); return r ? [[0, r.a], [r.b, 1440]] : o.ban?.[wd(d)] || []; };
   /* Khoảng rảnh của một ngày. blocks = việc đã chiếm chỗ [{d, a, b}]. */
   function free(o, d, now, blocks = []) {
     const [ng, day] = o.ngu || [1380, 390], S = Object.keys(o.subs); let end = ng <= 720 ? 1440 : ng;
     if (S.some(s => o.subs[s] === add(d, 1))) end = Math.min(end, 1350);
-    let l = day < end ? [[day, end]] : [];
-    if (o.rest?.includes(wd(d))) l = [];
-    (o.ban?.[wd(d)] || []).forEach(([a, b]) => l = cut(l, a, b));
+    const r = rieng(o, d); let l = r ? cut([[r.a, r.b]], S.some(s => o.subs[s] === add(d, 1)) ? 1350 : 1440, 1440) : day < end ? [[day, end]] : [];
+    if (!r && o.rest?.includes(wd(d))) l = [];
+    tuan(o, d).forEach(([a, b]) => l = cut(l, a, b));
     (o.bng || []).filter(x => x.d === d).forEach(x => l = cut(l, x.a, x.b));
     /* Chưa biết giờ thi thì để trống tới 17:00. */
     S.filter(s => o.subs[s] === d).forEach(s => { const g = o.gio?.[s]; l = g == null ? cut(l, 0, 1020) : cut(l, g - 60, g + 150); });
@@ -79,7 +81,7 @@
         miss.push(...Q[s]); Q[s] = []; const id = `g:${s}:cuoi`; if (dne(id)) return;
         const g = o.gio?.[s], t = {id, d, s, h: .5, t: 'Trước giờ thi: đọc lướt phần còn yếu', g: s === 'cs' ? 'on:cs' : `on:${s}:0`};
         /* đặt sớm trong ngày, xong trước giờ thi 45 phút; không có chỗ thì để người học tự chọn lúc */
-        let w = [[(o.ngu || [0, 390])[1] + 15, g == null ? 1440 : g - 45]]; (o.ban?.[wd(d)] || []).forEach(([a, b]) => w = cut(w, a, b)); (o.bng || []).filter(y => y.d === d).forEach(y => w = cut(w, y.a, y.b)); (x.blocks || []).filter(y => y.d === d).forEach(y => w = cut(w, y.a, y.b)); if (x.now && x.now.d === d) w = cut(w, 0, x.now.m + 5); on.forEach(y => o.gio?.[y] != null && (w = cut(w, o.gio[y] - 45, o.gio[y] + 150))); out.filter(y => y.d === d && y.a != null).forEach(y => w = cut(w, y.a, y.a + mins(y)));
+        let w = [[(o.ngu || [0, 390])[1] + 15, g == null ? 1440 : g - 45]]; tuan(o, d).forEach(([a, b]) => w = cut(w, a, b)); (o.bng || []).filter(y => y.d === d).forEach(y => w = cut(w, y.a, y.b)); (x.blocks || []).filter(y => y.d === d).forEach(y => w = cut(w, y.a, y.b)); if (x.now && x.now.d === d) w = cut(w, 0, x.now.m + 5); on.forEach(y => o.gio?.[y] != null && (w = cut(w, o.gio[y] - 45, o.gio[y] + 150))); out.filter(y => y.d === d && y.a != null).forEach(y => w = cut(w, y.a, y.a + mins(y)));
         w = w.filter(([a, b]) => b - a >= 30 && a <= (g == null ? 600 : 1440))[0]; if (w) { t.a = Math.ceil(w[0] / 5) * 5; l = cut(l, t.a - 5, t.a + 35); } out.push(t);
       });
       /* ôn lại phần mới học sau 1 và 3 ngày, gộp mỗi môn một lượt ngắn */
