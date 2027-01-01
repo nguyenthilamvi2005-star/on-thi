@@ -50,7 +50,7 @@ Câu sai quay lại sau 3 câu rồi hỏi lại hôm sau. Hôm sau đúng và c
 
 ## Thông báo đẩy khi web đã đóng
 
-GitHub Actions chạy `nhac/gui.mjs` khoảng 15 phút một lần, đọc lịch của những người đã bật nhắc rồi gửi qua Firebase Cloud Messaging, tối đa 3 lời mỗi người mỗi ngày.
+GitHub Actions chạy `nhac/gui.mjs` theo lịch 15 phút một lần (thực tế thường cách nhau 40–45 phút, nên lời báo giờ học được gửi trong khoảng 30 phút trước đến 30 phút sau giờ bắt đầu), đọc lịch của những người đã bật nhắc rồi gửi qua Firebase Cloud Messaging, tối đa 3 lời mỗi người mỗi ngày.
 
 1. Firebase, **Project settings → Service accounts → Generate new private key**, tải tệp JSON.
 2. GitHub, **Settings → Secrets and variables → Actions → New repository secret**, tên `FIREBASE_SERVICE_ACCOUNT`, dán toàn bộ nội dung tệp. Xóa tệp đã tải.

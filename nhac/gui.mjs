@@ -20,7 +20,8 @@ export function chon(cfg, plan, sent, t, z) {
   const toi = N.m >= 1230;
   /* trước 20:30 chỉ dùng 2 lời, để dành 1 lời cho buổi tối */
   if (toi || sent.length < 2) {
-    const a = ch.filter(x => x.a - N.m <= 15 && N.m - x.a <= 20 && N.m < het(x) && !sent.includes('a' + x.id) && !T.some(y => y !== x && het(y) <= x.a && het(y) > x.a - 20)).sort((x, y) => x.a - y.a)[0];
+    /* GitHub thường chạy cách nhau 40–45 phút, nên khoảng nhắc phải rộng hơn thế */
+    const a = ch.filter(x => x.a - N.m <= 30 && N.m - x.a <= 30 && N.m < het(x) && !sent.includes('a' + x.id) && !T.some(y => y !== x && het(y) <= x.a && het(y) > x.a - 20)).sort((x, y) => x.a - y.a)[0];
     if (a) return {id: 'a' + a.id, t: a.a > N.m ? 'Sắp đến giờ học' : 'Đến giờ học rồi', b: `${hm(a.a)} · ${MON[a.s] ? MON[a.s] + ': ' : ''}${a.t}`, go: 'tiep'};
   }
   /* vừa tick việc gì trong 90 phút qua thì người học đang học, không nhắc nữa */
