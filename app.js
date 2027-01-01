@@ -74,7 +74,7 @@ async function login() {
   signing = false;
 }
 const note = t => { const n = $('#note'); n.textContent = t; n.hidden = !t; };
-async function logout() { clearTimeout(timer); await Promise.race([flush(), new Promise(r => setTimeout(r, 3000))]); await FB.signOut(FB.auth); }
+async function logout() { if (dayOn()) tatDay(); clearTimeout(timer); await Promise.race([flush(), new Promise(r => setTimeout(r, 3000))]); await FB.signOut(FB.auth); }
 async function connect() {
   if (!window.FIREBASE_CONFIG) return;
   try {
@@ -83,7 +83,7 @@ async function connect() {
     if (window.FIREBASE_EMULATOR) { m.connectAuthEmulator(FB.auth, 'http://127.0.0.1:9099', {disableWarnings: true}); m.connectFirestoreEmulator(FB.db, '127.0.0.1', 8080); }
     m.onAuthStateChanged(FB.auth, u => {
       if (u?.uid === ME?.uid) { account(); if (!u && !$('.cd,.setup')) render(); return; }
-      stop?.(); stop = null; ready = false; dirty.clear(); clearTimeout(timer); ME = u; load(); account(); if (MO) setTimeout(openMo);
+      stop?.(); stop = null; ready = false; dayXem = false; dirty.clear(); clearTimeout(timer); ME = u; load(); account(); if (MO) setTimeout(openMo);
       if (u) { UI.wait = !ST.cfg.o; watch(); } else sync('Đã đăng xuất. Tiến độ mới sẽ lưu trên máy này.');
       render();
     });
@@ -412,9 +412,10 @@ function icsText() {
 function taiIcs() { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([icsText()], {type: 'text/calendar;charset=utf-8'})); a.download = 'lich-on-thi.ics'; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 6e4); }
 /* link trong lịch điện thoại, dạng #mo/tn:tl:6, mở thẳng bài cần học */
 function readMo() { const m = /^#mo\/([\w:]+)$/.exec(decodeURIComponent(location.hash)); if (!m) return false; MO = m[1]; history.replaceState(null, '', '#lich'); openMo(); return true; }
-function openMo() { const g = MO, [a, b] = g.split(':'); if (!FB && window.FIREBASE_CONFIG) setTimeout(() => { MO = ''; }, 8000); else MO = ''; if (!g) return; if (a === 'ranh') { const m = Math.min(1410, Math.max(0, +b || 0)); moRn(m); return nav('lich'); } if (UI.quiz && !UI.quiz.done && UI.quiz.mode === 'thi') return nav('trac-nghiem'); if (!({on: 1, bai: 1, hoc: 1, tn: 1, sai: 1, de: 1, thong: 1, the: 1, ba: 1, cd: 1, kt: 1, tiendo: 1})[a] || (a !== 'bai' && a !== 'de' && a !== 'tiendo' && !SUB[b])) return render(); go(g); }
+function openMo() { const g = MO, [a, b] = g.split(':'); if (!FB && window.FIREBASE_CONFIG) setTimeout(() => { MO = ''; }, 8000); else MO = ''; if (!g) return; if (a === 'ranh') { const m = Math.min(1410, Math.max(0, +b || 0)); moRn(m); return nav('lich'); } if (UI.quiz && !UI.quiz.done && UI.quiz.mode === 'thi') return nav('trac-nghiem'); if (!({on: 1, bai: 1, hoc: 1, tn: 1, sai: 1, de: 1, thong: 1, the: 1, ba: 1, cd: 1, kt: 1, tiendo: 1, tiep: 1, lich: 1})[a] || (a !== 'bai' && a !== 'de' && a !== 'tiendo' && a !== 'tiep' && a !== 'lich' && !SUB[b])) return render(); go(g); }
 function go(g) {
   const [a, b, c, e] = g.split(':');
+  if (a === 'tiep') { const k = keTiep(), h = k && k.d === now().d && gOf(k); if (h && h !== 'tiep') return go(h); nav('lich'); }
   if (a === 'vd') learn(+b);
   if (a === 'gap') nav('hoc-gap');
   if (a === 'cau') { UI.hoc = +b; nav('van-dap'); }
@@ -786,7 +787,7 @@ const KC = {kh: {1: [1, 2], 2: [3, 4, 5], 3: [6, 7], 4: [8]}, tl: {1: [1], 2: [5
 const CB = {tl: [1, 3, 2, 3, 2, 2, 6, 5, 4, 5]}, chuong = (s, n) => s === 'tl' ? CB.tl[n - 1] : +Object.keys(KC.kh).find(c => KC.kh[c].includes(n)); /* bài giảng → phần lý thuyết */
 let hT = 0, hS = -1, hSrc = '', hDay = false, hLuu = 0, hXep = null, hLoi = false, hGo = null, hTam = false; /* hTam: đang nghe lại một đoạn, không ghi đè chỗ học dở */
 const bai = () => { const [s, n] = (UI.bai || '').split(':'); return DH[s]?.find(x => x.n === +n); }, bk = () => 'h:' + UI.bai, bx = (s, n) => get('nhap', `x:${s}:${n}`);
-async function napHoc(s) { if (DH[s] || !BG[s]) return; try { const r = await fetch(`data/hoc_${s}.json?v=22`); if (!r.ok) throw r.status; DH[s] = await r.json(); } catch (e) { DH[s] = null; hLoi = true; console.warn(e); } if (route() === 'hoc' || (route() === 'on-nhanh' && UI.ba)) render(); }
+async function napHoc(s) { if (DH[s] || !BG[s]) return; try { const r = await fetch(`data/hoc_${s}.json?v=23`); if (!r.ok) throw r.status; DH[s] = await r.json(); } catch (e) { DH[s] = null; hLoi = true; console.warn(e); } if (route() === 'hoc' || (route() === 'on-nhanh' && UI.ba)) render(); }
 const phut = d => Math.max(1, Math.round(d / 60)) + ' phút';
 function vBaiGiang() {
   const m = (UI.bai || '').split(':')[0], s = m && BG[m] ? m : BG[UI.hs] ? UI.hs : SUB[UI.hs] ? UI.hs : ORDER.find(x => BG[x] && left(SUB[x].d) >= 0) || Object.keys(BG)[0];
@@ -952,10 +953,32 @@ async function bao(tag, t, body, g) {
   const o = {body, tag, icon: 'icon-192.png', lang: 'vi', data: {go: g}}, r = await Promise.race([swR(), new Promise(z => setTimeout(z, 4000))]);
   try { if (r) return await r.showNotification(t, o); const n = new Notification(t, o); n.onclick = () => { focus(); location.hash = '#mo/' + g; n.close(); }; } catch (e) { console.warn(e); }
 }
+/* thông báo đẩy khi web đã đóng: mã thiết bị lưu trong cfg của tài khoản, GitHub Actions đọc rồi gửi (nhac/gui.mjs) */
+const dayOn = () => { const o = nd(); return !!(window.NHAC_DAY && ME && o.uid === ME.uid && o.id && get('cfg', 'tk:' + o.id)); };
+const thietBi = () => Object.entries(ST.cfg).filter(([k, v]) => k.startsWith('tk:') && v[0]).length;
+let FM = null;
+async function layMa() {
+  const r = await swR(); if (!r) throw {code: 'sw'};
+  if (!FM) { const m = await import('./vendor/fcm.js?v=23'); if (!await m.isSupported()) throw {code: 'khong'}; FM = {m, x: m.getMessaging(m.getApps().length ? m.getApp() : m.initializeApp(window.FIREBASE_CONFIG))}; }
+  return FM.m.getToken(FM.x, {serviceWorkerRegistration: r});
+}
+function tatDay() { const o = nd(); if (o.id) put('cfg', 'tk:' + o.id, null); ndLuu({...o, uid: ''}); if (FM) FM.m.deleteToken(FM.x).catch(() => {}); }
+async function batDay() {
+  const me = ME, t = await layMa(); if (!t || ME !== me) throw {code: 'ma'}; const o = nd(), id = o.id || Math.random().toString(36).slice(2, 10);
+  ndLuu({...o, id, uid: me.uid}); put('cfg', 'tk:' + id, {t, l: Date.now(), z: new Date().getTimezoneOffset()});
+}
+/* mã thiết bị có thể đổi theo thời gian: mở web thì kiểm tra lại */
+let dayXem = false;
+async function giuDay() {
+  const o = nd(); if (dayXem || !ready || !dayOn() || !coNh) return; dayXem = true;
+  if (Notification.permission !== 'granted') return tatDay();
+  try { const me = ME, t = await layMa(), c = get('cfg', 'tk:' + o.id); if (ME === me && t && c && c.t !== t) put('cfg', 'tk:' + o.id, {...c, t}); } catch (e) { console.warn(e); }
+}
+setInterval(giuDay, 7000);
 let cham = Date.now(); ['pointerdown', 'keydown'].forEach(e => addEventListener(e, () => { cham = Date.now(); }, {passive: true}));
 /* tối đa 3 lời nhắc mỗi ngày: lúc bắt đầu một khung học, và khi một việc đã qua giờ mà chưa tick */
 function nhacNho() {
-  const o = nd(), N = now(); if (!o.on || !coNh || Notification.permission !== 'granted' || trongYen(N.m)) return;
+  const o = nd(), N = now(); if (!o.on || dayOn() || !coNh || Notification.permission !== 'granted' || trongYen(N.m)) return;
   const ids = o.d === N.d ? o.ids || [] : []; if (ids.length >= 3) return;
   const T = TASKS.filter(t => t.d === N.d && t.a != null && conThi(t)), ch = T.filter(t => !get('plan', t.id));
   const a = ch.find(t => t.a <= N.m && N.m < t.a + 10 && !ids.includes('a' + t.id) && !T.some(x => x !== t && het(x) <= t.a && het(x) > t.a - 20));
@@ -967,15 +990,28 @@ setInterval(nhacNho, 20000); if (nd().on) swR();
 navigator.serviceWorker?.addEventListener('message', e => { if (typeof e.data?.go === 'string' && /^[\w:]+$/.test(e.data.go)) location.hash = '#mo/' + e.data.go; });
 function nhacHTML() {
   const q = coNh ? Notification.permission : '', on = nd().on && q === 'granted', [a, b] = yen(), ip = /iPhone|iPad/.test(navigator.userAgent);
-  return `<section class="card" id="nhac"><h2>Nhắc học</h2><h3>Khi web đang mở</h3><p>Báo lúc bắt đầu khung học và khi một việc qua giờ mà chưa tick, tối đa 3 lần mỗi ngày. Để web mở ở một tab là được, không cần nhìn vào.</p>
-  ${!coNh ? `<p class="tip">${ip ? 'iPhone chỉ cho web báo khi bạn thêm web vào Màn hình chính: bấm nút Chia sẻ trong Safari, chọn Thêm vào MH chính, rồi mở web từ biểu tượng đó.' : 'Trình duyệt này không hỗ trợ thông báo. Hãy mở web bằng Chrome hoặc Edge.'}</p>` : q === 'denied' ? '<p class="tip">Trình duyệt đang chặn thông báo của web này. Bấm biểu tượng bên trái thanh địa chỉ, cho phép Thông báo rồi tải lại trang.</p>'
-  : `<div class="row"><button ${on ? '' : 'class="pri" '}data-a="nhbat">${on ? 'Tắt nhắc trên máy này' : 'Bật nhắc trên máy này'}</button>${on ? '<button data-a="nhthu">Gửi thử</button>' : ''}</div>`}<p class="sm" id="nhm" role="status"></p>
+  const day = dayOn() && q === 'granted', co = window.NHAC_DAY, ho = co && coNh && 'PushManager' in window && navigator.serviceWorker, icsCo = TASKS.some(t => t.a != null && t.d >= iso(today()));
+  const chan = !coNh || (co && !ho) ? `<p class="tip">${ip ? 'iPhone chỉ cho web báo khi bạn thêm web vào Màn hình chính: mở web bằng Safari, bấm nút Chia sẻ, chọn Thêm vào MH chính, rồi mở web từ biểu tượng đó và đăng nhập lại.' : 'Trình duyệt này không hỗ trợ thông báo. Hãy mở web bằng Chrome hoặc Edge.'}</p>` : q === 'denied' ? '<p class="tip">Trình duyệt đang chặn thông báo của web này. Bấm biểu tượng bên trái thanh địa chỉ, cho phép Thông báo rồi tải lại trang.</p>' : '';
+  return `<section class="card" id="nhac"><h2>Nhắc học</h2>${chan}
+  ${co ? `<h3>Cả khi web đã đóng</h3><p>Báo trước khi vào khung học, khi bạn có thể đã quên một việc, và buổi tối nếu còn việc chưa tick. Tối đa 3 lần mỗi ngày, có thể đến trễ vài phút tới vài chục phút.</p>
+  ${chan ? '' : !ME ? '<p>Bạn cần đăng nhập để web biết lịch của bạn.</p><button class="pri" data-a="login">Đăng nhập</button>' : `<div class="row"><button ${day ? '' : 'class="pri" '}data-a="nhday">${day ? 'Tắt trên thiết bị này' : 'Bật trên thiết bị này'}</button></div>${thietBi() ? `<p class="sm mut">Đang bật trên ${thietBi()} thiết bị.</p>` : ''}`}` : ''}
+  <p class="sm" id="nhm" role="status"></p>
+  ${day ? '' : `<h3>Khi web đang mở</h3><p>Báo đúng giờ bắt đầu khung học và khi một việc qua giờ mà chưa tick, tối đa 3 lần mỗi ngày. Chỉ cần để web mở ở một tab.</p>${chan ? '' : `<div class="row"><button ${on || co ? '' : 'class="pri" '}data-a="nhbat">${on ? 'Tắt nhắc trên máy này' : 'Bật nhắc trên máy này'}</button>${on ? '<button data-a="nhthu">Gửi thử</button>' : ''}</div>`}`}
   <div class="row yl"><span>Giờ yên lặng</span><label>từ <input type="time" id="yla" value="${ti(a)}"></label><label>đến <input type="time" id="ylb" value="${ti(b)}"></label></div>
-  <h3>Khi web đã đóng</h3><p>Web đã đóng thì không tự báo được. Hãy tải lịch học vào lịch điện thoại, mỗi việc sẽ được nhắc trước 10 phút. Xếp lại lịch thì cần tải lại.</p><button data-a="ics" ${TASKS.some(t => t.a != null && t.d >= iso(today())) ? '' : 'disabled'}>Tải tệp lịch</button></section>`;
+  <h3>Bằng lịch điện thoại</h3><p>${co ? 'Cách chắc nhất để được báo đúng giờ.' : 'Web đã đóng thì không tự báo được.'} Tải lịch học vào lịch điện thoại, mỗi việc sẽ được nhắc trước 10 phút. Xếp lại lịch thì cần tải lại.</p><button data-a="ics" ${icsCo ? '' : 'disabled'}>Tải tệp lịch</button></section>`;
 }
 const HN = {
   ba: d => { UI.ba = d.v; UI.the = null; saveUI(); render(); }, bax: () => { UI.ba = null; saveUI(); render(); },
   nhbat: async () => { const o = nd(); if (o.on && Notification.permission === 'granted') { ndLuu({...o, on: false}); render(true); return; } let q = Notification.permission; if (q === 'default') q = await Notification.requestPermission(); ndLuu({...o, on: q === 'granted'}); if (q === 'granted') swR(); render(true); if ($('#nhm')) $('#nhm').textContent = q === 'granted' ? 'Đã bật. Bấm Gửi thử để xem thông báo hiện thế nào.' : 'Trình duyệt chưa cho phép thông báo.'; },
+  nhday: async (d, el) => {
+    const noi = t => { if ($('#nhm')) $('#nhm').textContent = t; };
+    if (dayOn()) { tatDay(); render(true); return noi('Đã tắt trên thiết bị này.'); }
+    let q = Notification.permission; if (q === 'default') q = await Notification.requestPermission();
+    if (q !== 'granted') { render(true); return noi('Trình duyệt chưa cho phép thông báo.'); }
+    noi('Đang đăng ký thiết bị…');
+    try { await batDay(); render(true); noi('Đã bật. Thông báo xác nhận sẽ đến trong khoảng 30 phút (từ 6:00 đến 24:00). Bạn có thể đóng web.'); }
+    catch (e) { console.warn(e); render(true); noi('Chưa đăng ký được thiết bị này. Kiểm tra mạng rồi thử lại. Nếu dùng Brave hoặc tab ẩn danh, hãy chuyển sang Chrome hoặc Edge bình thường.'); }
+  },
   nhthu: async () => { await bao('thu', 'Nhắc học đã bật', 'Tới giờ học, bạn sẽ nhận thông báo như thế này.', 'lich'); if ($('#nhm')) $('#nhm').textContent = 'Đã gửi. Nếu không thấy, kiểm tra chế độ Không làm phiền của máy.'; }
 };
 
@@ -1053,7 +1089,7 @@ let dk = today().getTime(); document.addEventListener('visibilitychange', () => 
 
 (async () => {
   try {
-    const f = async n => { const r = await fetch(`data/${n}.json?v=22`); if (!r.ok) throw r.status; return r.json(); };
+    const f = async n => { const r = await fetch(`data/${n}.json?v=23`); if (!r.ok) throw r.status; return r.json(); };
     const [cs, kh, tl, ly, the] = await Promise.all(['cs', 'kh', 'tl', 'luyen', 'the'].map(f)); D = {cs, kh, tl, ly, the};
     if (SUB.xh) { const [xh, th, giang] = await Promise.all(['xh', 'th', 'giang'].map(f)); xh.clusters.forEach(c => { c.qs = c.qs.filter(q => !BO.includes(q.n)); }); xh.clusters = [...xh.clusters.filter(c => c.qs.length), ...th.clusters]; xh.guide = th.guide; Object.assign(D, {xh, giang}); }
     load(); render(); readMo(); connect();

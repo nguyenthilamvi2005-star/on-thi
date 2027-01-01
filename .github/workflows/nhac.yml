@@ -1,0 +1,22 @@
+name: Nhắc học
+# 6:04 đến 23:49 giờ Việt Nam, 15 phút một lần. GitHub có thể chạy trễ vài phút tới vài chục phút.
+on:
+  schedule:
+    - cron: '4,19,34,49 0-16,23 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: nhac
+  cancel-in-progress: false
+jobs:
+  gui:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - run: node nhac/gui.mjs
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}

@@ -8,3 +8,5 @@ window.FIREBASE_CONFIG = {
   messagingSenderId: '705426041006',
   appId: '1:705426041006:web:2e7d138244659de442253f'
 };
+// Thông báo đẩy khi web đã đóng (nhac/gui.mjs). Chỉ đặt true khi kho đã có khóa FIREBASE_SERVICE_ACCOUNT trong GitHub Secrets.
+window.NHAC_DAY = false;
