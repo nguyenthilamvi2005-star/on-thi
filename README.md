@@ -1,6 +1,6 @@
 # Ôn thi cuối kỳ
 
-Web tĩnh ôn thi 4 môn. Mỗi người tự lập lộ trình (môn, ngày thi, số giờ mỗi ngày) và lưu tiến độ riêng.
+Web tĩnh ôn thi 3 môn (Xã hội học đã thi xong, đang ẩn bằng `AN` trong `app.js`). Mỗi người tự lập lộ trình (môn, ngày thi, số giờ mỗi ngày) và lưu tiến độ riêng.
 
 ## 1. Bật web
 

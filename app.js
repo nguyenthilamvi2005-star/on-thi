@@ -8,7 +8,9 @@ const SUB = {
   kh: {t: 'Nhập môn khoa học nhận thức', s: 'Khoa học nhận thức', d: '2027-01-11', f: 'Trắc nghiệm, 40–50 câu'},
   cs: {t: 'Cơ sở sinh lý thần kinh của hành vi', s: 'Sinh lý thần kinh', d: '2027-01-12', f: 'Tự luận, 9 câu'},
   tl: {t: 'Tâm lý học nhân cách', s: 'Tâm lý học nhân cách', d: '2027-01-15', f: 'Trắc nghiệm'}};
-const ALL = ['xh', 'kh', 'cs', 'tl'], RATE = ['Chưa', 'Tạm', 'Thuộc'], WD = ['CN', 'Thứ 2', 'Thứ 3', 'Thứ 4', 'Thứ 5', 'Thứ 6', 'Thứ 7'];
+/* Môn đã thi xong, không hiện trên web nữa. Để [] và thêm lại liên kết Vấn đáp trong index.html nếu muốn hiện lại Xã hội học. */
+const AN = ['xh']; AN.forEach(s => delete SUB[s]);
+const ALL = ['xh', 'kh', 'cs', 'tl'].filter(s => SUB[s]), RATE = ['Chưa', 'Tạm', 'Thuộc'], WD = ['CN', 'Thứ 2', 'Thứ 3', 'Thứ 4', 'Thứ 5', 'Thứ 6', 'Thứ 7'];
 /* câu có trong tài liệu nhưng không thi; để [] nếu muốn hiện lại */
 const BO = [36, 37, 38, 39, 40, 41];
 let D = {}, PLAN = [], ORDER = [], TASKS = [];
@@ -19,7 +21,7 @@ const blank = () => Object.fromEntries(DOCS.map(d => [d, {}]));
 let ST = blank(), UI = {}, ME = null, FB = null, stop = null, signing = false;
 const key = () => KEY + (ME ? '-' + ME.uid : '');
 const read = k => { try { const o = JSON.parse(localStorage.getItem(k) || '{}'); return Object.fromEntries(DOCS.map(d => [d, o[d] || {}])); } catch { return blank(); } };
-const load = () => { ST = read(key()); try { UI = JSON.parse(localStorage.getItem(key() + '-ui') || '{}'); } catch { UI = {}; } if (UI.draw && UI.draw.v !== 3) UI.draw = null; if (/^\d+$/.test(UI.scope) && !D.xh.clusters.some(c => c.n === +UI.scope)) UI.scope = 'all'; if (UI.on === 'xh') UI.onI = Math.min(UI.onI || 0, D.xh.clusters.length + 1); if (UI.quiz?.s === 'kh' && UI.quiz.ids.some(n => n < 1001)) UI.quiz = null; setup(); };
+const load = () => { ST = read(key()); try { UI = JSON.parse(localStorage.getItem(key() + '-ui') || '{}'); } catch { UI = {}; } if (UI.draw && UI.draw.v !== 3) UI.draw = null; if (AN.includes(UI.on)) { UI.on = ''; UI.onI = 0; } if (D.xh && /^\d+$/.test(UI.scope) && !D.xh.clusters.some(c => c.n === +UI.scope)) UI.scope = 'all'; if (UI.on === 'xh') UI.onI = Math.min(UI.onI || 0, D.xh.clusters.length + 1); if (UI.quiz?.s === 'kh' && UI.quiz.ids.some(n => n < 1001)) UI.quiz = null; setup(); };
 const saveLocal = () => { try { localStorage.setItem(key(), JSON.stringify(ST)); } catch {} };
 const saveUI = () => { try { localStorage.setItem(key() + '-ui', JSON.stringify(UI)); } catch {} };
 const get = (d, k) => ST[d][k]?.[0];
@@ -109,7 +111,7 @@ function newTh(l) {
   return l.filter(t => !/^g:xh:c2\d$/.test(t.id) || get('plan', t.id));
 }
 function setup() {
-  const o = get('cfg', 'o'); TASKS = (get('cfg', 'tasks') || []).filter(t => !/^g:xh:c\d+$/.test(t.id) || !D.xh || D.xh.clusters.some(c => 'g:xh:c' + c.n === t.id)); TASKS = newTh(newKh(TASKS));
+  const o = get('cfg', 'o'); TASKS = (get('cfg', 'tasks') || []).filter(t => !AN.includes(t.s)).filter(t => !/^g:xh:c\d+$/.test(t.id) || !D.xh || D.xh.clusters.some(c => 'g:xh:c' + c.n === t.id)); TASKS = newTh(newKh(TASKS));
   ORDER = o ? Object.keys(o.subs).filter(s => SUB[s]).sort((a, b) => o.subs[a] < o.subs[b] ? -1 : 1) : []; ORDER.forEach(s => SUB[s].d = o.subs[s]);
   const by = {}; TASKS.forEach(t => (by[t.d] ||= []).push(t)); if (o) ORDER.forEach(s => by[o.subs[s]] ||= []);
   PLAN = Object.keys(by).sort().map(d => [d, by[d]]);
@@ -201,7 +203,7 @@ const taskHTML = (t, p = 'a') => {
 };
 function vLich() {
   if (UI.wait) { app.innerHTML = '<p class="in load">Đang tải lộ trình của bạn…</p>'; return; }
-  if (!get('cfg', 'o') || UI.form) return vForm();
+  if (!ORDER.length || UI.form) return vForm();
   const nx = ORDER.find(s => left(SUB[s].d) >= 0);
   const cd = ORDER.map(s => {
     const n = left(SUB[s].d), [a, b, t] = prog(s), x = SUB[s];
@@ -359,7 +361,7 @@ function vLuan() {
 
 /* ---------- ÔN NHANH ---------- */
 function vNhanh() {
-  const s = UI.on || ORDER.find(x => left(SUB[x].d) >= 0) || 'xh', i = UI.onI || 0; let tabs = [], b = '';
+  const s = UI.on || ORDER.find(x => left(SUB[x].d) >= 0) || ALL[0], i = UI.onI || 0; let tabs = [], b = '';
   if (s === 'xh') {
     const weak = allXh().filter(q => !q.old && get('xh', q.n) !== 2), k = D.xh.clusters[i - 1], qs = k ? k.qs : weak;
     tabs = [`Chưa thuộc (${weak.length})`, ...D.xh.clusters.map(ck), 'Cách làm tình huống'];
@@ -407,7 +409,7 @@ function auShow() {
   }
 }
 function auPlay(m, at) {
-  const i = UI.gl || 0; if (auL !== i || auM !== m) { auL = i; auM = m; AU.src = `audio/${m}${i + 1}.mp3?v=10`; }
+  const i = UI.gl || 0; if (auL !== i || auM !== m) { auL = i; auM = m; AU.src = `audio/${m}${i + 1}.mp3?v=11`; }
   auQ = -1; if (!!UI.mask !== (m === 'h')) { UI.mask = m === 'h'; saveUI(); render(true); }
   AU.currentTime = at; AU.defaultPlaybackRate = AU.playbackRate = UI.sp || 1;
   if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({title: `Bài ${i + 1}. ${D.giang[i].t}`, artist: auMode[m], album: 'Xã hội học đại cương'});
@@ -428,7 +430,7 @@ const GA = {
 ['timeupdate', 'play', 'pause', 'ended'].forEach(e => AU.addEventListener(e, auShow));
 
 /* ---------- điều hướng và sự kiện ---------- */
-const V = {'lich': vLich, 'van-dap': vVan, 'trac-nghiem': vTrac, 'tu-luan': vLuan, 'on-nhanh': vNhanh, 'hoc-gap': vGap};
+const V = {'lich': vLich, 'van-dap': vVan, 'trac-nghiem': vTrac, 'tu-luan': vLuan, 'on-nhanh': vNhanh, 'hoc-gap': vGap}; if (!SUB.xh) { delete V['van-dap']; delete V['hoc-gap']; }
 const route = () => { const h = location.hash.slice(1); return V[h] ? h : 'lich'; };
 function render(keep) {
   const y = scrollY, r = route(); clearInterval(clock);
@@ -497,8 +499,9 @@ let dk = today().getTime(); document.addEventListener('visibilitychange', () => 
 
 (async () => {
   try {
-    const f = async n => { const r = await fetch(`data/${n}.json?v=10`); if (!r.ok) throw r.status; return r.json(); };
-    const [xh, cs, kh, tl, th, giang] = await Promise.all(['xh', 'cs', 'kh', 'tl', 'th', 'giang'].map(f)); xh.clusters.forEach(c => { c.qs = c.qs.filter(q => !BO.includes(q.n)); }); xh.clusters = [...xh.clusters.filter(c => c.qs.length), ...th.clusters]; xh.guide = th.guide; D = {xh, cs, kh, tl, giang};
+    const f = async n => { const r = await fetch(`data/${n}.json?v=11`); if (!r.ok) throw r.status; return r.json(); };
+    const [cs, kh, tl] = await Promise.all(['cs', 'kh', 'tl'].map(f)); D = {cs, kh, tl};
+    if (SUB.xh) { const [xh, th, giang] = await Promise.all(['xh', 'th', 'giang'].map(f)); xh.clusters.forEach(c => { c.qs = c.qs.filter(q => !BO.includes(q.n)); }); xh.clusters = [...xh.clusters.filter(c => c.qs.length), ...th.clusters]; xh.guide = th.guide; Object.assign(D, {xh, giang}); }
     load(); render(); connect();
   } catch (e) { app.innerHTML = '<p class="in load">Không tải được tài liệu ôn. Hãy tải lại trang.</p>'; console.error(e); }
 })();
