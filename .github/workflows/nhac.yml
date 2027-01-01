@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '4,19,34,49 0-16,23 * * *'
   workflow_dispatch:
+    inputs:
+      thu:
+        description: Gửi thử một lời nhắc tới mọi thiết bị đang bật
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -19,4 +24,5 @@ jobs:
           persist-credentials: false
       - run: node nhac/gui.mjs
         env:
+          THU: ${{ inputs.thu }}
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}

@@ -32,6 +32,11 @@ export function chon(cfg, plan, sent, t, z) {
   return null;
 }
 
+/* gửi thử: việc kế tiếp trong lịch, không tính vào 3 lời mỗi ngày */
+export function thu(cfg, plan, t, z) {
+  const N = gio(t, z), x = (cfg.tasks?.[0] || []).filter(x => x.d && x.a != null && x.s !== 'xh' && !plan[x.id]?.[0] && (x.d > N.d || (x.d === N.d && x.a + Math.round(x.h * 60) > N.m))).sort((a, b) => a.d < b.d ? -1 : a.d > b.d ? 1 : a.a - b.a)[0];
+  return {t: 'Gửi thử: lời nhắc học', b: x ? `${hm(x.a)} ${x.d === N.d ? 'hôm nay' : 'ngày ' + +x.d.slice(8) + '/' + +x.d.slice(5, 7)} · ${MON[x.s] ? MON[x.s] + ': ' : ''}${x.t}` : 'Lịch của bạn không còn việc nào sắp tới.', go: x?.d === N.d ? 'tiep' : 'lich', tag: 'thu'};
+}
 class Loi extends Error {} /* câu báo lỗi tự viết, in ra nhật ký được */
 const b64 = x => Buffer.from(typeof x === 'string' ? x : JSON.stringify(x)).toString('base64url');
 async function goi(url, o = {}) {
@@ -49,7 +54,7 @@ async function quyen(k) {
   return (await r.json()).access_token;
 }
 
-export async function chay({P, tk, FS = 'https://firestore.googleapis.com', FCM = 'https://fcm.googleapis.com', t = Date.now()}) {
+export async function chay({P, tk, FS = 'https://firestore.googleapis.com', FCM = 'https://fcm.googleapis.com', t = Date.now(), THU = false}) {
   const H = {Authorization: 'Bearer ' + tk, 'Content-Type': 'application/json'}, R = `projects/${P}/databases/(default)/documents`, dem = {nguoi: 0, bat: 0, gui: 0, hong: 0, loi: 0};
   const ids = []; let pt = '';
   do {
@@ -72,6 +77,7 @@ export async function chay({P, tk, FS = 'https://firestore.googleapis.com', FCM 
       };
       /* lời chào xác nhận, mỗi thiết bị một lần, không tính vào 3 lời mỗi ngày */
       for (const x of song) if (!st.chao.includes(bam(x.t)) && (t - x.l < 36e5 || !yen(N.m, cfg.nhac?.[0] || [1350, 420])) && await gui(x, {t: 'Đã bật nhắc học', b: 'Từ giờ bạn sẽ được nhắc cả khi web đã đóng.', go: 'lich', tag: 'chao'})) st.chao.push(bam(x.t));
+      if (THU) { await Promise.all(song.map(x => gui(x, thu(cfg, X[`users/${u}/data/plan`] || {}, t, z)))); }
       const m = chon(cfg, X[`users/${u}/data/plan`] || {}, st.ids, t, z);
       if (m) { const k = await Promise.all(song.filter(x => !st.chet.includes(bam(x.t))).map(x => gui(x, m))); if (k.some(Boolean)) st.ids.push(m.id); }
       const con = new Set(dv.map(x => bam(x.t))); st.chao = st.chao.filter(h => con.has(h)); st.chet = st.chet.filter(h => con.has(h));
@@ -88,7 +94,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
     try {
       let k; try { k = JSON.parse(v); } catch { throw new Loi('Khóa không phải JSON đầy đủ. Hãy dán lại toàn bộ tệp, từ dấu { đầu tiên đến dấu } cuối cùng.'); }
       if (!k.private_key || !k.client_email || !k.project_id) throw new Loi('Tệp JSON thiếu private_key, client_email hoặc project_id.');
-      const d = await chay({P: k.project_id, tk: await quyen(k)});
+      const d = await chay({P: k.project_id, tk: await quyen(k), THU: process.env.THU === 'true'});
       console.log(`KHÓA DÙNG ĐƯỢC. Người học: ${d.nguoi}, đang bật nhắc: ${d.bat}, đã gửi: ${d.gui}, thiết bị hết hạn: ${d.hong}, lỗi: ${d.loi}`); if (d.loi) process.exitCode = 1;
     } catch (e) { console.log('LỖI: ' + (e instanceof Loi ? e.message : 'khóa không đọc được, hãy tạo khóa mới và dán lại toàn bộ tệp JSON')); process.exitCode = 1; }
   }
