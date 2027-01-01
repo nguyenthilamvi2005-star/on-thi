@@ -281,7 +281,7 @@ const keTiep = () => { const n = now(); return TASKS.filter(t => t.d && !get('pl
 let MOC = ''; const moment = () => { const k = keTiep(), n = now(); return [iso(today()), lo().length, k?.id, k && k.d === n.d && k.a <= n.m].join(); };
 const viSao = t => { const k = t.id.split(':')[2] || '', n = SUB[t.s] ? left(SUB[t.s].d) : 0; return (t.id.startsWith('r:') ? 'Ôn đúng lúc sắp quên thì nhớ lâu hơn.' : /^[lhk]/.test(k) ? 'Phần mới, cần hiểu trước, chưa phải thuộc ngay.' : /^v/.test(k) ? 'Tập viết như lúc thi thật.' : /^b/.test(k) ? 'Tự nhớ lại qua câu hỏi giúp nhớ lâu hơn đọc lại.' : /^d/.test(k) ? 'Thử sức để biết còn yếu chỗ nào.' : k === 's' ? 'Câu từng sai là chỗ dễ lấy lại điểm nhất.' : '') + (n > 0 ? ` ${SUB[t.s].s} còn ${n} ngày.` : ''); };
 /* việc "Học câu n" mở bài giảng trước, buổi 2 mở bài mẫu */
-const gOf = t => { const m = /^g:cs:h(\d)(~1)?$/.exec(t.id); return m ? 'hoc:cs:' + m[1] : t.g; };
+const gOf = t => { const m = /^g:cs:h(\d)(~1)?$/.exec(t.id); const k = {'g:kh:l0': 1, 'g:kh:l0~1': 2, 'g:kh:l1': 3, 'g:kh:l1~1': 4, 'g:kh:l3': 6, 'g:kh:l3~1': 7, 'g:kh:l4': 8}[t.id]; return m ? 'hoc:cs:' + m[1] : k ? 'hoc:kh:' + k : t.g; };
 const taskHTML = (t, p = 'a') => {
   const on = !!get('plan', t.id), id = esc(t.id);
   if (p === 'a' && UI.edit) return `<div class="task ed"><input type="text" maxlength="300" data-a="ed" data-f="t" data-k="${id}" aria-label="Nội dung việc" value="${esc(t.t)}"><input type="date" data-a="ed" data-f="d" data-k="${id}" aria-label="Ngày học" value="${esc(t.d)}"><input type="time" data-a="ed" data-f="a" data-k="${id}" aria-label="Giờ bắt đầu" value="${t.a != null ? ti(t.a) : ''}"><label class="mn"><input type="number" min="5" max="600" step="5" data-a="ed" data-f="h" data-k="${id}" aria-label="Số phút" value="${Math.round(t.h * 60)}"> phút</label><button data-a="del" data-k="${id}">Xóa</button></div>`;
@@ -493,7 +493,7 @@ function vNhanh() {
     b = i > D.xh.clusters.length ? `<h2>Cách làm câu tình huống</h2>${doc(D.xh.guide)}` : `<h2>${k ? `${ck(k)}. ${esc(k.name)}` : 'Các câu chưa thuộc'}</h2>${k?.note ? `<p class="sm mut">${k.note}</p>` : ''}${qs.map(q => `<section class="rev"><h2 style="font-size:20px">${nm(q)}. ${esc(q.t)}${q.tag ? ` <span class="sm mut">[${esc(q.tag)}]</span>` : ''}</h2>${de(q)}${doc(q.b)}${rateBtns('xh', q.n)}</section>`).join('') || '<p>Bạn đã thuộc hết các câu.</p>'}`;
   }
   else if (s === 'cs') b = D.cs.qs.map(q => `<section style="margin-bottom:34px"><h2>Câu ${q.n}. ${esc(q.t)}</h2><p class="key" style="max-width:760px">${esc(q.key)}</p>${doc(q.ol)}</section>`).join('');
-  else { tabs = ['Tổng ôn', ...D[s].th.map(t => t.t.split('. ')[0].replace('CHƯƠNG', 'Chương').replace(' lý thuyết', ''))]; b = i ? `<h2>${esc(D[s].th[i - 1].t)}</h2>` + doc(D[s].th[i - 1].b) : D[s].sum.map(x => `<h2 style="margin-top:22px">${esc(x.t)}</h2>${doc(x.b)}`).join(''); }
+  else { tabs = ['Tổng ôn', ...D[s].th.map(t => t.t.split('. ')[0].replace('CHƯƠNG', 'Chương').replace(' lý thuyết', ''))]; b = i ? `<h2>${esc(D[s].th[i - 1].t)}</h2>${s === 'kh' && KC[i] ? `<div class="row">${KC[i].map(n => `<button data-a="go" data-go="hoc:kh:${n}">Nghe bài giảng ${n}</button>`).join('')}</div>` : ''}` + doc(D[s].th[i - 1].b) : D[s].sum.map(x => `<h2 style="margin-top:22px">${esc(x.t)}</h2>${doc(x.b)}`).join(''); }
   app.innerHTML = `<div class="in pad"><h1>Ôn nhanh</h1><div class="tabs" role="group" aria-label="Môn">${ALL.map(x => `<button data-a="on" data-v="${x}" aria-pressed="${x === s}">${SUB[x].s}</button>`).join('')}</div>${tabs.length ? `<div class="tabs" role="group" aria-label="Phần" style="margin-top:-8px">${tabs.map((t, k) => `<button data-a="oni" data-i="${k}" aria-pressed="${k === i}">${esc(t)}</button>`).join('')}</div>` : ''}<div class="card">${tools()}${b}</div></div>`;
 }
 
@@ -555,10 +555,11 @@ const GA = {
 ['timeupdate', 'play', 'pause', 'ended'].forEach(e => AU.addEventListener(e, auShow));
 
 /* ---------- HỌC: bài giảng có hình, chữ hiện theo lời ---------- */
-const HA = new Audio(); HA.preload = 'metadata'; const DH = {}; const BG = {cs: 1}; /* môn đã có bài giảng */
+const HA = new Audio(); HA.preload = 'metadata'; const DH = {}; const BG = {cs: 1, kh: 1}; /* môn đã có bài giảng */
+const KC = {1: [1, 2], 2: [3, 4, 5], 3: [6, 7], 4: [8]}; /* chương lý thuyết KHNT → các bài giảng */
 let hT = 0, hS = -1, hSrc = '', hDay = false, hLuu = 0, hXep = null, hLoi = false;
 const bai = () => { const [s, n] = (UI.bai || '').split(':'); return DH[s]?.find(x => x.n === +n); }, bk = () => 'h:' + UI.bai, bx = (s, n) => get('nhap', `x:${s}:${n}`);
-async function napHoc(s) { if (DH[s] || !BG[s]) return; try { const r = await fetch(`data/hoc_${s}.json?v=15`); if (!r.ok) throw r.status; DH[s] = await r.json(); } catch (e) { DH[s] = null; hLoi = true; console.warn(e); } if (route() === 'hoc') render(); }
+async function napHoc(s) { if (DH[s] || !BG[s]) return; try { const r = await fetch(`data/hoc_${s}.json?v=16`); if (!r.ok) throw r.status; DH[s] = await r.json(); } catch (e) { DH[s] = null; hLoi = true; console.warn(e); } if (route() === 'hoc') render(); }
 const phut = d => Math.max(1, Math.round(d / 60)) + ' phút';
 function vBaiGiang() {
   const m = (UI.bai || '').split(':')[0], s = m && BG[m] ? m : BG[UI.hs] ? UI.hs : SUB[UI.hs] ? UI.hs : ORDER.find(x => BG[x] && left(SUB[x].d) >= 0) || Object.keys(BG)[0];
@@ -580,16 +581,16 @@ function vBai() {
   <div class="dk"><div class="aud-t"><input type="range" id="hr" min="0" max="${b.d}" step="1" aria-label="Kéo để tua"><span id="ht"></span></div><div class="dkn"><button data-a="hc" data-v="-1" aria-label="Cảnh trước">|◂</button><button data-a="h10" data-v="-10" aria-label="Lùi 10 giây">−10s</button><button class="pri" data-a="hp" id="hp" aria-label="Phát">▶</button><button data-a="h10" data-v="10" aria-label="Tới 10 giây">+10s</button><button data-a="hc" data-v="1" aria-label="Cảnh sau">▸|</button></div><p class="sm" id="hm" role="status"></p></div>
   <div class="row dkp"><label>Tốc độ <select id="hsp">${[[.85, 'Chậm hơn'], [1, 'Bình thường'], [1.15, 'Nhanh vừa'], [1.3, 'Nhanh'], [1.5, 'Rất nhanh']].map(([v, t]) => `<option value="${v}" ${v === (UI.hsp || 1) ? 'selected' : ''}>${t}</option>`).join('')}</select></label><label><input type="checkbox" id="htd" ${UI.htd === false ? '' : 'checked'}> Dừng ở câu hỏi để tôi tự trả lời</label>${document.fullscreenEnabled ? '<button class="txt" data-a="hto">Toàn màn hình</button>' : ''}</div>
   ${b.dy?.length ? '<section class="card" id="xep"></section>' : ''}
-  <details class="card loi" id="loi"><summary><b>Đọc lời giảng</b></summary><p class="sm mut">Bấm vào câu nào để nghe từ câu đó.</p><div class="doc">${b.sc.map((c, i) => `<h3>${esc(c.h)}</h3>${c.p.map(p => `<p>${p.map(([t, x, k]) => `<span data-a="hq" data-v="${t}" ${k ? 'class="k"' : ''}>${esc(x)}</span>`).join(' ')}</p>`).join('')}${c.k === 'nho' || c.k === 'viet' ? `<ul>${c.it.map(x => `<li>${esc(x[0])}</li>`).join('')}</ul>${c.m ? `<p><b>Mẹo nhớ:</b> ${esc(c.m)}</p>` : ''}${c.a ? `<p>${esc(c.a)}</p>` : ''}` : ''}`).join('')}</div></details>
-  <p class="sm mut">Ví dụ đời thường, hình ảnh so sánh, câu hỏi và mẹo nhớ là phần giảng thêm, không có trong tài liệu. ${s === 'cs' ? `Khi viết bài, dùng nội dung ở <button class="txt" data-a="go" data-go="bai:${n}">bài mẫu câu ${n}</button>.` : ''}</p>
-  <div class="row">${DH[s].some(x => x.n === +n - 1) ? `<button data-a="hb" data-v="${s}:${+n - 1}">Bài trước</button>` : ''}${DH[s].some(x => x.n === +n + 1) ? `<button data-a="hb" data-v="${s}:${+n + 1}">Bài ${+n + 1}</button>` : ''}</div></div>`;
+  <details class="card loi" id="loi"><summary><b>Đọc lời giảng</b></summary><p class="sm mut">Bấm vào câu nào để nghe từ câu đó.</p><div class="doc">${b.sc.map((c, i) => `<h3>${esc(c.h)}</h3>${c.p.map(p => `<p>${p.map(([t, x, k]) => `<span data-a="hq" data-v="${t}" ${k ? 'class="k"' : ''}>${esc(x)}</span>`).join(' ')}</p>`).join('')}${c.k === 'nho' || c.k === 'viet' || c.k === 'bay' ? `<ul>${c.it.map(x => `<li>${esc(x[0])}</li>`).join('')}</ul>${c.m ? `<p><b>Mẹo nhớ:</b> ${esc(c.m)}</p>` : ''}${c.a ? `<p>${esc(c.a)}</p>` : ''}` : ''}`).join('')}</div></details>
+  <p class="sm mut">Ví dụ đời thường, hình ảnh so sánh, câu hỏi và mẹo nhớ là phần giảng thêm, không có trong tài liệu. ${s === 'cs' ? `Khi viết bài, dùng nội dung ở <button class="txt" data-a="go" data-go="bai:${n}">bài mẫu câu ${n}</button>.` : `Nội dung nguyên văn ở <button class="txt" data-a="go" data-go="on:kh:${Object.keys(KC).find(c => KC[c].includes(+n))}">lý thuyết chương ${Object.keys(KC).find(c => KC[c].includes(+n))}</button>.`}</p>
+  <div class="row">${DH[s].some(x => x.n === +n - 1) ? `<button data-a="hb" data-v="${s}:${+n - 1}">Bài trước</button>` : ''}${DH[s].some(x => x.n === +n + 1) ? `<button data-a="hb" data-v="${s}:${+n + 1}">Bài ${+n + 1}</button>` : ''}${s === 'kh' ? '<a class="btn" href="#trac-nghiem">Làm trắc nghiệm</a>' : ''}</div></div>`;
   veXep(); hv();
 }
 /* dựng một cảnh */
 function canh(c, i, b) {
   const it = (x, j, cls = '') => `<li data-i="${j}" class="${cls}"><b>${esc(x[0])}</b>${x[1] ? `<small>${esc(x[1])}</small>` : ''}</li>`, H = window.HINH?.[c.k];
   if (c.k === 'hoi') return `<div class="hoi2">${T.tho}<div><p class="cq">${esc(c.q)}</p><p class="ca-t" id="hda" hidden>${esc(c.a)}</p><p class="sm mut" id="hcho">Tự trả lời thành tiếng trước đã nhé.</p><button class="pri" data-a="hda" id="hdb">Nghe đáp án</button></div></div>`;
-  if (c.k === 'nho' || c.k === 'viet') return `<ol class="gom">${c.it.map((x, j) => it(x, j)).join('')}</ol>${c.m || c.a ? `<p class="meo2 ${c.a ? 'sai' : ''}" data-tm>${c.m ? '<b>Mẹo nhớ:</b> ' + esc(c.m) : esc(c.a)}</p>` : ''}`;
+  if (c.k === 'nho' || c.k === 'viet' || c.k === 'bay') return `<ol class="gom">${c.it.map((x, j) => it(x, j)).join('')}</ol>${c.m || c.a ? `<p class="meo2 ${c.a ? 'sai' : ''}" data-tm>${c.m ? '<b>Mẹo nhớ:</b> ' + esc(c.m) : esc(c.a)}</p>` : ''}`;
   if (c.k === 'so') { const r = c.it.length; return `<div class="sos" style="--r:${r}">${c.it.map((x, j) => `<div class="sor ${j ? '' : 'dau'}" ${j ? `data-i="${j}"` : ''}><span>${esc(x[0])}</span><span>${esc(x[1] || '')}</span></div>`).join('')}</div>`; }
   if (c.k === 'luong') return `<ol class="luong">${c.it.map((x, j) => it(x, j)).join('')}</ol>`;
   if (c.k === 'vong') return `<ol class="vongt">${c.it.map((x, j) => it(x, j)).join('')}<li class="tam2" aria-hidden="true"><svg viewBox="0 0 60 60"><path d="M12 24A20 20 0 0 1 48 22M48 36A20 20 0 0 1 12 38M48 10V23H35M12 50V37H25"/></svg></li></ol>`;
@@ -718,7 +719,7 @@ let dk = today().getTime(); document.addEventListener('visibilitychange', () => 
 
 (async () => {
   try {
-    const f = async n => { const r = await fetch(`data/${n}.json?v=15`); if (!r.ok) throw r.status; return r.json(); };
+    const f = async n => { const r = await fetch(`data/${n}.json?v=16`); if (!r.ok) throw r.status; return r.json(); };
     const [cs, kh, tl] = await Promise.all(['cs', 'kh', 'tl'].map(f)); D = {cs, kh, tl};
     if (SUB.xh) { const [xh, th, giang] = await Promise.all(['xh', 'th', 'giang'].map(f)); xh.clusters.forEach(c => { c.qs = c.qs.filter(q => !BO.includes(q.n)); }); xh.clusters = [...xh.clusters.filter(c => c.qs.length), ...th.clusters]; xh.guide = th.guide; Object.assign(D, {xh, giang}); }
     load(); render(); readMo(); connect();
