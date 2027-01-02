@@ -33,7 +33,7 @@ Khi `config.js` còn là `null`, web vẫn dùng được nhưng tiến độ ch
 - `hinh.js`: hình minh họa trong bài giảng, tự vẽ bằng SVG
 - `data/hoc_<môn>.json`, `audio/hoc/`: bài giảng ở trang Học, gồm lời giảng, mốc thời gian và giọng đọc
 - `data/luyen.json`: câu trắc nghiệm nào thuộc đoạn giảng nào, các ô điền từ khóa và dàn ý của 9 câu tự luận
-- `data/cs.json`: 9 câu tự luận Sinh lý thần kinh; `r` là bài mẫu 90 phút, `vt` là phần viết thêm khi thi 120 phút, `b` là bản đầy đủ, `gio` là cách chia thời gian trong phòng thi
+- `data/cs.json`: 9 câu tự luận Sinh lý thần kinh; `r` là bài mẫu (bản chốt cho bài thi 90 phút), `gt` là độ dài, các vế và hình cần vẽ, `dc` là dòng "Để được điểm cao", `b` là bản đầy đủ cũ, `gio` là cách chia thời gian trong phòng thi
 - `nhac/gui.mjs`, `.github/workflows/nhac.yml`, `vendor/fcm.js`: thông báo đẩy khi web đã đóng, xem mục cuối
 - `sw.js`, `manifest.webmanifest`, `icon-*.png`: thông báo nhắc học khi web đang mở và biểu tượng khi thêm web ra màn hình chính. `sw.js` không lưu đệm trang
 - `data/the.json`: thẻ nhớ ba môn, ghi chú chỗ dễ nhầm và bẫy hay gặp. Thẻ chấm Chưa hoặc Tạm quay lại hôm sau, Thuộc thì sau 3 ngày rồi 7 ngày, luôn trước ngày thi
